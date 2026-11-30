@@ -1,57 +1,17 @@
 {
-  "generated_at": "2026-11-29T07:41:01+00:00",
-  "before": 515,
-  "kept": 448,
-  "filtered_out": 67,
+  "generated_at": "2026-11-30T08:31:51+00:00",
+  "before": 512,
+  "kept": 449,
+  "filtered_out": 63,
   "tag_counts": {
+    "竞对资讯": 384,
     "招标采购": 102,
-    "竞对资讯": 383,
     "电网建设": 33,
     "市场机制": 18,
     "审批政策": 50,
     "宏观政策": 4
   },
   "rejected_examples": [
-    {
-      "title": "WindEurope warns on extending CBAM to wind products",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/windeurope-warns-on-extending-cbam-to-wind-products-1305821/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Wien Energie gets EUR-150m EIB loan for wind power rollout in Austria",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/wien-energie-gets-eur-150m-eib-loan-for-wind-power-rollout-in-austria-1305812/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Nordic Ren-Gas arranges wind power offtake for Finnish e-methane plant",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/nordic-ren-gas-arranges-wind-power-offtake-for-finnish-e-methane-plant-1305757/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "China's total installed solar, wind capacity tops 2 TW at end-Oct",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/chinas-total-installed-solar-wind-capacity-tops-2-tw-at-end-oct-1305756/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
     {
       "title": "Pioneering new offshore wind foundation technology set for trial run",
       "source_name": "Recharge",
@@ -191,7 +151,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -200,7 +160,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]

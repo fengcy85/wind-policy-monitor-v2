@@ -1,5 +1,234 @@
 [
   {
+    "id": "p_35ba7791e25e9744a5",
+    "title": "贵州省能源局关于政府采购代理机构比选的公告",
+    "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202611/t20261130_91151822.html",
+    "source_id": "cn_61f329f622c8",
+    "source_name": "贵州省能源局",
+    "region": "中国",
+    "country": "中国",
+    "province": "贵州",
+    "published_at": "2026-11-30",
+    "discovered_at": "2026-11-30T08:17:34+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "安全生产与劳动法规"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "各政府采购代理机构： 贵州省能源局拟开展“煤矿安全生产监管执法业务保障”项目的政府采购工作，根据《贵州省能源局委托招标代理机构开展政府采购招标工作内控制度》要求，现通过公开比选方式确认政府采购代理机构代理相关事宜，现将有关信息公告如下： 一、项目信息：煤矿安全生产监管执法业务保障 二、代理内容：按照政府采购法定和时限要求代理项目采购全过程。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "各政府采购代理机构： 贵州省能源局拟开展“煤矿安全生产监管执法业务保障”项目的政府采购工作，根据《贵州省能源局委托招标代理机构开展政府采购招标工作内控制度》要求，现通过公开比选方式确认政府采购代理机构代理相关事宜，现将有关信息公告如下： 一、项目信息：煤矿安全生产监管执法业务保障 二、代理内容：按照政府采购法定和时限要求代理项目采购全过程。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "四、比选资格条件：依法在政府采购云平台代理机构名录登记、具备独立承担民事责任能力、拥有完善内控与专职从业人员、符合政府采购执业条件的社会中介机构。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "七、比选文件提交要求：2026年12月3日下午5点前提交至贵州省能源局指定地点（林城西路95号4号楼9008室），联系人及联系方式，郑力豪18785248181。"
+      }
+    ],
+    "impact_design": "根据“各政府采购代理机构： 贵州省能源局拟开展“煤矿安全生产监管执法业务保障”项目的政府采购工作，根据《贵州省能源局委托招标代理机构开展政府采购招标工作内控制度》要求，现通过公…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：各政府采购代理机构： 贵州省能源局拟开展“煤矿安全生产监管执法业务保障”项目的政府采购工作，根据《贵州省能源局委托招标代理机构开展政府采购招标工作内控制度》要求，现通过公开比选方式确认政府采购代理机构代理相关事宜，现将有关信息公告如下： 一、项目信息：煤矿安全生产监管执法业务保障 二、代理内容：按照政府采购法定和时限要求代理项目采购全过程。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "各政府采购代理机构： 贵州省能源局拟开展“煤矿安全生产监管执法业务保障”项目的政府采购工作，根据《贵州省能源局委托招标代理机构开展政府采购招标工作内控制度》要求，现通过公开比选方式确认政府采购代理机构代理相关事宜，现将有关信息公告如下： 一、项目信息：煤矿安全生产监管执法业务保障 二、代理内容：按照政府采购法定和时限要求代理项目采购全过程。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "四、比选资格条件：依法在政府采购云平台代理机构名录登记、具备独立承担民事责任能力、拥有完善内控与专职从业人员、符合政府采购执业条件的社会中介机构。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "七、比选文件提交要求：2026年12月3日下午5点前提交至贵州省能源局指定地点（林城西路95号4号楼9008室），联系人及联系方式，郑力豪18785248181。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "87b1e99f682e5c8ad89f0627d1e8f175b5bb7bf66e1ac2c6ab47346cce0a4e1f",
+    "originally_discovered_at": "2026-11-30T08:17:34+00:00"
+  },
+  {
+    "id": "p_ec6690ff2649b011e9",
+    "title": "辽宁省工业和信息化厅关于印发《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》的通知",
+    "url": "https://gxt.ln.gov.cn/gxt/zfxxgk/zc/xzgfxwj/2026113014573278511/index.shtml",
+    "source_id": "cn_4b359756b91a",
+    "source_name": "辽宁省工信厅",
+    "region": "中国",
+    "country": "中国",
+    "province": "辽宁",
+    "published_at": "2026-11-30",
+    "discovered_at": "2026-11-30T08:06:08+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "融资与项目担保",
+      "招投标与政府采购"
+    ],
+    "primary_dimension": "融资与项目担保",
+    "source_excerpt": "政策 行政规范性文件 政府信息公开指南 政府信息公开制度 法定主动公开内容 履职依据 机关简介 规划信息 行政许可 处罚/强制 预算/决算 收费项目 政府采购 建议提案 政府信息公开年报 当前位置： 网站首页 > 政府信息公开 > 政策 > 行政规范性文件 辽宁省工业和信息化厅关于印发《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》的通知 发布时间：2026-11-30 14:55:38 编辑：省工业和信息化厅管理员 来源：政策法规处（行政审批处） 各市工业和信息化局，沈抚示范区产业创新局，有关单位： 现将《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》印发你们，请结合实际，认真抓好落实。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "政策 行政规范性文件 政府信息公开指南 政府信息公开制度 法定主动公开内容 履职依据 机关简介 规划信息 行政许可 处罚/强制 预算/决算 收费项目 政府采购 建议提案 政府信息公开年报 当前位置： 网站首页 > 政府信息公开 > 政策 > 行政规范性文件 辽宁省工业和信息化厅关于印发《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》的通知 发布时间：2026-11-30 14:55:38 编辑：省工业和信息化厅管理员 来源：政策法规处（行政审批处） 各市工业和信息化局，沈抚示范区产业创新局，有关单位： 现将《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》印发你们，请结合实际，认真抓好落实。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "辽宁省工业和信息化厅 2026年11月23日 辽宁省制造业“辽工贷（担）”智改数转方向 实施细则 根据《数字辽宁智造强省专项资金管理办法》（辽财经规〔2026〕4号）、《辽宁省深化制造业智能化改造数字化转型三年行动计划（2026－2028年）》（辽新工〔2026〕3号）、《智能工厂梯度培育管理办法（暂行）》（工信部联通装〔2025〕262号）、《辽宁省制造业固定资产贷款贴息及担保补贴实施细则（2026年）》（辽工信投资〔2026〕65号）等有关规定，为制造业企业智改数转提供支持，助力数字辽宁、智造强省建设。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "辽宁省制造业“辽工贷（担）”智改数转方向是专为制造业企业智改数转打造的专属支持政策，分为“辽工贷”智改数转方向固定资产贷款与流动资金贷款贴息，及“辽工担”智改数转方向贷款保费补贴和风险补偿。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "研发制造类工业软件、企业经营管理软件的采购、开发与部署实施，涵盖ERP、MES、PLM等成熟工业软件落地应用，以及面向企业实际业务需求定制开发软件平台、工业互联网平台等。"
+      }
+    ],
+    "impact_design": "根据“政策 行政规范性文件 政府信息公开指南 政府信息公开制度 法定主动公开内容 履职依据 机关简介 规划信息 行政许可 处罚/强制 预算/决算 收费项目 政府采购 建议提案 …”的文本线索，产品设计核查路径：确认绿色融资是否要求技术认证或产品信息披露。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查银行担保、融资条件和项目现金流对客户采购的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认绿色融资是否要求技术认证或产品信息披露；核查银行担保、融资条件和项目现金流对客户采购的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：政策 行政规范性文件 政府信息公开指南 政府信息公开制度 法定主动公开内容 履职依据 机关简介 规划信息 行政许可 处罚/强制 预算/决算 收费项目 政府采购 建议提案 政府信息公开年报 当前位置： 网站首页 > 政府信息公开 > 政策 > 行政规范性文件 辽宁省工业和信息化厅关于印发《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》的通知 发布时间：2026-11-30 14:55:38 编辑",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "财务与融资、国际销售、市场战略",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "政策 行政规范性文件 政府信息公开指南 政府信息公开制度 法定主动公开内容 履职依据 机关简介 规划信息 行政许可 处罚/强制 预算/决算 收费项目 政府采购 建议提案 政府信息公开年报 当前位置： 网站首页 > 政府信息公开 > 政策 > 行政规范性文件 辽宁省工业和信息化厅关于印发《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》的通知 发布时间：2026-11-30 14:55:38 编辑：省工业和信息化厅管理员 来源：政策法规处（行政审批处） 各市工业和信息化局，沈抚示范区产业创新局，有关单位： 现将《辽宁省制造业“辽工贷（担）”智改数转方向实施细则》印发你们，请结合实际，认真抓好落实。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "辽宁省工业和信息化厅 2026年11月23日 辽宁省制造业“辽工贷（担）”智改数转方向 实施细则 根据《数字辽宁智造强省专项资金管理办法》（辽财经规〔2026〕4号）、《辽宁省深化制造业智能化改造数字化转型三年行动计划（2026－2028年）》（辽新工〔2026〕3号）、《智能工厂梯度培育管理办法（暂行）》（工信部联通装〔2025〕262号）、《辽宁省制造业固定资产贷款贴息及担保补贴实施细则（2026年）》（辽工信投资〔2026〕65号）等有关规定，为制造业企业智改数转提供支持，助力数字辽宁、智造强省建设。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "辽宁省制造业“辽工贷（担）”智改数转方向是专为制造业企业智改数转打造的专属支持政策，分为“辽工贷”智改数转方向固定资产贷款与流动资金贷款贴息，及“辽工担”智改数转方向贷款保费补贴和风险补偿。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "研发制造类工业软件、企业经营管理软件的采购、开发与部署实施，涵盖ERP、MES、PLM等成熟工业软件落地应用，以及面向企业实际业务需求定制开发软件平台、工业互联网平台等。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "e4678c9c0b669a59eaaae157b1c385da28ab258f4df22fc19e2d5055bd17c7f4",
+    "originally_discovered_at": "2026-11-30T08:06:08+00:00"
+  },
+  {
     "id": "p_ec356d2b54667cbf38",
     "title": "贵州省能源局关于遴选2026年电煤供应清算核查第三方服务项目...",
     "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202611/t20261127_91150467.html",
@@ -4985,23 +5214,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-11-10",
-    "discovered_at": "2026-11-29T07:30:54+00:00",
+    "discovered_at": "2026-11-30T08:21:26+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb79c2edb6aa862f2be111614e3681c7\",\"traceid\":\"2760823817959374543474226ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1286c25716de75807645e25afd75a88d\",\"traceid\":\"2760820817960268860333439e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb79c2edb6aa862f2be111614e3681c7\",\"traceid\":\"2760823817959374543474226ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-Z"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1286c25716de75807645e25afd75a88d\",\"traceid\":\"2760820817960268860333439e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-v"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb79c2edb6aa862f2be111614e3681c7\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1286c25716de75807645e25afd75a88d\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -5022,7 +5251,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb79c2edb6aa862f2be111614e3681c7\",\"traceid\":\"2760823817959374543474226ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-Z",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1286c25716de75807645e25afd75a88d\",\"traceid\":\"2760820817960268860333439e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-v",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -5038,9 +5267,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "aefef7d76bb4176a45ad366881c6634075550f68572c91924ca8aedba1f82262",
+    "content_hash": "21eef26ed4c731f4c294b0a7455230a088506d3caf80ad9a40812b3476687ff2",
     "originally_discovered_at": "2026-11-10T07:28:23+00:00",
-    "updated_at": "2026-11-29T07:31:36+00:00"
+    "updated_at": "2026-11-30T08:21:53+00:00"
   },
   {
     "id": "p_e7a27cf1b5c4377d01",
@@ -5554,6 +5783,129 @@
     "article_evidence_available": true,
     "content_hash": "7e09ec54b49ef7d55bd5bb09bea1c1beca32815ef0550e5d63959b6a048fc9a8",
     "originally_discovered_at": "2026-11-10T07:26:29+00:00"
+  },
+  {
+    "id": "p_f5ab686e408a6c9024",
+    "title": "国家能源局关于加快推动流域水风光一体化发展的指导意见 2026-11-18",
+    "url": "https://www.nea.gov.cn/20261118/86aabd24d92d4eeb93dafb535f819650/c.html",
+    "source_id": "cn_a85889da2306",
+    "source_name": "国家能源局浙江监管办公室｜政策法规",
+    "region": "中国",
+    "country": "中国",
+    "province": "浙江省",
+    "published_at": "2026-11-09",
+    "discovered_at": "2026-11-30T08:20:36+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "电网建设与接入"
+    ],
+    "primary_dimension": "电网建设与接入",
+    "source_excerpt": "目录项的基本信息 公开事项名称: 国家能源局关于加快推动流域水风光一体化发展的指导意见 索引号: 000019705/2026-000185 主办单位: 国家能源局 制发日期: 2026-11-09 国家能源局关于加快推动流域水风光一体化发展的指导意见 国能发新能〔2026〕92号 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展改革委，各派出机构，国家电网有限公司、中国南方电网有限责任公司，有关发电企业： 流域水风光一体化发展是立足流域可再生能源资源禀赋，发挥水电灵活调节潜力，带动新能源集约高效开发利用的集成融合发展方式，是新时期水电发展的“升级版”。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "目录项的基本信息 公开事项名称: 国家能源局关于加快推动流域水风光一体化发展的指导意见 索引号: 000019705/2026-000185 主办单位: 国家能源局 制发日期: 2026-11-09 国家能源局关于加快推动流域水风光一体化发展的指导意见 国能发新能〔2026〕92号 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展改革委，各派出机构，国家电网有限公司、中国南方电网有限责任公司，有关发电企业： 流域水风光一体化发展是立足流域可再生能源资源禀赋，发挥水电灵活调节潜力，带动新能源集约高效开发利用的集成融合发展方式，是新时期水电发展的“升级版”。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "一、总体要求 坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，践行能源安全新战略，以碳达峰碳中和目标为牵引，坚持一体化资源配置、一体化规划布局、一体化开发建设、一体化联合调度、一体化市场消纳、一体化安全保障，加快推动流域水风光一体化发展，扩大优质规模化绿电供给，探索100%可再生能源新业态新模式，培育发展新质生产力，更好支撑新型能源体系和能源强国建设，服务经济社会发展全面绿色转型。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "以流域水电基地为基础，以充分带动流域及周边新能源规模化集约化开发与高效消纳为目标，加快规划建设一批流域水风光一体化基地。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "在水能资源潜力大、周边新能源资源条件优越、远离负荷中心、送出条件较好的待开发流域水电基地，有序规划建设定位跨省跨区外送的流域水风光一体化基地。"
+      }
+    ],
+    "impact_design": "根据“目录项的基本信息 公开事项名称: 国家能源局关于加快推动流域水风光一体化发展的指导意见 索引号: 000019705/2026-000185 主办单位: 国家能源局 制发…”的文本线索，产品设计核查路径：确认并网配套设备、线路接口及投运条件是否影响交付。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核对电网建设节点对销售回款、施工与交付计划的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认并网配套设备、线路接口及投运条件是否影响交付；核对电网建设节点对销售回款、施工与交付计划的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：目录项的基本信息 公开事项名称: 国家能源局关于加快推动流域水风光一体化发展的指导意见 索引号: 000019705/2026-000185 主办单位: 国家能源局 制发日期: 2026-11-09 国家能源局关于加快推动流域水风光一体化发展的指导意见 国能发新能〔2026〕92号 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展改革委，各派出机构，国家电网有限公司、中",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "电气与控制、项目开发、项目交付",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "目录项的基本信息 公开事项名称: 国家能源局关于加快推动流域水风光一体化发展的指导意见 索引号: 000019705/2026-000185 主办单位: 国家能源局 制发日期: 2026-11-09 国家能源局关于加快推动流域水风光一体化发展的指导意见 国能发新能〔2026〕92号 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展改革委，各派出机构，国家电网有限公司、中国南方电网有限责任公司，有关发电企业： 流域水风光一体化发展是立足流域可再生能源资源禀赋，发挥水电灵活调节潜力，带动新能源集约高效开发利用的集成融合发展方式，是新时期水电发展的“升级版”。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "一、总体要求 坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，践行能源安全新战略，以碳达峰碳中和目标为牵引，坚持一体化资源配置、一体化规划布局、一体化开发建设、一体化联合调度、一体化市场消纳、一体化安全保障，加快推动流域水风光一体化发展，扩大优质规模化绿电供给，探索100%可再生能源新业态新模式，培育发展新质生产力，更好支撑新型能源体系和能源强国建设，服务经济社会发展全面绿色转型。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "以流域水电基地为基础，以充分带动流域及周边新能源规模化集约化开发与高效消纳为目标，加快规划建设一批流域水风光一体化基地。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "在水能资源潜力大、周边新能源资源条件优越、远离负荷中心、送出条件较好的待开发流域水电基地，有序规划建设定位跨省跨区外送的流域水风光一体化基地。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "e69493207136f52dc3758ed818168af985edaab6d77b0a52514837eebceea060",
+    "originally_discovered_at": "2026-11-30T08:20:36+00:00"
   },
   {
     "id": "p_e733dcff57dd47e21a",
@@ -17372,23 +17724,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-10-09",
-    "discovered_at": "2026-11-29T07:30:57+00:00",
+    "discovered_at": "2026-11-30T08:21:29+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "并网技术规范"
     ],
     "primary_dimension": "并网技术规范",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"855a307b2122f2aebc9520c2e8b82be5\",\"traceid\":\"2760823817959374569824279ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f94cd124dac04e185006677c346b041d\",\"traceid\":\"2760820817960268890953542e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"855a307b2122f2aebc9520c2e8b82be5\",\"traceid\":\"2760823817959374569824279ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-k"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f94cd124dac04e185006677c346b041d\",\"traceid\":\"2760820817960268890953542e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-M"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核故障穿越、无功、频率响应及控制软件是否需适配；核对并网测试责任、接入确认、认证时间及合同里程碑 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"855a307b2122f2aebc9520c2e8b82be5\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f94cd124dac04e185006677c346b041d\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -17409,7 +17761,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"855a307b2122f2aebc9520c2e8b82be5\",\"traceid\":\"2760823817959374569824279ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-k",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f94cd124dac04e185006677c346b041d\",\"traceid\":\"2760820817960268890953542e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-M",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -17425,9 +17777,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "ffd54db3a7de518c12e679b89f1bda390305ae3f14d72bf5cc5a656f8c6714f2",
+    "content_hash": "257daed85cc3b7d0cd99652ee25826458e8725ddd4a2c35786a635266cd9bf52",
     "originally_discovered_at": "2026-10-15T07:58:14+00:00",
-    "updated_at": "2026-11-29T07:31:36+00:00"
+    "updated_at": "2026-11-30T08:21:53+00:00"
   },
   {
     "id": "p_f83c69d35a9d682cd7",
@@ -18044,6 +18396,129 @@
     "article_evidence_available": true,
     "content_hash": "03674de7a91ed05b929a9782ea26304e99b767bf8d6728976e981a42a989b8fa",
     "originally_discovered_at": "2026-10-14T07:03:32+00:00"
+  },
+  {
+    "id": "p_8fd6917227069fdc48",
+    "title": "国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 2026-11-05",
+    "url": "https://www.nea.gov.cn/20261105/b975e2363c024aad8c4a7926b83658ad/c.html",
+    "source_id": "cn_a85889da2306",
+    "source_name": "国家能源局浙江监管办公室｜政策法规",
+    "region": "中国",
+    "country": "中国",
+    "province": "浙江省",
+    "published_at": "2026-09-30",
+    "discovered_at": "2026-11-30T08:20:36+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "安全生产与劳动法规"
+    ],
+    "primary_dimension": "安全生产与劳动法规",
+    "source_excerpt": "目录项的基本信息 公开事项名称: 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 索引号: 000019705/2026-000181 主办单位: 国家能源局 制发日期: 2026-09-30 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展和改革委员会，北京市城市管理委员会、天津市工业和信息化局、辽宁省工业和信息化厅、重庆市经济和信息化委员会，各派出机构，全国电力安委会各企业成员单位： 为加强电力企业安全生产费用管理，助力安全生产治理模式向事前预防转型，依据《中华人民共和国安全生产法》等有关法律法规和《财政部 应急管理部关于印发〈企业安全生产费用提取和使用管理",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "目录项的基本信息 公开事项名称: 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 索引号: 000019705/2026-000181 主办单位: 国家能源局 制发日期: 2026-09-30 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展和改革委员会，北京市城市管理委员会、天津市工业和信息化局、辽宁省工业和信息化厅、重庆市经济和信息化委员会，各派出机构，全国电力安委会各企业成员单位： 为加强电力企业安全生产费用管理，助力安全生产治理模式向事前预防转型，依据《中华人民共和国安全生产法》等有关法律法规和《财政部 应急管理部关于印发〈企业安全生产费用提取和使用管理办法〉的通知》（财资〔2022〕136号）规定，我们编制了电力企业安全生产费用规"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "一、电力企业安全生产费用提取和使用应严格按照《财政部 应急管理部关于印发〈企业安全生产费用提取和使用管理办法〉的通知》（财资〔2022〕136号）规定执行。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、中央电力企业集团总部应当健全完善安全生产费用管理制度体系，组织下属电力企业做好安全生产费用提取和使用管理，专项核算和归集安全生产费用，真实反映安全生产条件改善投入，定期对安全生产费用提取和使用情况进行内部审计。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "及时受理电力企业安全生产费用不按规定提取、使用等情况的检举和投诉，依法进行调查处理；"
+      }
+    ],
+    "impact_design": "根据“目录项的基本信息 公开事项名称: 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 索引号: 000019705/2026-000181 主办单位: 国家…”的文本线索，产品设计核查路径：复核安全联锁、施工检修措施及设备技术文件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查施工、运维责任划分、人员培训及保险合同。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核安全联锁、施工检修措施及设备技术文件；核查施工、运维责任划分、人员培训及保险合同 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：目录项的基本信息 公开事项名称: 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 索引号: 000019705/2026-000181 主办单位: 国家能源局 制发日期: 2026-09-30 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展和改革委员会，北京市城市管理委员会、天津市工业",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、运维服务、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "目录项的基本信息 公开事项名称: 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 索引号: 000019705/2026-000181 主办单位: 国家能源局 制发日期: 2026-09-30 国家能源局综合司关于做好电力企业安全生产费用提取和使用工作的通知 各省（自治区、直辖市）能源局，有关省（自治区、直辖市）及新疆生产建设兵团发展和改革委员会，北京市城市管理委员会、天津市工业和信息化局、辽宁省工业和信息化厅、重庆市经济和信息化委员会，各派出机构，全国电力安委会各企业成员单位： 为加强电力企业安全生产费用管理，助力安全生产治理模式向事前预防转型，依据《中华人民共和国安全生产法》等有关法律法规和《财政部 应急管理部关于印发〈企业安全生产费用提取和使用管理办法〉的通知》（财资〔2022〕136号）规定，我们编制了电力企业安全生产费用规",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "一、电力企业安全生产费用提取和使用应严格按照《财政部 应急管理部关于印发〈企业安全生产费用提取和使用管理办法〉的通知》（财资〔2022〕136号）规定执行。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、中央电力企业集团总部应当健全完善安全生产费用管理制度体系，组织下属电力企业做好安全生产费用提取和使用管理，专项核算和归集安全生产费用，真实反映安全生产条件改善投入，定期对安全生产费用提取和使用情况进行内部审计。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "及时受理电力企业安全生产费用不按规定提取、使用等情况的检举和投诉，依法进行调查处理；",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "20d0371a32f3a17a66257c417f9720d43c28e07c2cd7c4e73c4d5eea7ab2aa51",
+    "originally_discovered_at": "2026-11-30T08:20:36+00:00"
   },
   {
     "id": "p_97ebc3b0f42fbe54ea",
@@ -21172,23 +21647,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-09-16",
-    "discovered_at": "2026-11-29T07:30:57+00:00",
+    "discovered_at": "2026-11-30T08:21:30+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1810da8dd720a905f6b79d2f50f792f6\",\"traceid\":\"2760823817959374578044297ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ac3cb2ca2e5c8a06e1316a147cd65f76\",\"traceid\":\"2760820817960268900293585e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1810da8dd720a905f6b79d2f50f792f6\",\"traceid\":\"2760823817959374578044297ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-n"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ac3cb2ca2e5c8a06e1316a147cd65f76\",\"traceid\":\"2760820817960268900293585e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-y"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1810da8dd720a905f6b79d2f50f792f6\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ac3cb2ca2e5c8a06e1316a147cd65f76\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -21209,7 +21684,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1810da8dd720a905f6b79d2f50f792f6\",\"traceid\":\"2760823817959374578044297ebbed\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-n",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ac3cb2ca2e5c8a06e1316a147cd65f76\",\"traceid\":\"2760820817960268900293585e5a49\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-y",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -21225,9 +21700,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "b20f3a964ee66518dfd935cd269e54476a9f75b49c2740a57ad8aed66a348d60",
+    "content_hash": "7da82b7b451695636c2e85beda769dd889ef37ea5b33eaa66e4489a1062929bd",
     "originally_discovered_at": "2026-10-15T07:58:15+00:00",
-    "updated_at": "2026-11-29T07:31:36+00:00"
+    "updated_at": "2026-11-30T08:21:53+00:00"
   },
   {
     "id": "p_5bce90bf594d95cb32",
