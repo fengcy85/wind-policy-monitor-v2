@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T16:27:21+00:00",
+  "generated_at": "2026-12-02T22:03:32+00:00",
   "period": {
     "days": 7,
-    "start": "2026-11-25",
-    "end": "2026-12-01"
+    "start": "2026-11-26",
+    "end": "2026-12-02"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -17,9 +17,9 @@
   ],
   "tag_counts": {
     "竞对资讯": 6,
-    "招标采购": 2,
+    "招标采购": 4,
     "市场机制": 1,
-    "电网建设": 3,
+    "电网建设": 2,
     "宏观政策": 0,
     "审批政策": 1
   },
@@ -48,9 +48,9 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
       "translated_title": "埃及红海沿岸500兆瓦风力发电场正在建设中",
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-02",
       "url": "https://qazaqgreen.com/en/news/world/4029/",
       "tags": [
         "招标采购",
@@ -69,140 +69,141 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Skyborn Sweden chief demands CfDs as 'clock ticking' on permitted offshore projects",
-      "translated_title": "Skyborn瑞典酋长要求CfD作为允许的境外项目的\"点滴\".",
-      "published_at": "2026-11-25",
-      "url": "https://www.rechargenews.com/interviews/skyborn-sweden-chief-demands-cfds-as-clock-ticking-on-permitted-offshore-projects/2-1-2078887",
+      "title": "House passes sweeping permitting bill, sending it to Trump onshore wind 02.12.2026",
+      "translated_title": "2026年12月2日,特朗普上岸风",
+      "published_at": "2026-12-02",
+      "url": "https://www.rechargenews.com/onshore-wind/house-passes-sweeping-permitting-bill-sending-it-to-trump/2-1-2082462",
       "tags": [
         "竞对资讯",
+        "招标采购",
         "审批政策"
       ],
       "competitors": [
-        "Skyborn"
+        "GE Vernova",
+        "RWE",
+        "TotalEnergies"
       ],
-      "monitor_reason": "审批/许可节点 · 竞对项目动态 · 标题明确风电",
+      "monitor_reason": "正文含招标/采购 · 审批/许可节点 · 竞对项目动态 · 标题明确风电",
       "signals": [
         "竞对资讯",
-        "审批政策",
-        "Skyborn"
+        "招标采购",
+        "GE Vernova"
       ],
       "rank": 3,
-      "importance_reason": "竞对资讯 · 审批政策 · Skyborn"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "RWE and KKR commit £12 billion to UK offshore wind",
-      "translated_title": "RWE和KKR为英国近海风力公司承诺投入120亿英镑",
-      "published_at": "2026-11-25",
-      "url": "https://qazaqgreen.com/en/news/world/4012/",
-      "tags": [
-        "竞对资讯",
-        "电网建设"
-      ],
-      "competitors": [
-        "RWE"
-      ],
-      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "2.8 GW",
-        "竞对资讯",
-        "电网建设"
-      ],
-      "rank": 4,
-      "importance_reason": "2.8 GW · 竞对资讯 · 电网建设"
+      "importance_reason": "竞对资讯 · 招标采购 · GE Vernova"
     },
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "RWE, TotalEnergies bundle German sites to create 5GW offshore wind cluster",
-      "translated_title": "RWE,Total Energys 捆绑德国网站,以创建5GW近海风群",
-      "published_at": "2026-12-01",
-      "url": "https://www.rechargenews.com/offshore-wind/rwe-totalenergies-bundle-german-sites-to-create-5gw-offshore-wind-cluster/2-1-2081873",
+      "title": "RWE CEO warns Germany's grid plan may push wind and solar investment overseas",
+      "translated_title": "RWE CEO警告德国的电网计划可能会将风和太阳能投资推向海外.",
+      "published_at": "2026-11-30",
+      "url": "https://www.rechargenews.com/policy/rwe-ceo-warns-germanys-grid-plan-may-push-wind-and-solar-investment-overseas/2-1-2081295",
       "tags": [
-        "竞对资讯"
+        "竞对资讯",
+        "电网建设"
       ],
       "competitors": [
-        "RWE",
-        "TotalEnergies"
-      ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "5 GW",
-        "竞对资讯",
         "RWE"
       ],
-      "rank": 5,
-      "importance_reason": "5 GW · 竞对资讯 · RWE"
+      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · 标题明确风电",
+      "signals": [
+        "竞对资讯",
+        "电网建设",
+        "RWE"
+      ],
+      "rank": 4,
+      "importance_reason": "竞对资讯 · 电网建设 · RWE"
     },
     {
       "country": "全球",
       "source_name": "Renewables Now",
-      "title": "Canada's Innergex joins 1-GW wind farm partnership in Quebec",
-      "translated_title": "加拿大的Innergex公司加入了魁北克的1-GW风电场伙伴关系",
-      "published_at": "2026-11-25",
-      "url": "https://renewablesnow.com/news/canadas-innergex-joins-1-gw-wind-farm-partnership-in-quebec-1305580/",
+      "title": "Vestas books 141 MW of wind turbine orders in Romania, Germany",
+      "translated_title": "Vestas书141兆瓦风电机组订单在罗马尼亚,德国",
+      "published_at": "2026-12-02",
+      "url": "https://renewablesnow.com/news/vestas-books-141-mw-of-wind-turbine-orders-in-romania-germany-1306016/",
+      "tags": [
+        "竞对资讯",
+        "招标采购"
+      ],
+      "competitors": [
+        "Vestas",
+        "ReNew"
+      ],
+      "monitor_reason": "招标/采购节点 · 竞对项目动态 · 标题明确风电",
+      "signals": [
+        "141 MW",
+        "竞对资讯",
+        "招标采购"
+      ],
+      "rank": 5,
+      "importance_reason": "141 MW · 竞对资讯 · 招标采购"
+    },
+    {
+      "country": "全球",
+      "source_name": "Renewables Now",
+      "title": "Second stage of 1.33-GW Victoria wind farm runs at full capacity",
+      "translated_title": "1.33-GW维多利亚风力发电场第二阶段满负荷运行",
+      "published_at": "2026-12-02",
+      "url": "https://renewablesnow.com/news/second-stage-of-1-33-gw-victoria-wind-farm-runs-at-full-capacity-1306020/",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
         "ReNew"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "1.3 GW",
+        "竞对资讯",
+        "ReNew"
+      ],
+      "rank": 6,
+      "importance_reason": "1.3 GW · 竞对资讯 · ReNew"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "02.12.2026 Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
+      "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
+      "published_at": "2026-12-02",
+      "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "TotalEnergies"
       ],
       "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
         "1 GW",
         "竞对资讯",
-        "ReNew"
-      ],
-      "rank": 6,
-      "importance_reason": "1 GW · 竞对资讯 · ReNew"
-    },
-    {
-      "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "CIP awards onshore substation contract for Fengmiao II off Taiwan",
-      "translated_title": "CIP为台湾外的凤鸣二号公司提供岸上分站合同",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/cip-awards-onshore-substation-contract-for-fengmiao-ii-off-taiwan-1305804/",
-      "tags": [
-        "竞对资讯",
-        "电网建设"
-      ],
-      "competitors": [
-        "CIP",
-        "ReNew"
-      ],
-      "monitor_reason": "电网/送出建设 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "电网建设",
-        "CIP"
+        "TotalEnergies"
       ],
       "rank": 7,
-      "importance_reason": "竞对资讯 · 电网建设 · CIP"
+      "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
     },
     {
       "country": "全球",
       "source_name": "Renewables Now",
-      "title": "Ocean Winds installs all turbines at 500-MW French offshore wind farm",
-      "translated_title": "在500兆瓦的法国近海风力场安装所有风机",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/ocean-winds-installs-all-turbines-at-500-mw-french-offshore-wind-farm-1305782/",
+      "title": "Shell signs PPAs for 690 MW from Norfolk Vanguard offshore wind projects",
+      "translated_title": "诺福克前卫海上风力项目690兆瓦的壳牌PPA",
+      "published_at": "2026-12-02",
+      "url": "https://renewablesnow.com/news/shell-signs-ppas-for-690-mw-from-norfolk-vanguard-offshore-wind-projects-1306012/",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
-        "ReNew",
-        "Ocean Winds"
+        "ReNew"
       ],
       "monitor_reason": "竞对项目动态 · 500MW+项目 · 标题明确风电",
       "signals": [
-        "500 MW",
+        "690 MW",
         "竞对资讯",
         "ReNew"
       ],
       "rank": 8,
-      "importance_reason": "500 MW · 竞对资讯 · ReNew"
+      "importance_reason": "690 MW · 竞对资讯 · ReNew"
     }
   ]
 }
