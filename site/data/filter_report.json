@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-06T07:50:18+00:00",
-  "before": 547,
-  "kept": 482,
-  "filtered_out": 65,
+  "generated_at": "2026-12-07T08:23:41+00:00",
+  "before": 545,
+  "kept": 483,
+  "filtered_out": 62,
   "tag_counts": {
-    "竞对资讯": 410,
     "招标采购": 110,
-    "审批政策": 52,
     "电网建设": 35,
+    "竞对资讯": 411,
+    "审批政策": 52,
     "宏观政策": 5,
     "市场机制": 18
   },
   "rejected_examples": [
     {
-      "title": "Poland's defence min opening up space for onshore wind",
+      "title": "Lacour Energy seeks enviro nod for 736-MW Aussie wind-BESS park",
       "source_name": "Renewables Now",
-      "published_at": "2026-12-04",
-      "url": "https://renewablesnow.com/news/polands-defence-min-opening-up-space-for-onshore-wind-1306199/",
+      "published_at": "2026-12-07",
+      "url": "https://renewablesnow.com/news/lacour-energy-seeks-enviro-nod-for-736-mw-aussie-wind-bess-park-1306229/",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Enercon to service 150 MW of Statkraft's wind parks in Brazil",
-      "source_name": "Renewables Now",
-      "published_at": "2026-12-04",
-      "url": "https://renewablesnow.com/news/enercon-to-service-150-mw-of-statkrafts-wind-parks-in-brazil-1306195/",
+      "title": "Dubai to test wind turbines to power traffic lights and street lamps",
+      "source_name": "QazaqGreen",
+      "published_at": "2026-12-07",
+      "url": "https://qazaqgreen.com/en/news/world/4025/",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -39,26 +39,6 @@
       "url": "https://windeurope.org/news/windeurope-regrets-the-outcome-of-negotiations-on-extending-the-eus-carbon-border-adjustment-mechanism-cbam/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "UK backs 'super batteries' and first pumped hydro in decades to help store wasted wind",
-      "source_name": "Recharge",
-      "published_at": "2026-12-04",
-      "url": "https://www.rechargenews.com/energy-storage/uk-backs-super-batteries-and-first-pumped-hydro-in-decades-to-help-store-wasted-wind/2-1-2084190",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Major UK wind farm knocked offline by equipment failure",
-      "source_name": "Recharge",
-      "published_at": "2026-12-04",
-      "url": "https://www.rechargenews.com/accidents-and-casualties/major-uk-wind-farm-knocked-offline-by-equipment-failure/2-1-2084487",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -76,16 +56,6 @@
       "source_name": "Recharge",
       "published_at": "2026-12-03",
       "url": "https://www.rechargenews.com/analysis/green-leaning-party-could-tilt-swedens-new-government-more-towards-wind-power/2-1-2082890",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Dubai to test wind turbines to power traffic lights and street lamps",
-      "source_name": "QazaqGreen",
-      "published_at": "2026-12-02",
-      "url": "https://qazaqgreen.com/en/news/world/4025/",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -132,7 +102,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
+      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -141,7 +111,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
+      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -223,16 +193,6 @@
       ]
     },
     {
-      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -243,20 +203,20 @@
       ]
     },
     {
-      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
+      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -277,6 +237,16 @@
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
       "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=425",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -401,7 +371,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/finance",
+      "url": "https://www.aa.com.tr/en/energy/renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -410,19 +380,9 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/renewable",
+      "url": "https://www.aa.com.tr/en/energy/finance",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "TERI Estimates India's Onshore Wind Potential at 2,933.9 GW at 200 m - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-03",
-      "url": "https://www.energetica-india.net/news/teri-estimates-indias-onshore-wind-potential-at-29339-gw-at-200-m",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -430,6 +390,16 @@
       "source_name": "Energetica India – Wind Power",
       "published_at": "2026-11-03",
       "url": "https://www.energetica-india.net/news/kpi-green-energy-signs-300-mw-wind-power-ppa-with-sjvn",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "TERI Estimates India's Onshore Wind Potential at 2,933.9 GW at 200 m - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-03",
+      "url": "https://www.energetica-india.net/news/teri-estimates-indias-onshore-wind-potential-at-29339-gw-at-200-m",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -458,7 +428,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -467,7 +437,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
       "reasons": [
         "风电相关性不足"
       ]
