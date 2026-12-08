@@ -1,5 +1,175 @@
 [
   {
+    "id": "p_52c62f1fb7e07213a1",
+    "title": "北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知",
+    "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261208_4976419.html",
+    "source_id": "cn_1003b870a030",
+    "source_name": "北京市经济和信息化局",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-08",
+    "discovered_at": "2026-12-08T10:52:48+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "供应链、ESG及碳足迹"
+    ],
+    "primary_dimension": "供应链、ESG及碳足迹",
+    "source_excerpt": "各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "申报单位产品应符合《智能网联新能源汽车产业发展“十五五”规划》重点领域，与整车企业形成“首测试”“首应用”合作关系，在整车企业实现首试首用。"
+      }
+    ],
+    "impact_design": "根据“各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业…”的文本线索，产品设计核查路径：复核碳足迹、物料追溯、供应链披露和LCA文档。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查绿色采购、供应商披露及产品碳足迹对招投标的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核碳足迹、物料追溯、供应链披露和LCA文档；核查绿色采购、供应商披露及产品碳足迹对招投标的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "供应链与采购、法务与合规、国际销售",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "申报单位产品应符合《智能网联新能源汽车产业发展“十五五”规划》重点领域，与整车企业形成“首测试”“首应用”合作关系，在整车企业实现首试首用。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "a3024bec3ff5d981974599c74e40f1dc09c309c9e40130271e6aabbbc2a8cc14",
+    "originally_discovered_at": "2026-12-08T10:52:48+00:00"
+  },
+  {
+    "id": "p_a2f312476988188ed8",
+    "title": "北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知",
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html",
+    "source_id": "cn_8101686d3883",
+    "source_name": "北京市人民政府",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-08",
+    "discovered_at": "2026-12-08T10:52:48+00:00",
+    "doc_type": "历史版本／失效",
+    "dimensions": [
+      "供应链、ESG及碳足迹"
+    ],
+    "primary_dimension": "供应链、ESG及碳足迹",
+    "source_excerpt": "政务公开 > 政策服务 > 政策文件 [主题分类] 工业、交通/其他 [发文机构] 北京市经济和信息化局 [联合发文单位] [实施日期] [成文日期] 2026-12-08 [发文字号] 〔〕 号 [废止日期] [发布日期] 2026-12-08 [有效性] 是 [文件来源] 政府公报 年 第期(总第期) 北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知 附件：北京市智能网联汽车领域新技术新产品上车应用申报表 PDF格式下载 收藏 取消收藏 打印 字号： 大 中 小 各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "政务公开 > 政策服务 > 政策文件 [主题分类] 工业、交通/其他 [发文机构] 北京市经济和信息化局 [联合发文单位] [实施日期] [成文日期] 2026-12-08 [发文字号] 〔〕 号 [废止日期] [发布日期] 2026-12-08 [有效性] 是 [文件来源] 政府公报 年 第期(总第期) 北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知 附件：北京市智能网联汽车领域新技术新产品上车应用申报表 PDF格式下载 收藏 取消收藏 打印 字号： 大 中 小 各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "申报单位产品应符合《智能网联新能源汽车产业发展“十五五”规划》重点领域，与整车企业形成“首测试”“首应用”合作关系，在整车企业实现首试首用。"
+      }
+    ],
+    "impact_design": "根据“政务公开 > 政策服务 > 政策文件 [主题分类] 工业、交通/其他 [发文机构] 北京市经济和信息化局 [联合发文单位] [实施日期] [成文日期] 2026-12-0…”的文本线索，产品设计核查路径：复核碳足迹、物料追溯、供应链披露和LCA文档。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查绿色采购、供应商披露及产品碳足迹对招投标的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核碳足迹、物料追溯、供应链披露和LCA文档；核查绿色采购、供应商披露及产品碳足迹对招投标的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：政务公开 > 政策服务 > 政策文件 [主题分类] 工业、交通/其他 [发文机构] 北京市经济和信息化局 [联合发文单位] [实施日期] [成文日期] 2026-12-08 [发文字号] 〔〕 号 [废止日期] [发布日期] 2026-12-08 [有效性] 是 [文件来源] 政府公报 年 第期(总第期) 北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知 附件：北京市智能",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "供应链与采购、法务与合规、国际销售",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "政务公开 > 政策服务 > 政策文件 [主题分类] 工业、交通/其他 [发文机构] 北京市经济和信息化局 [联合发文单位] [实施日期] [成文日期] 2026-12-08 [发文字号] 〔〕 号 [废止日期] [发布日期] 2026-12-08 [有效性] 是 [文件来源] 政府公报 年 第期(总第期) 北京市经济和信息化局关于征集智能网联汽车领域新技术新产品上车应用项目的通知 附件：北京市智能网联汽车领域新技术新产品上车应用申报表 PDF格式下载 收藏 取消收藏 打印 字号： 大 中 小 各有关单位 ： 为推动北京市智能网联新能源汽车产业高质量发展，加快新技术新产品在整车场景的验证和应用，提升产业链供应链协同水平和自主可控能力，按照《智能网联新能源汽车产业发展“十五五”规划》有关部署，现面向智能网联汽车领域征集可开展上车应用的新技术新产品。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "申报单位产品应符合《智能网联新能源汽车产业发展“十五五”规划》重点领域，与整车企业形成“首测试”“首应用”合作关系，在整车企业实现首试首用。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "444a4574c2a1d735ea5912eb806d03266d563342fb8f687554875ee174e035b7",
+    "originally_discovered_at": "2026-12-08T10:52:48+00:00"
+  },
+  {
     "id": "p_b79fa994990038d7f0",
     "title": "贵州省能源局关于公务用车保障服务供应商优选工作的公告",
     "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261204_91178154.html",
@@ -4712,6 +4882,130 @@
     "originally_discovered_at": "2026-11-20T07:24:14+00:00"
   },
   {
+    "id": "p_cd3a6a44023415f8a9",
+    "title": "[现行有效] 关于公布本市2027年新能源增量项目机制电价竞价结果的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261119_4952538.htm",
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-11-19",
+    "discovered_at": "2026-12-08T10:52:49+00:00",
+    "doc_type": "历史版本／失效",
+    "dimensions": [
+      "可再生能源开发与电价"
+    ],
+    "primary_dimension": "可再生能源开发与电价",
+    "source_excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-19 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-19 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革委员会关于本市2027年新能源增量项目机制电价竞价有关事项的通知》（京发改〔20"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "现就竞价结果及有关事项通知如下： 一、经公开竞价和结果公示，2027年本市新能源机制电价竞价结果为：纳入机制的新能源增量项目共5372个，其中集中式项目2个、分布式项目5370个，机制电量入选规模5."
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、请国网北京市电力公司按照《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）要求做好机制电价的结算工作，政策执行相关情况请及时报我委。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "附件：北京市2027年新能源增量项目机制电价竞价结果 北京市发展和改革委员会 2026年11月17日"
+      }
+    ],
+    "impact_design": "根据“[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号]…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-19 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "市场战略、国际销售、项目开发",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-19 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革委员会关于本市2027年新能源增量项目机制电价竞价有关事项的通知》（京发改〔20",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "现就竞价结果及有关事项通知如下： 一、经公开竞价和结果公示，2027年本市新能源机制电价竞价结果为：纳入机制的新能源增量项目共5372个，其中集中式项目2个、分布式项目5370个，机制电量入选规模5.",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、请国网北京市电力公司按照《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）要求做好机制电价的结算工作，政策执行相关情况请及时报我委。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "附件：北京市2027年新能源增量项目机制电价竞价结果 北京市发展和改革委员会 2026年11月17日",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "7e5d100428c030a665dce2dbf090db73311330d8cb0b5877a190fbf337d1061c",
+    "originally_discovered_at": "2026-11-20T07:06:02+00:00",
+    "updated_at": "2026-12-08T11:11:22+00:00"
+  },
+  {
     "id": "p_e817c04c686664c27b",
     "title": "福建省工业和信息化厅等八部门关于印发《福建省服务型制造创新发展行动计划（2026—2028年）》的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202612/t20261201_7256968.htm",
@@ -5365,129 +5659,6 @@
     "article_evidence_available": true,
     "content_hash": "b77a0f1a07a3d81878ea9ff8e16a234b144e147979f5dac5b14923cf61f957fc",
     "originally_discovered_at": "2026-11-24T09:53:05+00:00"
-  },
-  {
-    "id": "p_cd3a6a44023415f8a9",
-    "title": "[现行有效] 关于公布本市2027年新能源增量项目机制电价竞价结果的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261119_4952538.htm",
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "region": "中国",
-    "country": "中国",
-    "province": "北京市",
-    "published_at": "2026-11-18",
-    "discovered_at": "2026-11-20T07:06:02+00:00",
-    "doc_type": "历史版本／失效",
-    "dimensions": [
-      "可再生能源开发与电价"
-    ],
-    "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-18 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革",
-    "clauses": [
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-18 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革委员会关于本市2027年新能源增量项目机制电价竞价有关事项的通知》（京发改〔20"
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "现就竞价结果及有关事项通知如下： 一、经公开竞价和结果公示，2027年本市新能源机制电价竞价结果为：纳入机制的新能源增量项目共5372个，其中集中式项目2个、分布式项目5370个，机制电量入选规模5."
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "二、请国网北京市电力公司按照《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）要求做好机制电价的结算工作，政策执行相关情况请及时报我委。"
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "附件：北京市2027年新能源增量项目机制电价竞价结果 北京市发展和改革委员会 2026年11月17日"
-      }
-    ],
-    "impact_design": "根据“[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号]…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
-    "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
-    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-18 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《",
-    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
-    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
-    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
-    "responsible_teams": "市场战略、国际销售、项目开发",
-    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
-    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
-    "importance": {
-      "status": "证据不足，待条款级评分",
-      "D": null,
-      "B": null,
-      "C": null,
-      "A": null,
-      "U": null,
-      "score": null,
-      "priority": null,
-      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
-    },
-    "clause_scoring": [
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "[主题分类] 国民经济管理、国有资产监管/物价 [发文机构] 北京市发展和改革委员会 [实施日期] 2026-11-17 [成文日期] 2026-11-17 [发文字号] 京发改 〔2026〕 1909号 [废止日期] [发布日期] 2026-11-18 [有效性] 现行有效 关于公布本市2027年新能源增量项目机制电价竞价结果的通知 分享: X 国网北京市电力公司、各新能源发电项目主体： 根据《国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知》（发改价格〔2025〕136号）、《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）、《北京市发展和改革委员会关于本市2027年新能源增量项目机制电价竞价有关事项的通知》（京发改〔20",
-        "importance": {
-          "status": "证据不足，待条款级评分",
-          "D": null,
-          "B": null,
-          "C": null,
-          "A": null,
-          "U": null,
-          "score": null,
-          "priority": null,
-          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
-        }
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "现就竞价结果及有关事项通知如下： 一、经公开竞价和结果公示，2027年本市新能源机制电价竞价结果为：纳入机制的新能源增量项目共5372个，其中集中式项目2个、分布式项目5370个，机制电量入选规模5.",
-        "importance": {
-          "status": "证据不足，待条款级评分",
-          "D": null,
-          "B": null,
-          "C": null,
-          "A": null,
-          "U": null,
-          "score": null,
-          "priority": null,
-          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
-        }
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "二、请国网北京市电力公司按照《北京市发展和改革委员会 北京市城市管理委员会关于印发<北京市深化新能源上网电价市场化改革工作实施方案>的通知》（京发改规〔2025〕5号）要求做好机制电价的结算工作，政策执行相关情况请及时报我委。",
-        "importance": {
-          "status": "证据不足，待条款级评分",
-          "D": null,
-          "B": null,
-          "C": null,
-          "A": null,
-          "U": null,
-          "score": null,
-          "priority": null,
-          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
-        }
-      },
-      {
-        "clause": "条款编号待核对",
-        "excerpt": "附件：北京市2027年新能源增量项目机制电价竞价结果 北京市发展和改革委员会 2026年11月17日",
-        "importance": {
-          "status": "证据不足，待条款级评分",
-          "D": null,
-          "B": null,
-          "C": null,
-          "A": null,
-          "U": null,
-          "score": null,
-          "priority": null,
-          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
-        }
-      }
-    ],
-    "verification_status": "待人工复核原文和适用范围",
-    "article_evidence_available": true,
-    "content_hash": "63418d6533b35ae2c3ff903cfd8909a4fb6602f330f6457479a90f3b6aa1fd1d",
-    "originally_discovered_at": "2026-11-20T07:06:02+00:00"
   },
   {
     "id": "p_4216d43aa02044889d",
@@ -7640,23 +7811,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-11-10",
-    "discovered_at": "2026-12-07T08:14:29+00:00",
+    "discovered_at": "2026-12-08T11:09:48+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"953fbf7ae32bd7fbaec191fbbea4bfc8\",\"traceid\":\"2760776317966312689426768e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"dbecf74086c1e37a4440a505e168999e\",\"traceid\":\"276077c117967281888302293ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"953fbf7ae32bd7fbaec191fbbea4bfc8\",\"traceid\":\"2760776317966312689426768e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-S"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"dbecf74086c1e37a4440a505e168999e\",\"traceid\":\"276077c117967281888302293ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-2"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"953fbf7ae32bd7fbaec191fbbea4bfc8\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"dbecf74086c1e37a4440a505e168999e\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -7677,7 +7848,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"953fbf7ae32bd7fbaec191fbbea4bfc8\",\"traceid\":\"2760776317966312689426768e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-S",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"dbecf74086c1e37a4440a505e168999e\",\"traceid\":\"276077c117967281888302293ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-2",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -7693,9 +7864,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "137d700fa6f47d7a726fb8e0e6ff3a88cf11ea19ae8503f1a4cd9a8031dff699",
+    "content_hash": "ce9db314698e1326b074fa1dc463ffe58de4ecae71a63d411f3f700a4e8db993",
     "originally_discovered_at": "2026-11-10T07:28:23+00:00",
-    "updated_at": "2026-12-07T08:15:16+00:00"
+    "updated_at": "2026-12-08T11:11:22+00:00"
   },
   {
     "id": "p_e7a27cf1b5c4377d01",
@@ -20155,23 +20326,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-10-09",
-    "discovered_at": "2026-12-07T08:14:31+00:00",
+    "discovered_at": "2026-12-08T11:09:52+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "并网技术规范"
     ],
     "primary_dimension": "并网技术规范",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b3e8e4fbf10192832ea90c94df34409b\",\"traceid\":\"2760776317966312710676876e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"276077c117967281921202389ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b3e8e4fbf10192832ea90c94df34409b\",\"traceid\":\"2760776317966312710676876e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-i"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"276077c117967281921202389ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-V"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核故障穿越、无功、频率响应及控制软件是否需适配；核对并网测试责任、接入确认、认证时间及合同里程碑 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b3e8e4fbf10192832ea90c94df34409b\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -20192,7 +20363,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b3e8e4fbf10192832ea90c94df34409b\",\"traceid\":\"2760776317966312710676876e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-i",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"276077c117967281921202389ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-V",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -20208,9 +20379,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "d02fc6a7d8eccb3654cf88930b3cbfb50b7627f57a300696e21db4764168c324",
+    "content_hash": "c57f869239776bc27a5e6e5617184f71233cd0f0576fd98891bccd94c0a091bf",
     "originally_discovered_at": "2026-10-15T07:58:14+00:00",
-    "updated_at": "2026-12-07T08:15:16+00:00"
+    "updated_at": "2026-12-08T11:11:22+00:00"
   },
   {
     "id": "p_f83c69d35a9d682cd7",
@@ -24267,23 +24438,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-09-16",
-    "discovered_at": "2026-12-07T08:14:31+00:00",
+    "discovered_at": "2026-12-08T11:09:53+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"fb1cae529baa9139bbedafc5978aee51\",\"traceid\":\"2760776317966312717066899e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"02e7bbcf5ddca5b881fdfe46811e9d61\",\"traceid\":\"276077c117967281931332414ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"fb1cae529baa9139bbedafc5978aee51\",\"traceid\":\"2760776317966312717066899e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-c"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"02e7bbcf5ddca5b881fdfe46811e9d61\",\"traceid\":\"276077c117967281931332414ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-1"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"fb1cae529baa9139bbedafc5978aee51\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"02e7bbcf5ddca5b881fdfe46811e9d61\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -24304,7 +24475,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"fb1cae529baa9139bbedafc5978aee51\",\"traceid\":\"2760776317966312717066899e4910\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-c",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"02e7bbcf5ddca5b881fdfe46811e9d61\",\"traceid\":\"276077c117967281931332414ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-1",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -24320,9 +24491,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "d2f42a37dd76d0a50f75dec8e57b9bebfe6388af29288988f1cfa9537f9b6d41",
+    "content_hash": "ceceb64fe5963f66504295699fd9b4fe5d3a160bf474804fe2d7ce3611b0fbe3",
     "originally_discovered_at": "2026-10-15T07:58:15+00:00",
-    "updated_at": "2026-12-07T08:15:16+00:00"
+    "updated_at": "2026-12-08T11:11:22+00:00"
   },
   {
     "id": "p_5bce90bf594d95cb32",
