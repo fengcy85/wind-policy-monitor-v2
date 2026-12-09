@@ -1,5 +1,38 @@
 [
   {
+    "id": "p_9deb5d931eb6ca7659",
+    "title": "广东汕头：到2030年力争启动10GW海上风电 新增并网装机300万千瓦",
+    "url": "https://news.bjx.com.cn/html/20261209/1523325.shtml",
+    "published_at": "2026-12-09",
+    "date_evidence": "发布日期依据待核对",
+    "region": "国内",
+    "country": "中国",
+    "source_name": "北极星风力发电网｜风电政策",
+    "doc_type": "行业政策线索（待官方原文核验）",
+    "validity_status": "效力待核验",
+    "verification_status": "行业转载线索，需核对官方政策原文",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"d99ed0c3a3711c0e9f1c038404079bdb\",\"traceid\":\"2760774017968156083192061e2295\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "dimensions": [
+      "并网技术规范",
+      "海上风电专项政策"
+    ],
+    "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "analysis_method": "规则辅助初筛·待人工核验",
+    "ai_application_note": "",
+    "content_hash": "5ff8ac07c69b0838a43d46699943f7f8f72bf5dfb13a2726970d796d6f1851c6",
+    "importance_score": null,
+    "importance_level": "",
+    "design_relevance": 2,
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"d99ed0c3a3711c0e9f1c038404079bdb\",\"traceid\":\"2760774017968156083192061e2295\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-U"
+      }
+    ]
+  },
+  {
     "id": "p_4f4faaee6c14786d0e",
     "title": "北京市发展和改革委员会关于征集智能电网国家科技重大专项专题攻关公开项目的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261112_4943516.html",
@@ -102,7 +135,7 @@
     "doc_type": "行业政策线索（待官方原文核验）",
     "validity_status": "效力待核验",
     "verification_status": "行业转载线索，需核对官方政策原文",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"276077c117967281921202389ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"14279e3c1753b693003f45b3757bdf7d\",\"traceid\":\"2760774017968156145362221e2295\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "dimensions": [
       "并网技术规范"
     ],
@@ -111,14 +144,14 @@
     "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
     "analysis_method": "规则辅助初筛·待人工核验",
     "ai_application_note": "",
-    "content_hash": "c57f869239776bc27a5e6e5617184f71233cd0f0576fd98891bccd94c0a091bf",
+    "content_hash": "a4993a47a965e2fbe60b329f5604208b7b5839b81760b56b90b2c493de0c01ed",
     "importance_score": null,
     "importance_level": "",
     "design_relevance": 1,
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"b6df9e00adac535489d233d60dfd4db6\",\"traceid\":\"276077c117967281921202389ee5c7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-V"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"14279e3c1753b693003f45b3757bdf7d\",\"traceid\":\"2760774017968156145362221e2295\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-v"
       }
     ]
   },
