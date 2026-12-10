@@ -1,45 +1,44 @@
 {
-  "generated_at": "2026-12-09T11:35:07+00:00",
-  "before": 557,
-  "kept": 496,
-  "filtered_out": 61,
+  "generated_at": "2026-12-10T14:46:12+00:00",
+  "before": 560,
+  "kept": 505,
+  "filtered_out": 55,
   "tag_counts": {
-    "招标采购": 115,
-    "电网建设": 36,
-    "竞对资讯": 419,
+    "竞对资讯": 429,
+    "电网建设": 37,
+    "招标采购": 117,
+    "市场机制": 19,
     "审批政策": 55,
-    "宏观政策": 5,
-    "市场机制": 18
+    "宏观政策": 5
   },
   "rejected_examples": [
     {
-      "title": "Inside the £500m plan to capture Britain's excess wind power",
+      "title": "'Difficult and dangerous': an investor's dream wind robot",
       "source_name": "Recharge",
-      "published_at": "2026-12-09",
-      "url": "https://www.rechargenews.com/interviews/inside-the-500m-plan-to-capture-britains-excess-wind-power/2-1-2081105",
+      "published_at": "2026-12-10",
+      "url": "https://www.rechargenews.com/interviews/difficult-and-dangerous-an-investors-dream-wind-robot/2-1-2086757",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Chinese turbine makers quadruple overseas installations as Europe's wind sector sounds alarm",
+      "title": "Death at wind farm after crane falls off mountain ridge",
       "source_name": "Recharge",
-      "published_at": "2026-12-09",
-      "url": "https://www.rechargenews.com/china/chinese-turbine-makers-quadruple-overseas-installations-as-europes-wind-sector-sounds-alarm/2-1-2086246",
+      "published_at": "2026-12-10",
+      "url": "https://www.rechargenews.com/accidents-and-casualties/death-at-wind-farm-after-crane-falls-off-mountain-ridge/2-1-2086777",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Trungnam Group được chấp thuận đầu tư dự án điện gió (tại Vĩnh Long) và điện mặt trời (tại Trà Vinh)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-12-09",
-      "url": "https://nangluongvietnam.vn/trungnam-group-duoc-chap-thuan-dau-tu-du-an-dien-gio-tai-vinh-long-va-dien-mat-troi-tai-tra-vinh-37025.html",
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-12-10",
+      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
       "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
+        "风电相关性不足"
       ]
     },
     {
@@ -49,16 +48,6 @@
       "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
       "reasons": [
         "正文明确涉及风电"
-      ]
-    },
-    {
-      "title": "Pentagon clears way for over 100 US wind projects to move forward",
-      "source_name": "Recharge",
-      "published_at": "2026-12-08",
-      "url": "https://www.rechargenews.com/legal/pentagon-clears-way-for-over-100-us-wind-projects-to-move-forward/2-1-2085640",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -78,16 +67,6 @@
       "url": "https://windeurope.org/news/windeurope-regrets-the-outcome-of-negotiations-on-extending-the-eus-carbon-border-adjustment-mechanism-cbam/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Major UK wind farm knocked offline by equipment failure",
-      "source_name": "Recharge",
-      "published_at": "2026-12-04",
-      "url": "https://www.rechargenews.com/accidents-and-casualties/major-uk-wind-farm-knocked-offline-by-equipment-failure/2-1-2084487",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -116,24 +95,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {
@@ -204,16 +165,6 @@
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "New Chapter – International Promotion of ASEE 2027–Australia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -233,6 +184,16 @@
       ]
     },
     {
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -243,20 +204,20 @@
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -303,15 +264,6 @@
       ]
     },
     {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-13",
-      "url": "https://renewablewatch.in/2025/10/28/interview-with-pratik-agarwal-the-sector-is-set-to-become-greener-smarter-and-more-resilient/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Closer alignment between UK and EU on energy policy will cut bills and boost energy security",
       "source_name": "WindEurope",
       "published_at": "2026-11-12",
@@ -343,19 +295,36 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/10/12/hydrogen-highways-can-green-hydrogen-power-indias-freight-future/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
     },
     {
-      "title": "Datta Infra Group Signs 100 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-09",
-      "url": "https://www.energetica-india.net/news/datta-infra-group-signs-100-mw-wind-ppa-with-sjvn",
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/10/12/hydrogen-highways-can-green-hydrogen-power-indias-freight-future/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -363,16 +332,6 @@
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-07",
       "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-van-canh-2-tinh-gia-lai-36884.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-06",
-      "url": "https://www.energetica-india.net/news/datta-infra-signs-110-mw-wind-ppa-with-sjvn",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -406,16 +365,6 @@
       ]
     },
     {
-      "title": "KPI Green Energy Signs 300 MW Wind Power PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-03",
-      "url": "https://www.energetica-india.net/news/kpi-green-energy-signs-300-mw-wind-power-ppa-with-sjvn",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
@@ -434,15 +383,6 @@
       ]
     },
     {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Türkiye's wind power capacity could save $4B each year on natural gas imports",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
@@ -450,6 +390,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -570,15 +519,6 @@
       "source_name": "WindInsider",
       "published_at": "2026-09-22",
       "url": "https://windinsider.com/2026/09/22/aptel-clarifies-cerc-arbitration-powers-and-corrects-dvc-judgment-interpretation/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Clean Growth: Telangana’s diversified renewable energy approach critical to the 2047 vision",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-09-04",
-      "url": "https://renewablewatch.in/2026/09/04/clean-growth-telanganas-diversified-renewable-energy-approach-critical-to-the-2047-vision/",
       "reasons": [
         "风电相关性不足"
       ]
