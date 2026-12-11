@@ -1,35 +1,24 @@
 {
-  "generated_at": "2026-12-10T14:46:12+00:00",
-  "before": 560,
-  "kept": 505,
-  "filtered_out": 55,
+  "generated_at": "2026-12-11T15:37:17+00:00",
+  "before": 564,
+  "kept": 511,
+  "filtered_out": 53,
   "tag_counts": {
-    "竞对资讯": 429,
-    "电网建设": 37,
-    "招标采购": 117,
+    "招标采购": 120,
+    "电网建设": 38,
+    "竞对资讯": 431,
     "市场机制": 19,
     "审批政策": 55,
     "宏观政策": 5
   },
   "rejected_examples": [
     {
-      "title": "'Difficult and dangerous': an investor's dream wind robot",
-      "source_name": "Recharge",
-      "published_at": "2026-12-10",
-      "url": "https://www.rechargenews.com/interviews/difficult-and-dangerous-an-investors-dream-wind-robot/2-1-2086757",
+      "title": "Free subscription magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-12-11",
+      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
       "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Death at wind farm after crane falls off mountain ridge",
-      "source_name": "Recharge",
-      "published_at": "2026-12-10",
-      "url": "https://www.rechargenews.com/accidents-and-casualties/death-at-wind-farm-after-crane-falls-off-mountain-ridge/2-1-2086777",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
+        "正文明确涉及风电"
       ]
     },
     {
@@ -39,15 +28,6 @@
       "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Free subscription magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-12-09",
-      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
-      "reasons": [
-        "正文明确涉及风电"
       ]
     },
     {
@@ -234,20 +214,20 @@
       ]
     },
     {
-      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -295,7 +275,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -304,7 +284,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
