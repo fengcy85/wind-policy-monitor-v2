@@ -3,7 +3,7 @@
     "id": "intl_b0c274b1a8eb",
     "name": "Adilet 哈萨克法规库",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:19+00:00",
+    "checked_at": "2026-12-14T13:55:53+00:00",
     "found_count": 0,
     "candidate_links": 5,
     "candidate_dated_links": 0,
@@ -40,7 +40,7 @@
         "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=U&forms=decree",
         "method": "http",
         "status": "failed",
-        "error": "SSLError: HTTPSConnectionPool(host='adilet.zan.kz', port=443): Max retries exceeded with url: /search?sort=adoption_date_desc&ngr=U&forms=decree (Caused by SSLE"
+        "error": "ConnectionError: HTTPSConnectionPool(host='adilet.zan.kz', port=443): Max retries exceeded with url: /search?sort=adoption_date_desc&ngr=U&forms=decree (Caused by Prot"
       },
       {
         "url": "https://adilet.zan.kz/eng/docs/U2400000747",
@@ -62,7 +62,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_b0c274b1a8eb",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -71,13 +71,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_fc40306c8d18",
     "name": "kegoc.kz",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:19+00:00",
+    "checked_at": "2026-12-14T13:55:53+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -100,7 +100,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_fc40306c8d18",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -109,13 +109,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_032ffd7444d8",
     "name": "乌兹别克国家法律数据库",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:16:19+00:00",
+    "checked_at": "2026-12-14T13:55:53+00:00",
     "found_count": 0,
     "candidate_links": 4,
     "candidate_dated_links": 4,
@@ -149,8 +149,8 @@
         "redirect": "https://lex.uz/en/search/nat?lang=2&sort_id=18951"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "intl_032ffd7444d8",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -158,14 +158,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "intl_0033bc5d506a",
     "name": "越南国家法律法规数据库",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:16:19+00:00",
+    "checked_at": "2026-12-14T13:55:53+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -194,7 +194,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_0033bc5d506a",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -203,13 +203,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_2dbdce92512c",
     "name": "moit.gov.vn",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:22+00:00",
+    "checked_at": "2026-12-14T13:55:55+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -232,7 +232,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_2dbdce92512c",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -241,13 +241,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_2dc77d6e8664",
     "name": "resmigazete.gov.tr",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:22+00:00",
+    "checked_at": "2026-12-14T13:55:55+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -276,7 +276,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_2dc77d6e8664",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -285,13 +285,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_87a7aa70bf22",
     "name": "epdk.gov.tr",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:24+00:00",
+    "checked_at": "2026-12-14T13:55:57+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -314,7 +314,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_87a7aa70bf22",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -323,13 +323,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_39999515ec1f",
     "name": "powersaudiarabia.com.sa",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:24+00:00",
+    "checked_at": "2026-12-14T13:55:58+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -358,7 +358,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_39999515ec1f",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -367,13 +367,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_0e079da25f30",
     "name": "nersa.org.za",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:16:28+00:00",
+    "checked_at": "2026-12-14T13:56:01+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -402,7 +402,7 @@
       }
     ],
     "window_start": "2026-11-22",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_0e079da25f30",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -411,13 +411,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": "2026-11-24",
-    "consecutive_failures": 18
+    "consecutive_failures": 19
   },
   {
     "id": "intl_845de2334f9c",
     "name": "ntcsa.co.za",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:30+00:00",
+    "checked_at": "2026-12-14T13:56:01+00:00",
     "found_count": 0,
     "candidate_links": 2,
     "candidate_dated_links": 0,
@@ -458,7 +458,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_845de2334f9c",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -467,13 +467,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_fb3e8ad4274d",
     "name": "nrea.gov.eg",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:31+00:00",
+    "checked_at": "2026-12-14T13:56:05+00:00",
     "found_count": 0,
     "candidate_links": 6,
     "candidate_dated_links": 0,
@@ -532,7 +532,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_fb3e8ad4274d",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -541,13 +541,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_2d4b292b6df3",
     "name": "egyptera.org",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:32+00:00",
+    "checked_at": "2026-12-14T13:56:05+00:00",
     "found_count": 0,
     "candidate_links": 19,
     "candidate_dated_links": 0,
@@ -780,7 +780,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_2d4b292b6df3",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -789,13 +789,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_859650137482",
     "name": "anre.ma",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:35+00:00",
+    "checked_at": "2026-12-14T13:56:07+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -818,7 +818,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_859650137482",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -827,13 +827,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_d678f36c7a03",
     "name": "gov.br",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:37+00:00",
+    "checked_at": "2026-12-14T13:56:09+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -856,7 +856,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_d678f36c7a03",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -865,13 +865,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_53f753c6dd77",
     "name": "normattiva.it",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:38+00:00",
+    "checked_at": "2026-12-14T13:56:10+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -894,7 +894,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_53f753c6dd77",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -903,13 +903,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_6f87a1487e95",
     "name": "欧盟能源总司风电专题",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:42+00:00",
+    "checked_at": "2026-12-14T13:56:10+00:00",
     "found_count": 0,
     "candidate_links": 9,
     "candidate_dated_links": 4,
@@ -933,29 +933,17 @@
       {
         "url": "https://energy.ec.europa.eu/document/download/ff9911eb-4f53-497b-a6a6-84a64feeea60_en?filename=Wind%20Pledges%20MS%2019%20Dec_FINAL%20FINAL_0.pdf",
         "method": "http",
-        "status": "failed",
-        "error": "InvalidHeader: Invalid Retry-After header: 0.000"
+        "status": "read",
+        "redirect": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/fad3f719-dfed-44c2-909f-568e5a18575a/download"
       },
       {
         "url": "https://energy.ec.europa.eu/topics/renewable-energy/offshore-renewable-energy_en",
         "method": "http",
-        "status": "read",
-        "redirect": "https://energy.ec.europa.eu/topics/renewable-energy/offshore-renewable-energy_en"
-      },
-      {
-        "url": "https://energy.ec.europa.eu/topics/renewable-energy/enabling-framework-renewables_en",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-rules-and-financing/enabling-framework-renewables_en"
-      },
-      {
-        "url": "https://energy.ec.europa.eu/document/download/ad850f73-ab84-4ce1-9e66-7430f8f0c7e5_en?filename=SWD_2024_124_1_EN_autre_document_travail_service_part1_v3.pdf",
-        "method": "http",
         "status": "failed",
         "error": "InvalidHeader: Invalid Retry-After header: 0.000"
       },
       {
-        "url": "https://energy.ec.europa.eu/document/download/dfa0c3df-0384-4383-ac9e-cae4ab2114c7_en?filename=C_2026_2676_1_EN_ACT_part1_v4.pdf",
+        "url": "https://energy.ec.europa.eu/topics/renewable-energy/enabling-framework-renewables_en",
         "method": "http",
         "status": "failed",
         "error": "InvalidHeader: Invalid Retry-After header: 0.000"
@@ -986,7 +974,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_6f87a1487e95",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -995,13 +983,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_64e5307cf1d2",
     "name": "EUR-Lex 欧盟法规库",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:43+00:00",
+    "checked_at": "2026-12-14T13:56:13+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -1024,7 +1012,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_64e5307cf1d2",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -1033,13 +1021,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_d4013c1b2a1e",
     "name": "中央国务院及各部委",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:16:43+00:00",
+    "checked_at": "2026-12-14T13:56:13+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -1068,7 +1056,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_d4013c1b2a1e",
     "adapter_strategy": "government_policy_search",
     "adapter_live_verified": false,
@@ -1077,14 +1065,14 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_37cf03ee8fd2",
     "name": "国务院最新政策（原单篇文章入口替换）",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:43+00:00",
-    "found_count": 1,
+    "checked_at": "2026-12-14T13:56:14+00:00",
+    "found_count": 0,
     "candidate_links": 11,
     "candidate_dated_links": 11,
     "listing_rows_with_date": 11,
@@ -1111,6 +1099,18 @@
         "redirect": "https://www.gov.cn/zhengce/"
       },
       {
+        "url": "https://www.gov.cn/zhengce/202612/content_7088533.htm",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.gov.cn/zhengce/202612/content_7088533.htm"
+      },
+      {
+        "url": "https://www.gov.cn/zhengce/202612/content_7088531.htm",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.gov.cn/zhengce/202612/content_7088531.htm"
+      },
+      {
         "url": "https://www.gov.cn/zhengce/202612/content_7088000.htm",
         "method": "http",
         "status": "read",
@@ -1129,22 +1129,10 @@
         "redirect": "https://www.gov.cn/zhengce/202612/content_7087837.htm"
       },
       {
-        "url": "https://www.gov.cn/zhengce/202612/content_7087716.htm",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/202612/content_7087716.htm"
-      },
-      {
         "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
         "method": "http",
         "status": "read",
         "redirect": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
-      },
-      {
-        "url": "https://www.gov.cn/zhengce/202611/content_7087476.htm",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/202611/content_7087476.htm"
       },
       {
         "url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
@@ -1178,7 +1166,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_37cf03ee8fd2",
     "adapter_strategy": "official_index_fallback",
     "adapter_live_verified": false,
@@ -1187,13 +1175,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_b1f77d6fbfeb",
     "name": "国际/国别政策",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:16:45+00:00",
+    "checked_at": "2026-12-14T13:56:17+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -1246,7 +1234,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_b1f77d6fbfeb",
     "adapter_strategy": "iea_public_policy_index",
     "adapter_live_verified": false,
@@ -1255,13 +1243,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_68fd9b24ba66",
     "name": "全国标准信息公共服务平台",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:46+00:00",
+    "checked_at": "2026-12-14T13:56:17+00:00",
     "found_count": 0,
     "candidate_links": 19,
     "candidate_dated_links": 0,
@@ -1404,7 +1392,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_68fd9b24ba66",
     "adapter_strategy": "national_standard_search",
     "adapter_live_verified": false,
@@ -1413,13 +1401,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_b7b7d481ef53",
     "name": "国家标准全文公开系统",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:46+00:00",
+    "checked_at": "2026-12-14T13:56:31+00:00",
     "found_count": 0,
     "candidate_links": 3,
     "candidate_dated_links": 0,
@@ -1466,7 +1454,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b7b7d481ef53",
     "adapter_strategy": "national_standard_fulltext",
     "adapter_live_verified": false,
@@ -1475,18 +1463,18 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_9abe6d2f93c7",
     "name": "国务院部门文件",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:16:58+00:00",
-    "found_count": 5,
-    "candidate_links": 15,
-    "candidate_dated_links": 15,
-    "listing_rows_with_date": 15,
-    "listing_rows_total": 15,
+    "checked_at": "2026-12-14T13:56:34+00:00",
+    "found_count": 3,
+    "candidate_links": 14,
+    "candidate_dated_links": 14,
+    "listing_rows_with_date": 14,
+    "listing_rows_total": 14,
     "listing_pages": 1,
     "oldest_listing_date": "2026-08-28",
     "explicit_end_of_list": false,
@@ -1507,6 +1495,12 @@
         "method": "public_ui_search",
         "status": "read",
         "redirect": "https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary?q=&t=zhengcelibrary&orpro="
+      },
+      {
+        "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088780.htm",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088780.htm"
       },
       {
         "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088553.htm",
@@ -1545,22 +1539,10 @@
         "redirect": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088186.htm"
       },
       {
-        "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm"
-      },
-      {
-        "url": "https://www.gov.cn/zhengce/zhengceku/202612/P020261208695041650009.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/zhengceku/202612/P020261208695041650009.pdf"
-      },
-      {
-        "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088175.htm",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088175.htm"
+        "redirect": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm"
       },
       {
         "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087644.htm",
@@ -1573,12 +1555,6 @@
         "method": "http",
         "status": "read",
         "redirect": "https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088233.html"
-      },
-      {
-        "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085099.htm",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085099.htm"
       },
       {
         "url": "https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088229.html",
@@ -1594,7 +1570,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_9abe6d2f93c7",
     "adapter_strategy": "document_library_search",
     "adapter_live_verified": false,
@@ -1603,20 +1579,20 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_8101686d3883",
     "name": "北京市人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:17:00+00:00",
-    "found_count": 2,
-    "candidate_links": 930,
-    "candidate_dated_links": 930,
-    "listing_rows_with_date": 930,
-    "listing_rows_total": 930,
+    "checked_at": "2026-12-14T13:56:34+00:00",
+    "found_count": 1,
+    "candidate_links": 931,
+    "candidate_dated_links": 931,
+    "listing_rows_with_date": 931,
+    "listing_rows_total": 931,
     "listing_pages": 1,
-    "oldest_listing_date": "2025-06-09",
+    "oldest_listing_date": "2025-06-16",
     "explicit_end_of_list": false,
     "detail_errors": 1,
     "detail_limit_hit": true,
@@ -1631,6 +1607,60 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/"
       },
       {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990663.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990663.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990379.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990379.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990314.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990314.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261214531236178966.pdf",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261214531236178966.pdf"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261214531236636112.pdf",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261214531236636112.pdf"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990870.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990870.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990884.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990884.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4989764.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4989764.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984901.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984901.html"
+      },
+      {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984575.html",
         "method": "http",
         "status": "read",
@@ -1643,40 +1673,22 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984594.html"
       },
       {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984901.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984901.html"
-      },
-      {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981914.html",
         "method": "http",
         "status": "read",
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981914.html"
       },
       {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982344.html",
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4983519.html",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982344.html"
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4983519.html"
       },
       {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981479.html",
         "method": "http",
         "status": "read",
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981479.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982060.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982060.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982334.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982334.html"
       },
       {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981021.html",
@@ -1697,16 +1709,22 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4981040.html"
       },
       {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4983519.html",
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982060.html",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4983519.html"
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982060.html"
       },
       {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4979077.html",
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982334.html",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4979077.html"
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982334.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982344.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261210_4982344.html"
       },
       {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4978783.html",
@@ -1721,6 +1739,12 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4978196.html"
       },
       {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4979077.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4979077.html"
+      },
+      {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261209_4978184.html",
         "method": "http",
         "status": "read",
@@ -1733,22 +1757,22 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976281.html"
       },
       {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976494.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976494.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html"
-      },
-      {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976124.html",
         "method": "http",
         "status": "read",
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976124.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976766.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976766.html"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976494.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976494.html"
       },
       {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4975598.html",
@@ -1763,16 +1787,16 @@
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976768.html"
       },
       {
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html"
+      },
+      {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976772.html",
         "method": "http",
         "status": "read",
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976772.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976766.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976766.html"
       },
       {
         "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261207_4973469.html",
@@ -1791,58 +1815,10 @@
         "method": "http",
         "status": "read",
         "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261207_4974220.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967597.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967597.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967923.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967923.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261204631812243709.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261204631812243709.pdf"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965515.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965515.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965475.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965475.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4964330.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4964330.html"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261203406010506735.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261203406010506735.pdf"
-      },
-      {
-        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965261.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261203_4965261.html"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_8101686d3883",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -1851,13 +1827,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_24e54ba38a1a",
     "name": "北京市发展和改革委员会",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:17:07+00:00",
+    "checked_at": "2026-12-14T13:56:40+00:00",
     "found_count": 4,
     "candidate_links": 16,
     "candidate_dated_links": 13,
@@ -1976,7 +1952,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_24e54ba38a1a",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -1985,20 +1961,20 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_1003b870a030",
     "name": "北京市经济和信息化局",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:17:09+00:00",
+    "checked_at": "2026-12-14T13:56:42+00:00",
     "found_count": 0,
     "candidate_links": 20,
     "candidate_dated_links": 20,
     "listing_rows_with_date": 20,
     "listing_rows_total": 20,
     "listing_pages": 1,
-    "oldest_listing_date": "2026-10-16",
+    "oldest_listing_date": "2026-10-20",
     "explicit_end_of_list": false,
     "detail_errors": 0,
     "detail_limit_hit": false,
@@ -2013,14 +1989,20 @@
         "redirect": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/"
       },
       {
+        "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261214_4990132.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261214_4990132.html"
+      },
+      {
         "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261211_4984152.html",
         "method": "http",
         "status": "read",
         "redirect": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261211_4984152.html"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_1003b870a030",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2028,14 +2010,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_ad5b4fd78be8",
     "name": "北京市城市管理委员会",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:17:13+00:00",
+    "checked_at": "2026-12-14T13:56:46+00:00",
     "found_count": 0,
     "candidate_links": 20,
     "candidate_dated_links": 20,
@@ -2057,8 +2039,8 @@
         "redirect": "https://csglw.beijing.gov.cn/zwxx/2024zcwj/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_ad5b4fd78be8",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2066,14 +2048,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_bcae52a0ff64",
     "name": "天津市人民政府",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:17:14+00:00",
+    "checked_at": "2026-12-14T13:56:46+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2096,7 +2078,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_bcae52a0ff64",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2105,13 +2087,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_17bffa52408e",
     "name": "天津发展和改革委员会",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:17:15+00:00",
+    "checked_at": "2026-12-14T13:56:49+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2140,7 +2122,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_17bffa52408e",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -2149,13 +2131,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_5dc355c1a7a8",
     "name": "天津工业和信息化局",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:17:19+00:00",
+    "checked_at": "2026-12-14T13:56:51+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2184,7 +2166,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_5dc355c1a7a8",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2193,13 +2175,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_9218a245fb7e",
     "name": "河北省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:17:20+00:00",
+    "checked_at": "2026-12-14T13:56:54+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2228,7 +2210,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_9218a245fb7e",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -2237,13 +2219,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_bcbd7c678a4f",
     "name": "河北省发展和改革委员会",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:17:20+00:00",
+    "checked_at": "2026-12-14T13:56:54+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2272,7 +2254,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_bcbd7c678a4f",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2281,13 +2263,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_72b1e5bf6cc8",
     "name": "山西省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:17:25+00:00",
+    "checked_at": "2026-12-14T13:56:55+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2316,7 +2298,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_72b1e5bf6cc8",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2325,13 +2307,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_0cedc4affbe8",
     "name": "山西省能源局",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:17:26+00:00",
+    "checked_at": "2026-12-14T13:56:56+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2360,7 +2342,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_0cedc4affbe8",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2369,13 +2351,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_f967a158ac3f",
     "name": "山西省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:18:26+00:00",
+    "checked_at": "2026-12-14T13:57:59+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2404,7 +2386,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_f967a158ac3f",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -2413,13 +2395,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_05f1f10b143f",
     "name": "山西省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:18:27+00:00",
+    "checked_at": "2026-12-14T13:58:00+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2448,7 +2430,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_05f1f10b143f",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2457,13 +2439,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_09b66c7ebd13",
     "name": "内蒙古人民政府",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:18:58+00:00",
+    "checked_at": "2026-12-14T13:58:29+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2492,7 +2474,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_09b66c7ebd13",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2501,13 +2483,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_c6f9b3f56fe8",
     "name": "内蒙古发改委",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:19:00+00:00",
+    "checked_at": "2026-12-14T13:58:30+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -2532,11 +2514,11 @@
         "url": "https://fgw.nmg.gov.cn/zfxxgk/fdzdgknr/bmwj/",
         "method": "browser",
         "status": "failed",
-        "error": "ValueError: browser HTTP 403"
+        "error": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://fgw.nmg.gov.cn/zfxxgk/fdzdgknr/bmwj/ Call log: - navigating to \"https://fgw.nmg.gov.cn/zfxxgk/fdzdgknr/b"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c6f9b3f56fe8",
     "adapter_strategy": "iframe_listing",
     "adapter_live_verified": false,
@@ -2545,13 +2527,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_eb58eb83050f",
     "name": "内蒙古能源局",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:19:09+00:00",
+    "checked_at": "2026-12-14T13:58:35+00:00",
     "found_count": 0,
     "candidate_links": 13,
     "candidate_dated_links": 13,
@@ -2573,8 +2555,8 @@
         "redirect": "https://nyj.nmg.gov.cn/tzgg/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_eb58eb83050f",
     "adapter_strategy": "iframe_listing",
     "adapter_live_verified": false,
@@ -2582,14 +2564,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_687800e62fca",
     "name": "辽宁省人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:11+00:00",
+    "checked_at": "2026-12-14T13:58:38+00:00",
     "found_count": 0,
     "candidate_links": 17,
     "candidate_dated_links": 17,
@@ -2624,7 +2606,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_687800e62fca",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2633,13 +2615,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_c9be69562225",
     "name": "辽宁省发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:12+00:00",
+    "checked_at": "2026-12-14T13:58:48+00:00",
     "found_count": 4,
     "candidate_links": 18,
     "candidate_dated_links": 15,
@@ -2722,7 +2704,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c9be69562225",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2731,13 +2713,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_4b359756b91a",
     "name": "辽宁省工信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:14+00:00",
+    "checked_at": "2026-12-14T13:58:48+00:00",
     "found_count": 6,
     "candidate_links": 13,
     "candidate_dated_links": 12,
@@ -2802,7 +2784,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_4b359756b91a",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2811,13 +2793,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_fcdd8a95a7df",
     "name": "吉林省人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:24+00:00",
+    "checked_at": "2026-12-14T13:59:02+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -2846,7 +2828,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_fcdd8a95a7df",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -2855,13 +2837,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_3c9957b26c3c",
     "name": "吉林省发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:37+00:00",
+    "checked_at": "2026-12-14T13:59:12+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -2890,7 +2872,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_3c9957b26c3c",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2899,13 +2881,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_573ba3b6d161",
     "name": "吉林省工信部",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:38+00:00",
+    "checked_at": "2026-12-14T13:59:15+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -2934,7 +2916,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_573ba3b6d161",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2943,13 +2925,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_d9b99a25cf12",
     "name": "黑龙江省人民政府",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:19:40+00:00",
+    "checked_at": "2026-12-14T13:59:19+00:00",
     "found_count": 0,
     "candidate_links": 9,
     "candidate_dated_links": 9,
@@ -2971,8 +2953,8 @@
         "redirect": "https://www.hlj.gov.cn/hlj/c108371/zfxxgk_search.shtml"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_d9b99a25cf12",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -2980,14 +2962,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_be6b37d7a3a0",
     "name": "黑龙江工信部",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:19:41+00:00",
+    "checked_at": "2026-12-14T13:59:21+00:00",
     "found_count": 0,
     "candidate_links": 6,
     "candidate_dated_links": 6,
@@ -3009,8 +2991,8 @@
         "redirect": "https://gxt.hlj.gov.cn/gxt/c106981/zfxxgk.shtml?tab=gfxwj"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_be6b37d7a3a0",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -3018,14 +3000,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_e3337f219cd6",
     "name": "黑龙江发改委",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:19:42+00:00",
+    "checked_at": "2026-12-14T13:59:23+00:00",
     "found_count": 0,
     "candidate_links": 11,
     "candidate_dated_links": 11,
@@ -3047,8 +3029,8 @@
         "redirect": "https://drc.hlj.gov.cn/drc/c111444/common_zfxxgk.shtml?tab=gfxwj"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_e3337f219cd6",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -3056,14 +3038,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_27e871c7b989",
     "name": "上海市人民政府",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:19:45+00:00",
+    "checked_at": "2026-12-14T13:59:30+00:00",
     "found_count": 0,
     "candidate_links": 34,
     "candidate_dated_links": 34,
@@ -3085,8 +3067,8 @@
         "redirect": "https://www.shanghai.gov.cn/nw42944/index.html"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_27e871c7b989",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -3094,14 +3076,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_a70a2ad659af",
     "name": "上海市经信委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:52+00:00",
+    "checked_at": "2026-12-14T13:59:32+00:00",
     "found_count": 0,
     "candidate_links": 11,
     "candidate_dated_links": 8,
@@ -3184,7 +3166,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_a70a2ad659af",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -3193,14 +3175,14 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_c3d9397ca287",
     "name": "上海市发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:19:55+00:00",
-    "found_count": 2,
+    "checked_at": "2026-12-14T13:59:33+00:00",
+    "found_count": 1,
     "candidate_links": 18,
     "candidate_dated_links": 18,
     "listing_rows_with_date": 18,
@@ -3208,7 +3190,7 @@
     "listing_pages": 1,
     "oldest_listing_date": "2026-10-28",
     "explicit_end_of_list": false,
-    "detail_errors": 9,
+    "detail_errors": 13,
     "detail_limit_hit": false,
     "coverage_complete": false,
     "coverage_evidence": "缺少完整时间窗覆盖证据",
@@ -3283,62 +3265,32 @@
       {
         "url": "http://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261118/7baceeb3c5ab4f21b6d87d8ef9ff80d7.html",
         "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261118/7baceeb3c5ab4f21b6d87d8ef9ff80d7.html"
-      },
-      {
-        "url": "https://fgw.sh.gov.cn/cmsres/22/22a62804486d4e7c95aca1f13fc9fca8/979d16bbfd0dcf84bec5644843a47e73.pdf",
-        "method": "http",
         "status": "failed",
-        "error": "ValueError: response too large"
+        "error": "ConnectionError: HTTPSConnectionPool(host='fgw.sh.gov.cn', port=443): Max retries exceeded with url: /fgw_zyjyhhjbh/20261118/7baceeb3c5ab4f21b6d87d8ef9ff80d7.html (Cau"
       },
       {
         "url": "http://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261113/a25134d631e842c0a5f4fc95a15731f4.html",
         "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261113/a25134d631e842c0a5f4fc95a15731f4.html"
-      },
-      {
-        "url": "https://fgw.sh.gov.cn/cmsres/77/772586bf71f345068f803487835fd87f/9f5640970827057333d22bd48b4b3661.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/cmsres/77/772586bf71f345068f803487835fd87f/9f5640970827057333d22bd48b4b3661.pdf"
+        "status": "failed",
+        "error": "ConnectionError: HTTPSConnectionPool(host='fgw.sh.gov.cn', port=443): Max retries exceeded with url: /fgw_zyjyhhjbh/20261113/a25134d631e842c0a5f4fc95a15731f4.html (Cau"
       },
       {
         "url": "http://fgw.sh.gov.cn/fgw_jggl/20261112/0f5137f27eff456e9e9c2db749801342.html",
         "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/fgw_jggl/20261112/0f5137f27eff456e9e9c2db749801342.html"
-      },
-      {
-        "url": "https://fgw.sh.gov.cn/cmsres/82/82ed1d2e06d14fb79d42d30cb4584e4c/ff807fe54e4c43c1692a882b9654287d.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/cmsres/82/82ed1d2e06d14fb79d42d30cb4584e4c/ff807fe54e4c43c1692a882b9654287d.pdf"
+        "status": "failed",
+        "error": "ConnectionError: HTTPSConnectionPool(host='fgw.sh.gov.cn', port=443): Max retries exceeded with url: /fgw_jggl/20261112/0f5137f27eff456e9e9c2db749801342.html (Caused b"
       },
       {
         "url": "http://fgw.sh.gov.cn/fgw_jjjctk/20261111/19ad4c51f7cc4f0ca2d17dc564badf35.html",
         "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/fgw_jjjctk/20261111/19ad4c51f7cc4f0ca2d17dc564badf35.html"
-      },
-      {
-        "url": "https://fgw.sh.gov.cn/cmsres/f6/f622f02f486d4670bfa31939d649c89f/7cacf760a6e5c2ee29fa10ec9bf5a737.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/cmsres/f6/f622f02f486d4670bfa31939d649c89f/7cacf760a6e5c2ee29fa10ec9bf5a737.pdf"
+        "status": "failed",
+        "error": "ConnectionError: HTTPSConnectionPool(host='fgw.sh.gov.cn', port=443): Max retries exceeded with url: /fgw_jjjctk/20261111/19ad4c51f7cc4f0ca2d17dc564badf35.html (Caused"
       },
       {
         "url": "http://fgw.sh.gov.cn/fgw_jggl/20261109/2fe9a80a842b4268ba371c283c29b82d.html",
         "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/fgw_jggl/20261109/2fe9a80a842b4268ba371c283c29b82d.html"
-      },
-      {
-        "url": "https://fgw.sh.gov.cn/cmsres/5e/5e733c7a0b0d4df6a7c3d37a258cf2cb/fd8a38aa7e2c73d260fd8bb607b58f8d.pdf",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://fgw.sh.gov.cn/cmsres/5e/5e733c7a0b0d4df6a7c3d37a258cf2cb/fd8a38aa7e2c73d260fd8bb607b58f8d.pdf"
+        "status": "failed",
+        "error": "ConnectionError: HTTPSConnectionPool(host='fgw.sh.gov.cn', port=443): Max retries exceeded with url: /fgw_jggl/20261109/2fe9a80a842b4268ba371c283c29b82d.html (Caused b"
       },
       {
         "url": "http://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261104/1e265ee091c4469c818359aa22b098fe.html",
@@ -3378,7 +3330,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c3d9397ca287",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -3387,13 +3339,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_96f475fd98fa",
     "name": "江苏省人民政府",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:20:00+00:00",
+    "checked_at": "2026-12-14T13:59:34+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3416,7 +3368,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_96f475fd98fa",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -3425,13 +3377,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_642f1102f38a",
     "name": "江苏省发改委",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:20:01+00:00",
+    "checked_at": "2026-12-14T13:59:36+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3454,7 +3406,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_642f1102f38a",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -3463,13 +3415,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_c37e9b9f7acf",
     "name": "江苏省工信部",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:20:02+00:00",
+    "checked_at": "2026-12-14T13:59:40+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3492,7 +3444,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c37e9b9f7acf",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -3501,13 +3453,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_826688a2babc",
     "name": "浙江省政府及部门文件",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:20:05+00:00",
+    "checked_at": "2026-12-14T13:59:45+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3536,7 +3488,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_826688a2babc",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -3545,13 +3497,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_bc2b5fe1372b",
     "name": "安徽省人民政府",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:20:07+00:00",
+    "checked_at": "2026-12-14T13:59:47+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3580,7 +3532,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_bc2b5fe1372b",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -3589,13 +3541,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_23a1b77623a0",
     "name": "安徽省发改委",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:20:11+00:00",
+    "checked_at": "2026-12-14T13:59:51+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3624,7 +3576,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_23a1b77623a0",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -3633,13 +3585,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_a5db7e800aa9",
     "name": "安徽省工信厅",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:20:13+00:00",
+    "checked_at": "2026-12-14T13:59:55+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -3668,7 +3620,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_a5db7e800aa9",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -3677,13 +3629,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_b2148d5e1247",
     "name": "福建省人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:20:16+00:00",
+    "checked_at": "2026-12-14T13:59:56+00:00",
     "found_count": 0,
     "candidate_links": 13,
     "candidate_dated_links": 13,
@@ -3784,7 +3736,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b2148d5e1247",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -3793,13 +3745,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_b85a8fe9fba8",
     "name": "福建省发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:20:20+00:00",
+    "checked_at": "2026-12-14T14:00:05+00:00",
     "found_count": 3,
     "candidate_links": 71,
     "candidate_dated_links": 70,
@@ -3846,7 +3798,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b85a8fe9fba8",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -3855,20 +3807,20 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_18e109d08abf",
     "name": "福建省工信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:20:26+00:00",
-    "found_count": 12,
+    "checked_at": "2026-12-14T14:00:15+00:00",
+    "found_count": 13,
     "candidate_links": 89,
     "candidate_dated_links": 89,
     "listing_rows_with_date": 89,
     "listing_rows_total": 89,
     "listing_pages": 1,
-    "oldest_listing_date": "2026-07-01",
+    "oldest_listing_date": "2026-07-03",
     "explicit_end_of_list": false,
     "detail_errors": 0,
     "detail_limit_hit": true,
@@ -3881,6 +3833,12 @@
         "method": "http",
         "status": "read",
         "redirect": "https://gxt.fujian.gov.cn/zwgk/zxwj/"
+      },
+      {
+        "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202612/t20261214_7265519.htm",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202612/t20261214_7265519.htm"
       },
       {
         "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261207_7259305.htm",
@@ -4085,16 +4043,10 @@
         "method": "http",
         "status": "read",
         "redirect": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261027_7240904.htm"
-      },
-      {
-        "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261027_7240902.htm",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261027_7240902.htm"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_18e109d08abf",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4103,13 +4055,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_8d7abc70b68b",
     "name": "江西省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:20:34+00:00",
+    "checked_at": "2026-12-14T14:00:20+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4138,7 +4090,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_8d7abc70b68b",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4147,13 +4099,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_257f0497a96d",
     "name": "江西省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:20:58+00:00",
+    "checked_at": "2026-12-14T14:00:37+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4182,7 +4134,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_257f0497a96d",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -4191,13 +4143,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_d05bd105b38d",
     "name": "江西省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:21:02+00:00",
+    "checked_at": "2026-12-14T14:00:51+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4226,7 +4178,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_d05bd105b38d",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -4235,13 +4187,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_fdb9ab86c4a9",
     "name": "山东省人民政府",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:21:37+00:00",
+    "checked_at": "2026-12-14T14:01:24+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4264,7 +4216,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_fdb9ab86c4a9",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -4273,13 +4225,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_ec953fefe292",
     "name": "山东省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:21:40+00:00",
+    "checked_at": "2026-12-14T14:01:27+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4308,7 +4260,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_ec953fefe292",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -4317,13 +4269,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_64d94992d798",
     "name": "山东省工信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:22:02+00:00",
+    "checked_at": "2026-12-14T14:01:39+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -4352,7 +4304,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_64d94992d798",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -4361,13 +4313,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_124239bfeb82",
     "name": "国家能源局山东监管办公室（官方替代）",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:22:05+00:00",
+    "checked_at": "2026-12-14T14:01:41+00:00",
     "found_count": 0,
     "candidate_links": 11,
     "candidate_dated_links": 11,
@@ -4389,8 +4341,8 @@
         "redirect": "https://sdb.nea.gov.cn/dtyw/tzgg/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_124239bfeb82",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4398,14 +4350,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_c38c37a7f95a",
     "name": "河南省人民政府",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:22:07+00:00",
+    "checked_at": "2026-12-14T14:01:42+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4446,7 +4398,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c38c37a7f95a",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -4455,13 +4407,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_ca01ba1d0ac7",
     "name": "河南省发改委",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:22:08+00:00",
+    "checked_at": "2026-12-14T14:01:48+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4490,7 +4442,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_ca01ba1d0ac7",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4499,13 +4451,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_d503c07b0951",
     "name": "河南省工信厅",
     "status": "blocked",
-    "checked_at": "2026-12-13T13:22:10+00:00",
+    "checked_at": "2026-12-14T14:01:50+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4534,7 +4486,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_d503c07b0951",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -4543,13 +4495,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_6677a056500c",
     "name": "湖北省人民政府",
     "status": "error",
-    "checked_at": "2026-12-13T13:22:13+00:00",
+    "checked_at": "2026-12-14T14:01:52+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4578,7 +4530,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_6677a056500c",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4587,13 +4539,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_68fbb3ebe6ee",
     "name": "湖北省发改委",
     "status": "error",
-    "checked_at": "2026-12-13T13:22:13+00:00",
+    "checked_at": "2026-12-14T14:01:54+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4622,7 +4574,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_68fbb3ebe6ee",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4631,20 +4583,20 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_7953653226d0",
     "name": "湖北省经信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:22:18+00:00",
+    "checked_at": "2026-12-14T14:01:58+00:00",
     "found_count": 2,
-    "candidate_links": 22,
-    "candidate_dated_links": 18,
-    "listing_rows_with_date": 18,
-    "listing_rows_total": 22,
+    "candidate_links": 21,
+    "candidate_dated_links": 17,
+    "listing_rows_with_date": 17,
+    "listing_rows_total": 21,
     "listing_pages": 1,
-    "oldest_listing_date": "2026-06-17",
+    "oldest_listing_date": "2026-07-02",
     "explicit_end_of_list": false,
     "detail_errors": 2,
     "detail_limit_hit": false,
@@ -4750,7 +4702,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_7953653226d0",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -4759,13 +4711,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_3fb2a96af337",
     "name": "湖南省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:22:18+00:00",
+    "checked_at": "2026-12-14T14:01:59+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4784,7 +4736,7 @@
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/wjk_glrb.html",
         "method": "http",
         "status": "failed",
-        "error": "SSLError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szfwj/wjk_glrb.html (Caused by SSLError(SSLErro"
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szfwj/wjk_glrb.html (Caused by NewConnectionErr"
       },
       {
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/wjk_glrb.html",
@@ -4794,7 +4746,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_3fb2a96af337",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -4803,13 +4755,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_13b15007a2b0",
     "name": "湖南省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:22:43+00:00",
+    "checked_at": "2026-12-14T14:02:32+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4828,7 +4780,7 @@
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szbm/szfzcbm_19689/sjjhxxhwyh_19708/gfxwj_19709/index.html",
         "method": "http",
         "status": "failed",
-        "error": "SSLError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szbm/szfzcbm_19689/sjjhxxhwyh_19708/gfxwj_19709"
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szbm/szfzcbm_19689/sjjhxxhwyh_19708/gfxwj_19709"
       },
       {
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szbm/szfzcbm_19689/sjjhxxhwyh_19708/gfxwj_19709/index.html",
@@ -4838,7 +4790,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_13b15007a2b0",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -4847,13 +4799,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_64dc11b10278",
     "name": "湖南省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:22:56+00:00",
+    "checked_at": "2026-12-14T14:03:02+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -4872,7 +4824,7 @@
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szbm/szfzcbm_19689/sfzhggwyh_19690/gfxwj_19691/index.html",
         "method": "http",
         "status": "failed",
-        "error": "SSLError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szbm/szfzcbm_19689/sfzhggwyh_19690/gfxwj_19691/"
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /hnszf/xxgk/wjk/szbm/szfzcbm_19689/sfzhggwyh_19690/gfxwj_19691/"
       },
       {
         "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szbm/szfzcbm_19689/sfzhggwyh_19690/gfxwj_19691/index.html",
@@ -4882,7 +4834,7 @@
       }
     ],
     "window_start": "2026-12-05",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_64dc11b10278",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -4891,13 +4843,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": "2026-12-07",
-    "consecutive_failures": 6
+    "consecutive_failures": 7
   },
   {
     "id": "cn_a05a053fbf35",
     "name": "广东省人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:23:28+00:00",
+    "checked_at": "2026-12-14T14:03:34+00:00",
     "found_count": 1,
     "candidate_links": 17,
     "candidate_dated_links": 17,
@@ -5058,7 +5010,7 @@
       }
     ],
     "window_start": "2026-11-03",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_a05a053fbf35",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5067,13 +5019,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": "2026-11-05",
-    "consecutive_failures": 37
+    "consecutive_failures": 38
   },
   {
     "id": "cn_35210b5ce137",
     "name": "广东省发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:23:44+00:00",
+    "checked_at": "2026-12-14T14:04:04+00:00",
     "found_count": 2,
     "candidate_links": 81,
     "candidate_dated_links": 80,
@@ -5144,7 +5096,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_35210b5ce137",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5153,22 +5105,22 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_e290654fb72d",
     "name": "广东省工信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:23:51+00:00",
+    "checked_at": "2026-12-14T14:04:11+00:00",
     "found_count": 10,
     "candidate_links": 64,
     "candidate_dated_links": 64,
     "listing_rows_with_date": 64,
     "listing_rows_total": 64,
     "listing_pages": 5,
-    "oldest_listing_date": "2026-09-18",
+    "oldest_listing_date": "2026-09-19",
     "explicit_end_of_list": false,
-    "detail_errors": 5,
+    "detail_errors": 3,
     "detail_limit_hit": true,
     "coverage_complete": false,
     "coverage_evidence": "缺少完整时间窗覆盖证据",
@@ -5203,6 +5155,18 @@
         "method": "http",
         "status": "read",
         "redirect": "https://gdii.gd.gov.cn/zwgk/tzgg1011/index_5.html"
+      },
+      {
+        "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4993625.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4993625.html"
+      },
+      {
+        "url": "https://gdii.gd.gov.cn/attachment/0/632/632613/4993625.pdf",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://gdii.gd.gov.cn/attachment/0/632/632613/4993625.pdf"
       },
       {
         "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4991837.html",
@@ -5431,28 +5395,10 @@
         "method": "http",
         "status": "read",
         "redirect": "https://gdii.gd.gov.cn/attachment/0/628/628961/4974487.pdf"
-      },
-      {
-        "url": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4970236.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://gdii.gd.gov.cn/zwgk/tzgg1011/content/post_4970236.html"
-      },
-      {
-        "url": "https://gdii.gd.gov.cn/attachment/0/628/628217/4970236.pdf",
-        "method": "http",
-        "status": "failed",
-        "error": "ValueError: PDF lacks extractable text; needs manual/OCR review"
-      },
-      {
-        "url": "https://gdii.gd.gov.cn/attachment/0/628/628179/4970236.pdf",
-        "method": "http",
-        "status": "failed",
-        "error": "ValueError: PDF lacks extractable text; needs manual/OCR review"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_e290654fb72d",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5461,13 +5407,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_7239ba11c55b",
     "name": "广东省能源局",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:25:15+00:00",
+    "checked_at": "2026-12-14T14:06:16+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5490,7 +5436,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_7239ba11c55b",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -5499,13 +5445,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_79acd9237aeb",
     "name": "广西省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:25:18+00:00",
+    "checked_at": "2026-12-14T14:06:16+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5534,7 +5480,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_79acd9237aeb",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -5543,13 +5489,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_55a439b16478",
     "name": "广西省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:26:19+00:00",
+    "checked_at": "2026-12-14T14:07:18+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5578,7 +5524,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_55a439b16478",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -5587,13 +5533,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_d8311f7de6e6",
     "name": "广西省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:26:20+00:00",
+    "checked_at": "2026-12-14T14:07:22+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5622,7 +5568,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_d8311f7de6e6",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -5631,13 +5577,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_9cee9310b605",
     "name": "海南省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:26:25+00:00",
+    "checked_at": "2026-12-14T14:07:55+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5666,7 +5612,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_9cee9310b605",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5675,13 +5621,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_ef2bc5e95df5",
     "name": "海南省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:27:22+00:00",
+    "checked_at": "2026-12-14T14:08:20+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5710,7 +5656,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_ef2bc5e95df5",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5719,13 +5665,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_cf5880769bc6",
     "name": "海南省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:27:22+00:00",
+    "checked_at": "2026-12-14T14:08:25+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5754,7 +5700,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_cf5880769bc6",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -5763,13 +5709,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_67c4991ac3e9",
     "name": "重庆市人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:27:28+00:00",
+    "checked_at": "2026-12-14T14:09:00+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5798,7 +5744,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_67c4991ac3e9",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -5807,13 +5753,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_dc94216cbc6d",
     "name": "重庆市发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:28:25+00:00",
+    "checked_at": "2026-12-14T14:09:26+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5842,7 +5788,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_dc94216cbc6d",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -5851,13 +5797,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_43f3081a512a",
     "name": "重庆市经信委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:28:27+00:00",
+    "checked_at": "2026-12-14T14:09:28+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5886,7 +5832,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_43f3081a512a",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -5895,13 +5841,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_1abbceed2047",
     "name": "四川省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:29:01+00:00",
+    "checked_at": "2026-12-14T14:10:34+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5930,7 +5876,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_1abbceed2047",
     "adapter_strategy": "cms_column",
     "adapter_live_verified": false,
@@ -5939,13 +5885,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_b922a2143a80",
     "name": "四川省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:29:59+00:00",
+    "checked_at": "2026-12-14T14:10:59+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -5974,7 +5920,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b922a2143a80",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -5983,13 +5929,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_3973d84e5084",
     "name": "四川省经信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:30:01+00:00",
+    "checked_at": "2026-12-14T14:11:02+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6018,7 +5964,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_3973d84e5084",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -6027,13 +5973,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_2f5ca615b97d",
     "name": "贵州省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:30:04+00:00",
+    "checked_at": "2026-12-14T14:11:36+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6062,7 +6008,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_2f5ca615b97d",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -6071,13 +6017,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_8f9dbeeebd54",
     "name": "贵州省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:30:20+00:00",
+    "checked_at": "2026-12-14T14:12:02+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6106,7 +6052,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_8f9dbeeebd54",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6115,13 +6061,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_8a2870d6b4f1",
     "name": "贵州省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:31:01+00:00",
+    "checked_at": "2026-12-14T14:12:05+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6150,7 +6096,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_8a2870d6b4f1",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6159,13 +6105,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_61f329f622c8",
     "name": "贵州省能源局",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:31:03+00:00",
+    "checked_at": "2026-12-14T14:12:39+00:00",
     "found_count": 4,
     "candidate_links": 20,
     "candidate_dated_links": 15,
@@ -6223,12 +6169,6 @@
         "redirect": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202609/P020260916599990595456.pdf"
       },
       {
-        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261210_91192632.html",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261210_91192632.html"
-      },
-      {
         "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/rsxx_33326/202612/t20261211_91199778.html",
         "method": "http",
         "status": "read",
@@ -6241,20 +6181,26 @@
         "redirect": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/gfxwj/"
       },
       {
-        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261209_91191756.html",
+        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91203704.html",
         "method": "http",
         "status": "read",
-        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261209_91191756.html"
+        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91203704.html"
       },
       {
-        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261208_91188062.html",
+        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91202853.html",
         "method": "http",
         "status": "read",
-        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261208_91188062.html"
+        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91202853.html"
+      },
+      {
+        "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91202583.html",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261214_91202583.html"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_61f329f622c8",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6263,13 +6209,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_ec89e3d97259",
     "name": "云南省人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:31:10+00:00",
+    "checked_at": "2026-12-14T14:12:51+00:00",
     "found_count": 10,
     "candidate_links": 13,
     "candidate_dated_links": 11,
@@ -6370,7 +6316,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_ec89e3d97259",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -6379,13 +6325,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_44bc1881857e",
     "name": "云南省发改委",
     "status": "error",
-    "checked_at": "2026-12-13T13:31:20+00:00",
+    "checked_at": "2026-12-14T14:13:05+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6426,7 +6372,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_44bc1881857e",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -6435,13 +6381,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_f4e44b3462eb",
     "name": "云南省工信部",
     "status": "error",
-    "checked_at": "2026-12-13T13:31:22+00:00",
+    "checked_at": "2026-12-14T14:13:07+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6470,7 +6416,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_f4e44b3462eb",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -6479,13 +6425,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_7beeafa4d326",
     "name": "西藏人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:31:26+00:00",
+    "checked_at": "2026-12-14T14:13:08+00:00",
     "found_count": 1,
     "candidate_links": 20,
     "candidate_dated_links": 19,
@@ -6550,7 +6496,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_7beeafa4d326",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6559,13 +6505,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_17594557097c",
     "name": "西藏经信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:31:27+00:00",
+    "checked_at": "2026-12-14T14:13:11+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6594,7 +6540,7 @@
       }
     ],
     "window_start": "2026-10-24",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_17594557097c",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -6603,13 +6549,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": "2026-10-26",
-    "consecutive_failures": 47
+    "consecutive_failures": 48
   },
   {
     "id": "cn_3a9624d397b1",
     "name": "西藏发改委",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:31:27+00:00",
+    "checked_at": "2026-12-14T14:13:12+00:00",
     "found_count": 0,
     "candidate_links": 15,
     "candidate_dated_links": 15,
@@ -6631,8 +6577,8 @@
         "redirect": "https://drc.xizang.gov.cn/zwgk_1941/xzgfxwj/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_3a9624d397b1",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -6640,14 +6586,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_969ad9ff831b",
     "name": "陕西省人民政府",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:31:34+00:00",
+    "checked_at": "2026-12-14T14:13:22+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6676,7 +6622,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_969ad9ff831b",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6685,13 +6631,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_42ed5bf25d5d",
     "name": "陕西省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:31:44+00:00",
+    "checked_at": "2026-12-14T14:13:27+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6744,7 +6690,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_42ed5bf25d5d",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6753,13 +6699,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_878d16ddc7e6",
     "name": "陕西省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:32:04+00:00",
+    "checked_at": "2026-12-14T14:14:16+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6788,7 +6734,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_878d16ddc7e6",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6797,13 +6743,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_6088d4f495dd",
     "name": "甘肃省人民政府",
     "status": "error",
-    "checked_at": "2026-12-13T13:32:35+00:00",
+    "checked_at": "2026-12-14T14:14:19+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6832,7 +6778,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_6088d4f495dd",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6841,13 +6787,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_98fa85780368",
     "name": "甘肃省发改委",
     "status": "error",
-    "checked_at": "2026-12-13T13:32:37+00:00",
+    "checked_at": "2026-12-14T14:14:25+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6876,7 +6822,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_98fa85780368",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6885,13 +6831,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_884a06211f11",
     "name": "甘肃省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:32:41+00:00",
+    "checked_at": "2026-12-14T14:14:28+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6920,7 +6866,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_884a06211f11",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6929,13 +6875,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_5cc7c12757b9",
     "name": "青海省人民政府",
     "status": "error",
-    "checked_at": "2026-12-13T13:32:52+00:00",
+    "checked_at": "2026-12-14T14:14:45+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -6964,7 +6910,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_5cc7c12757b9",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -6973,13 +6919,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_2988b09ee88b",
     "name": "青海省发改委",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:32:59+00:00",
+    "checked_at": "2026-12-14T14:14:52+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7008,7 +6954,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_2988b09ee88b",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -7017,13 +6963,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_b8b647e382c3",
     "name": "青海省工信厅",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:33:09+00:00",
+    "checked_at": "2026-12-14T14:15:09+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7052,7 +6998,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b8b647e382c3",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -7061,13 +7007,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_7c77b32d80d0",
     "name": "宁夏人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:33:17+00:00",
+    "checked_at": "2026-12-14T14:15:19+00:00",
     "found_count": 6,
     "candidate_links": 21,
     "candidate_dated_links": 17,
@@ -7228,7 +7174,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_7c77b32d80d0",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -7237,13 +7183,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_354fb314969b",
     "name": "宁夏工信厅",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:33:52+00:00",
+    "checked_at": "2026-12-14T14:15:52+00:00",
     "found_count": 0,
     "candidate_links": 19,
     "candidate_dated_links": 19,
@@ -7265,8 +7211,8 @@
         "redirect": "https://gxt.nx.gov.cn/zwgk/fdzdgknr/zcfg/gxtwj/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_354fb314969b",
     "adapter_strategy": "regulatory_list",
     "adapter_live_verified": false,
@@ -7274,14 +7220,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_44abb54d7339",
     "name": "宁夏发改委",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:33:59+00:00",
+    "checked_at": "2026-12-14T14:15:56+00:00",
     "found_count": 0,
     "candidate_links": 20,
     "candidate_dated_links": 20,
@@ -7303,8 +7249,8 @@
         "redirect": "https://fzggw.nx.gov.cn/zcgh/fgwwj/"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "cn_44abb54d7339",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -7312,14 +7258,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "cn_cbab808cd2a0",
     "name": "新疆人民政府",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:02+00:00",
+    "checked_at": "2026-12-14T14:15:58+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -7348,7 +7294,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_cbab808cd2a0",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -7357,13 +7303,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_f772ee3b1cc5",
     "name": "新疆工信厅",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:04+00:00",
+    "checked_at": "2026-12-14T14:16:02+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -7392,7 +7338,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_f772ee3b1cc5",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -7401,13 +7347,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_e4c52c960d02",
     "name": "新疆发改委",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:06+00:00",
+    "checked_at": "2026-12-14T14:16:02+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -7436,7 +7382,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_e4c52c960d02",
     "adapter_strategy": "information_disclosure",
     "adapter_live_verified": false,
@@ -7445,13 +7391,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_851d40951467",
     "name": "印度国家风能研究院",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:10+00:00",
+    "checked_at": "2026-12-14T14:16:06+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -7480,7 +7426,7 @@
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_851d40951467",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -7489,13 +7435,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "intl_f7bbe0b9bd8f",
     "name": "阿曼公共服务监管门户",
     "status": "ok_no_recent",
-    "checked_at": "2026-12-13T13:34:11+00:00",
+    "checked_at": "2026-12-14T14:16:06+00:00",
     "found_count": 0,
     "candidate_links": 4,
     "candidate_dated_links": 4,
@@ -7517,8 +7463,8 @@
         "redirect": "https://gov.om/en/authority-for-public-services-regulation"
       }
     ],
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-13",
+    "window_start": "2026-12-11",
+    "window_end": "2026-12-14",
     "adapter": "intl_f7bbe0b9bd8f",
     "adapter_strategy": "institution_publications",
     "adapter_live_verified": false,
@@ -7526,14 +7472,14 @@
     "initialized": true,
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
-    "last_verified_date": "2026-12-13",
+    "last_verified_date": "2026-12-14",
     "consecutive_failures": 0
   },
   {
     "id": "intl_1b89a16f2050",
     "name": "摩洛哥司法法规门户",
-    "status": "connection_error",
-    "checked_at": "2026-12-13T13:34:12+00:00",
+    "status": "needs_adapter",
+    "checked_at": "2026-12-14T14:16:08+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7546,23 +7492,23 @@
     "detail_limit_hit": false,
     "coverage_complete": false,
     "coverage_evidence": "缺少完整时间窗覆盖证据",
-    "message": "官方来源连接失败或超时，后续自动补查",
+    "message": "专站目录选择器或公开检索尚未识别到有效列表，等待真实网页结构核验",
     "attempts": [
       {
         "url": "https://adala.justice.gov.ma/fr/resources/411",
         "method": "http",
-        "status": "failed",
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='adala.justice.gov.ma', port=443): Max retries exceeded with url: /fr/resources/411 (Caused by ConnectTimeoutError(<HTTPSConn"
+        "status": "read",
+        "redirect": "https://adala.justice.gov.ma/fr/resources/411"
       },
       {
         "url": "https://adala.justice.gov.ma/fr/resources/411",
-        "method": "browser",
-        "status": "failed",
-        "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded. Call log: - navigating to \"https://adala.justice.gov.ma/fr/resources/411\", waiting until \"domcontentloaded\""
+        "method": "public_ui_search",
+        "status": "read",
+        "redirect": "https://adala.justice.gov.ma/fr/resources/411"
       }
     ],
     "window_start": "2026-09-15",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "intl_1b89a16f2050",
     "adapter_strategy": "legal_database",
     "adapter_live_verified": false,
@@ -7571,13 +7517,13 @@
     "bootstrap_started_on": "2026-10-14",
     "bootstrap_window_start": "2026-09-15",
     "last_verified_date": null,
-    "consecutive_failures": 61
+    "consecutive_failures": 62
   },
   {
     "id": "cn_c2e6bff0ffc3",
     "name": "国家能源局｜最新文件",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:34:12+00:00",
+    "checked_at": "2026-12-14T14:16:09+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7606,7 +7552,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c2e6bff0ffc3",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7615,13 +7561,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_09b62684b798",
     "name": "国家发展改革委｜文件库",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:16+00:00",
+    "checked_at": "2026-12-14T14:16:12+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -7650,7 +7596,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_09b62684b798",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7659,13 +7605,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_1900232416b3",
     "name": "国家能源局电力可靠性管理和工程质量监督中心｜政策法规",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:17+00:00",
+    "checked_at": "2026-12-14T14:16:12+00:00",
     "found_count": 2,
     "candidate_links": 59,
     "candidate_dated_links": 59,
@@ -7754,7 +7700,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_1900232416b3",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7763,13 +7709,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_c89dbe504b64",
     "name": "浙江省发改委/能源局｜本机关其他政策文件",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:34:18+00:00",
+    "checked_at": "2026-12-14T14:16:14+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7798,7 +7744,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_c89dbe504b64",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7807,13 +7753,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_271bc860137c",
     "name": "浙江省发改委/能源局｜通知公告",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:34:24+00:00",
+    "checked_at": "2026-12-14T14:16:17+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -7842,7 +7788,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_271bc860137c",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7851,13 +7797,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_a85889da2306",
     "name": "国家能源局浙江监管办公室｜政策法规",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:51+00:00",
+    "checked_at": "2026-12-14T14:16:18+00:00",
     "found_count": 2,
     "candidate_links": 14,
     "candidate_dated_links": 14,
@@ -7904,7 +7850,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_a85889da2306",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7913,13 +7859,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_e8b37b376677",
     "name": "辽宁省政府｜辽政办发",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:34:54+00:00",
+    "checked_at": "2026-12-14T14:16:20+00:00",
     "found_count": 7,
     "candidate_links": 20,
     "candidate_dated_links": 20,
@@ -7990,7 +7936,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_e8b37b376677",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -7999,13 +7945,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_385aa60c445a",
     "name": "新疆自治区政府｜新政发",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:06+00:00",
+    "checked_at": "2026-12-14T14:16:30+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -8034,7 +7980,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_385aa60c445a",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -8043,13 +7989,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_2b0fcb94d833",
     "name": "新疆自治区政府｜新政办发",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:09+00:00",
+    "checked_at": "2026-12-14T14:16:33+00:00",
     "found_count": 0,
     "candidate_links": 1,
     "candidate_dated_links": 0,
@@ -8078,7 +8024,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_2b0fcb94d833",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -8087,13 +8033,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_a51c943c9543",
     "name": "贵州省政府｜黔府办发",
     "status": "connection_error",
-    "checked_at": "2026-12-13T13:35:09+00:00",
+    "checked_at": "2026-12-14T14:16:34+00:00",
     "found_count": 0,
     "candidate_links": 0,
     "candidate_dated_links": 0,
@@ -8122,7 +8068,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_a51c943c9543",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -8131,13 +8077,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_5dab18c54fb9",
     "name": "广东省发展改革委｜规范性文件",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:09+00:00",
+    "checked_at": "2026-12-14T14:16:36+00:00",
     "found_count": 2,
     "candidate_links": 99,
     "candidate_dated_links": 98,
@@ -8214,7 +8160,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_5dab18c54fb9",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -8223,13 +8169,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_236457835be8",
     "name": "广东省发展改革委｜业务通知",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:15+00:00",
+    "checked_at": "2026-12-14T14:16:40+00:00",
     "found_count": 8,
     "candidate_links": 99,
     "candidate_dated_links": 98,
@@ -8372,7 +8318,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_236457835be8",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -8381,13 +8327,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_5555c1d4376e",
     "name": "北极星风力发电网｜风电政策",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:15+00:00",
+    "checked_at": "2026-12-14T14:16:48+00:00",
     "found_count": 3,
     "candidate_links": 268,
     "candidate_dated_links": 267,
@@ -8431,6 +8377,12 @@
         "method": "http",
         "status": "read",
         "redirect": "https://fd.bjx.com.cn/zc/5/"
+      },
+      {
+        "url": "https://news.bjx.com.cn/html/20261214/1523876.shtml",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://news.bjx.com.cn/html/20261214/1523876.shtml"
       },
       {
         "url": "https://news.bjx.com.cn/html/20261211/1523721.shtml",
@@ -8617,16 +8569,10 @@
         "method": "http",
         "status": "read",
         "redirect": "https://news.bjx.com.cn/html/20260918/1513353.shtml"
-      },
-      {
-        "url": "https://news.bjx.com.cn/html/20260917/1513214.shtml",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://news.bjx.com.cn/html/20260917/1513214.shtml"
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_5555c1d4376e",
     "adapter_strategy": "media_policy_listing",
     "adapter_live_verified": false,
@@ -8635,20 +8581,20 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_b637baec056a",
     "name": "中国能源报·中国能源网",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:16+00:00",
+    "checked_at": "2026-12-14T14:16:59+00:00",
     "found_count": 0,
-    "candidate_links": 29,
-    "candidate_dated_links": 2,
-    "listing_rows_with_date": 2,
-    "listing_rows_total": 29,
+    "candidate_links": 27,
+    "candidate_dated_links": 0,
+    "listing_rows_with_date": 0,
+    "listing_rows_total": 27,
     "listing_pages": 1,
-    "oldest_listing_date": "2026-11-11",
+    "oldest_listing_date": "",
     "explicit_end_of_list": false,
     "detail_errors": 0,
     "detail_limit_hit": false,
@@ -8663,16 +8609,22 @@
         "redirect": "https://www.cnenergynews.cn/"
       },
       {
+        "url": "https://www.cnenergynews.cn/article/4UQAPmy7W6R",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.cnenergynews.cn/article/4UQAPmy7W6R"
+      },
+      {
         "url": "https://www.cnenergynews.cn/article/4UBF8tmfoqC",
         "method": "http",
         "status": "read",
         "redirect": "https://www.cnenergynews.cn/article/4UBF8tmfoqC"
       },
       {
-        "url": "https://www.cnenergynews.cn/article/4UC7hpaN6mq",
+        "url": "https://www.cnenergynews.cn/article/4UQAiqrgM1d",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UC7hpaN6mq"
+        "redirect": "https://www.cnenergynews.cn/article/4UQAiqrgM1d"
       },
       {
         "url": "https://www.cnenergynews.cn/article/4UMLNfllBJC",
@@ -8687,10 +8639,16 @@
         "redirect": "https://www.cnenergynews.cn/article/4UMLKET4d6J"
       },
       {
-        "url": "https://www.cnenergynews.cn/article/4UPJ9amQbLZ",
+        "url": "https://www.cnenergynews.cn/article/4UQCqa3eRwJ",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UPJ9amQbLZ"
+        "redirect": "https://www.cnenergynews.cn/article/4UQCqa3eRwJ"
+      },
+      {
+        "url": "https://www.cnenergynews.cn/article/4UQC02UjGaE",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.cnenergynews.cn/article/4UQC02UjGaE"
       },
       {
         "url": "https://www.cnenergynews.cn/article/4UBIvhuTzLd",
@@ -8699,34 +8657,10 @@
         "redirect": "https://www.cnenergynews.cn/article/4UBIvhuTzLd"
       },
       {
-        "url": "https://www.cnenergynews.cn/article/4UOnZihQGZa",
+        "url": "https://www.cnenergynews.cn/article/4UQAhoVQh25",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UOnZihQGZa"
-      },
-      {
-        "url": "https://www.cnenergynews.cn/article/4UPepHMaKSz",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UPepHMaKSz"
-      },
-      {
-        "url": "https://www.cnenergynews.cn/article/4UPKWkz4jEh",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UPKWkz4jEh"
-      },
-      {
-        "url": "https://www.cnenergynews.cn/article/4UPJXuvVFxw",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UPJXuvVFxw"
-      },
-      {
-        "url": "https://www.cnenergynews.cn/article/4ULSbf6bpmn",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4ULSbf6bpmn"
+        "redirect": "https://www.cnenergynews.cn/article/4UQAhoVQh25"
       },
       {
         "url": "https://www.cnenergynews.cn/article/4UKNAvFqKM3",
@@ -8753,10 +8687,16 @@
         "redirect": "https://www.cnenergynews.cn/article/4UMsQ0i6loU"
       },
       {
-        "url": "https://www.cnenergynews.cn/article/4UO0G35TqLt",
+        "url": "https://www.cnenergynews.cn/article/4UC7hpaN6mq",
         "method": "http",
         "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UO0G35TqLt"
+        "redirect": "https://www.cnenergynews.cn/article/4UC7hpaN6mq"
+      },
+      {
+        "url": "https://www.cnenergynews.cn/article/4UQTkhaQ4fo",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.cnenergynews.cn/article/4UQTkhaQ4fo"
       },
       {
         "url": "https://www.cnenergynews.cn/article/4UM2kysDiCj",
@@ -8789,6 +8729,12 @@
         "redirect": "https://www.cnenergynews.cn/article/4UMI1PufJl8"
       },
       {
+        "url": "https://www.cnenergynews.cn/article/4UQ9LkhFeSv",
+        "method": "http",
+        "status": "read",
+        "redirect": "https://www.cnenergynews.cn/article/4UQ9LkhFeSv"
+      },
+      {
         "url": "https://www.cnenergynews.cn/article/4UN7JFSCcCj",
         "method": "http",
         "status": "read",
@@ -8813,18 +8759,6 @@
         "redirect": "https://www.cnenergynews.cn/article/4UAbDnRdQID"
       },
       {
-        "url": "https://www.cnenergynews.cn/article/4UO4hrOHUNV",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UO4hrOHUNV"
-      },
-      {
-        "url": "https://www.cnenergynews.cn/article/4UN8Vh8lXrT",
-        "method": "http",
-        "status": "read",
-        "redirect": "https://www.cnenergynews.cn/article/4UN8Vh8lXrT"
-      },
-      {
         "url": "https://www.cnenergynews.cn/article/4UO4bszsjEx",
         "method": "http",
         "status": "read",
@@ -8838,7 +8772,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_b637baec056a",
     "adapter_strategy": "media_policy_listing",
     "adapter_live_verified": false,
@@ -8847,13 +8781,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_2e22c487ffee",
     "name": "风能产业网｜政策法规",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:18+00:00",
+    "checked_at": "2026-12-14T14:17:02+00:00",
     "found_count": 0,
     "candidate_links": 96,
     "candidate_dated_links": 0,
@@ -9092,7 +9026,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_2e22c487ffee",
     "adapter_strategy": "media_policy_listing",
     "adapter_live_verified": false,
@@ -9101,13 +9035,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_f1e4c09a897d",
     "name": "内蒙古能源局｜政策文件",
     "status": "partial_coverage",
-    "checked_at": "2026-12-13T13:35:22+00:00",
+    "checked_at": "2026-12-14T14:17:06+00:00",
     "found_count": 0,
     "candidate_links": 9,
     "candidate_dated_links": 8,
@@ -9136,7 +9070,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_f1e4c09a897d",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -9145,13 +9079,13 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   },
   {
     "id": "cn_6d0248c0ef07",
     "name": "西藏发改委｜政策解读",
     "status": "needs_adapter",
-    "checked_at": "2026-12-13T13:35:25+00:00",
+    "checked_at": "2026-12-14T14:17:09+00:00",
     "found_count": 0,
     "candidate_links": 14,
     "candidate_dated_links": 14,
@@ -9174,7 +9108,7 @@
       }
     ],
     "window_start": "2026-09-16",
-    "window_end": "2026-12-13",
+    "window_end": "2026-12-14",
     "adapter": "cn_6d0248c0ef07",
     "adapter_strategy": "government_policy_column",
     "adapter_live_verified": false,
@@ -9183,6 +9117,6 @@
     "bootstrap_started_on": "2026-10-15",
     "bootstrap_window_start": "2026-09-16",
     "last_verified_date": null,
-    "consecutive_failures": 59
+    "consecutive_failures": 60
   }
 ]
