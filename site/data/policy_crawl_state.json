@@ -1,6 +1,6 @@
 {
   "version": "V6.1",
-  "last_run": "2026-12-15T19:46:30+00:00",
+  "last_run": "2026-12-16T12:02:57+00:00",
   "configured_source_count": 138,
   "attempted_source_count": 138,
   "initial_phase_count": 121,
@@ -10,16 +10,17 @@
   "bootstrap_days": 30,
   "daily_overlap_days": 2,
   "status_counts": {
-    "blocked": 13,
+    "blocked": 14,
     "connection_error": 36,
     "error": 8,
-    "needs_adapter": 19,
-    "ok_no_recent": 14,
-    "partial_coverage": 48
+    "needs_adapter": 21,
+    "ok_no_recent": 11,
+    "ok_with_results": 2,
+    "partial_coverage": 46
   },
   "change_counts": {
-    "inserted": 4,
+    "inserted": 5,
     "updated": 3,
-    "unchanged": 88
+    "unchanged": 83
   }
 }

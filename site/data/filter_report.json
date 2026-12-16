@@ -1,27 +1,17 @@
 {
-  "generated_at": "2026-12-15T19:52:51+00:00",
-  "before": 578,
-  "kept": 521,
-  "filtered_out": 57,
+  "generated_at": "2026-12-16T12:09:11+00:00",
+  "before": 580,
+  "kept": 524,
+  "filtered_out": 56,
   "tag_counts": {
-    "竞对资讯": 437,
-    "招标采购": 125,
+    "招标采购": 126,
+    "竞对资讯": 439,
     "审批政策": 57,
     "电网建设": 38,
     "市场机制": 20,
     "宏观政策": 5
   },
   "rejected_examples": [
-    {
-      "title": "Cadeler lands vessel deal for major UK offshore wind project",
-      "source_name": "Recharge",
-      "published_at": "2026-12-14",
-      "url": "https://www.rechargenews.com/vessels/cadeler-lands-vessel-deal-for-major-uk-offshore-wind-project/2-1-2088371",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
     {
       "title": "Free subscription magazine",
       "source_name": "Energetica India – Wind Power",
@@ -165,15 +155,6 @@
       ]
     },
     {
-      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -181,6 +162,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -397,15 +387,6 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
       "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
@@ -419,6 +400,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -479,6 +469,15 @@
       ]
     },
     {
+      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
       "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -489,12 +488,13 @@
       ]
     },
     {
-      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/wind-offshore-corso-di-formazione-4-2026/",
       "reasons": [
-        "正文明确涉及风电"
+        "无六类监测标签",
+        "标题明确风电"
       ]
     },
     {
@@ -504,16 +504,6 @@
       "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
-      "source_name": "ANEV",
-      "published_at": "2026-09-29",
-      "url": "https://www.anev.org/2026/09/29/wind-offshore-corso-di-formazione-4-2026/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
