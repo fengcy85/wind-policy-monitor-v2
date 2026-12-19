@@ -1,5 +1,387 @@
 [
   {
+    "id": "p_8d0ce74ecf1fb457bd",
+    "title": "国家发展改革委 国家能源局 关于核发核电零碳电力证书的通知 发改能源〔2026〕1770号",
+    "url": "https://drc.xizang.gov.cn/zwgk_1941/zc/202612/t20261218_574153.html",
+    "source_id": "cn_6d0248c0ef07",
+    "source_name": "西藏发改委｜政策解读",
+    "region": "中国",
+    "country": "中国",
+    "province": "西藏自治区",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-19T05:16:04+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "产品认证与技术标准",
+      "可再生能源开发与电价",
+      "供应链、ESG及碳足迹"
+    ],
+    "primary_dimension": "产品认证与技术标准",
+    "source_excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家能源局 关于核发核电零碳电力证书的通知 发改能源〔2026〕1770号 发布时间： 2026-12-18 来源： 中国西藏新闻网 各省、自治区、直辖市及新疆生产建设兵团发展改",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家能源局 关于核发核电零碳电力证书的通知 发改能源〔2026〕1770号 发布时间： 2026-12-18 来源： 中国西藏新闻网 各省、自治区、直辖市及新疆生产建设兵团发展改革委、能源局，国家能源局电力业务资质管理中心、中国核电发展中心，国家能源局各派出"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、核电零碳电力证书是体现核能发电环境属性的证明，是核电生产与消费的基础凭证，可用于非化石能源电力消费声明（认证）、各类产品碳足迹管理等。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "七、计划声明（认证）非化石能源电力消费的核电零碳电力证书，证书持有方需通过国家绿证核发交易系统提交核销申请。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "核发机构对超过有效期、声明（认证）非化石能源电力消费、注销账户等核电零碳电力证书予以核销，定期统计发布全国核电零碳电力证书核发、应用及核销信息。"
+      }
+    ],
+    "impact_design": "根据“中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政…”的文本线索，产品设计核查路径：比对机组设计载荷、部件标准、型式试验报告和认证文件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：复核认证周期、第三方检测费用及客户准入要求。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 比对机组设计载荷、部件标准、型式试验报告和认证文件；复核认证周期、第三方检测费用及客户准入要求 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 ",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、认证与测试、国际销售",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家能源局 关于核发核电零碳电力证书的通知 发改能源〔2026〕1770号 发布时间： 2026-12-18 来源： 中国西藏新闻网 各省、自治区、直辖市及新疆生产建设兵团发展改革委、能源局，国家能源局电力业务资质管理中心、中国核电发展中心，国家能源局各派出",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "二、核电零碳电力证书是体现核能发电环境属性的证明，是核电生产与消费的基础凭证，可用于非化石能源电力消费声明（认证）、各类产品碳足迹管理等。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "七、计划声明（认证）非化石能源电力消费的核电零碳电力证书，证书持有方需通过国家绿证核发交易系统提交核销申请。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "核发机构对超过有效期、声明（认证）非化石能源电力消费、注销账户等核电零碳电力证书予以核销，定期统计发布全国核电零碳电力证书核发、应用及核销信息。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "3731a7cb2cfa836ea9b8ca0f3aab2ac3d4659cbc6aa45e0f414be8ab9082ee58",
+    "originally_discovered_at": "2026-12-19T05:16:04+00:00"
+  },
+  {
+    "id": "p_cc545fcbc7bf48b263",
+    "title": "省能源局关于注销煤矿企业安全生产许可证的公告（第五十八次）",
+    "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261218_91220153.html",
+    "source_id": "cn_61f329f622c8",
+    "source_name": "贵州省能源局",
+    "region": "中国",
+    "country": "中国",
+    "province": "贵州",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-19T05:12:03+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "安全生产与劳动法规"
+    ],
+    "primary_dimension": "安全生产与劳动法规",
+    "source_excerpt": "2026年12月14日至16日，我局对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证注销事宜进行了公示，公示期间未收到有关意见建议。依据《中华人民共和国行政许可法》《煤矿企业安全生产许可证实施办法》《国家煤矿安全监察局关于印发落实“证照分离”改革全覆盖试点工作实施方案的通知》（煤安监监察〔2019〕45号）等有关规定，现按程序对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证予以注销。 特此公告 附件： 注销煤矿企业煤矿安全生产许可证名单.xlsx 贵州省能源局 2026年12月17日",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "2026年12月14日至16日，我局对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证注销事宜进行了公示，公示期间未收到有关意见建议。依据《中华人民共和国行政许可法》《煤矿企业安全生产许可证实施办法》《国家煤矿安全监察局关于印发落实“证照分离”改革全覆盖试点工作实施方案的通知》（煤安监监察〔2019〕45号）等有关规定，现按程序对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证予以注销。 特此公告 附件： 注销煤矿企业煤矿安全生产许可证名单.xlsx 贵州省能源局 2026年12月17日"
+      }
+    ],
+    "impact_design": "根据“2026年12月14日至16日，我局对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证注销事宜进行了公示，公示期间未收到有关意见建议。依据《中华人民共和国行政许可法…”的文本线索，产品设计核查路径：复核安全联锁、施工检修措施及设备技术文件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查施工、运维责任划分、人员培训及保险合同。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核安全联锁、施工检修措施及设备技术文件；核查施工、运维责任划分、人员培训及保险合同 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：2026年12月14日至16日，我局对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证注销事宜进行了公示，公示期间未收到有关意见建议。依据《中华人民共和国行政许可法》《煤矿企业安全生产许可证实施办法》《国家煤矿安全监察局关于印发落实“证照分离”改革全覆盖试点工作实施方案的通知》（煤安监监察〔2019〕45号）等有关规定，现按程序对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证予以注销",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、运维服务、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "2026年12月14日至16日，我局对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证注销事宜进行了公示，公示期间未收到有关意见建议。依据《中华人民共和国行政许可法》《煤矿企业安全生产许可证实施办法》《国家煤矿安全监察局关于印发落实“证照分离”改革全覆盖试点工作实施方案的通知》（煤安监监察〔2019〕45号）等有关规定，现按程序对贵州浩润矿业有限公司金沙县新化乡金鸡煤矿安全生产许可证予以注销。 特此公告 附件： 注销煤矿企业煤矿安全生产许可证名单.xlsx 贵州省能源局 2026年12月17日",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "01c2059578910189d53b0f6d12435b0bcc8cd7c6261a7d33fdf9f2171dfdf8bd",
+    "originally_discovered_at": "2026-12-19T05:12:03+00:00"
+  },
+  {
+    "id": "p_c717ffcd8242244738",
+    "title": "省能源局召开2026年第40次党组会和第30次局务会",
+    "url": "https://nyj.guizhou.gov.cn/xwzx/xydt/202612/t20261218_91219690.html",
+    "source_id": "cn_61f329f622c8",
+    "source_name": "贵州省能源局",
+    "region": "中国",
+    "country": "中国",
+    "province": "贵州",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-19T05:12:03+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "安全生产与劳动法规"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "会议强调，要深刻把握党中央对经济形势的科学判断，坚定不移把党中央和省委、省政府部署要求落实到能源工作各方面全过程。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "会议强调，要深刻把握党中央对经济形势的科学判断，坚定不移把党中央和省委、省政府部署要求落实到能源工作各方面全过程。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "要对标对表党中央和省委、省政府部署，科学谋划明年重大政策和重点项目，高质量筹备全省能源工作会议。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "会议要求，要督促市(州）能源安全监管部门、能源企业落地落实安全生产措施，抓好地震、地质灾害和凝冻冰冻等自然灾害防范，加强多类险情预警联动、应急处置及煤电油气运保障。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "要切实履行行管部门监管责任，紧盯能源工程建设项目招标投标关键环节，持续推进招标投标领域突出问题系统整治。"
+      }
+    ],
+    "impact_design": "根据“会议强调，要深刻把握党中央对经济形势的科学判断，坚定不移把党中央和省委、省政府部署要求落实到能源工作各方面全过程。…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：会议强调，要深刻把握党中央对经济形势的科学判断，坚定不移把党中央和省委、省政府部署要求落实到能源工作各方面全过程。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "会议强调，要深刻把握党中央对经济形势的科学判断，坚定不移把党中央和省委、省政府部署要求落实到能源工作各方面全过程。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "要对标对表党中央和省委、省政府部署，科学谋划明年重大政策和重点项目，高质量筹备全省能源工作会议。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "会议要求，要督促市(州）能源安全监管部门、能源企业落地落实安全生产措施，抓好地震、地质灾害和凝冻冰冻等自然灾害防范，加强多类险情预警联动、应急处置及煤电油气运保障。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "要切实履行行管部门监管责任，紧盯能源工程建设项目招标投标关键环节，持续推进招标投标领域突出问题系统整治。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "b63555bb6f2a45f9f4381b084159cbe878eb9304430e50d2cf88bb08d430cc70",
+    "originally_discovered_at": "2026-12-19T05:12:03+00:00"
+  },
+  {
+    "id": "p_bbab381e25c4e9c907",
+    "title": "关于印发《“十五五”噪声污染防治行动计划》的通知",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/P020261218625683829562.pdf",
+    "source_id": "cn_9abe6d2f93c7",
+    "source_name": "国务院部门文件",
+    "region": "中国",
+    "country": "中国",
+    "province": "",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-19T05:01:34+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "土地、环境与生态许可"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "扩大绿色消费规模，鼓励政府采购等渠道优先购 买和使用低噪声产品和设施设备。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "扩大绿色消费规模，鼓励政府采购等渠道优先购 买和使用低噪声产品和设施设备。"
+      }
+    ],
+    "impact_design": "根据“扩大绿色消费规模，鼓励政府采购等渠道优先购 买和使用低噪声产品和设施设备。…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：扩大绿色消费规模，鼓励政府采购等渠道优先购 买和使用低噪声产品和设施设备。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "扩大绿色消费规模，鼓励政府采购等渠道优先购 买和使用低噪声产品和设施设备。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "998e0272758dff96f26271ee15e227bfb8d31b34dcc1e6e2f5f4e5a88b287822",
+    "originally_discovered_at": "2026-12-19T05:01:34+00:00"
+  },
+  {
     "id": "p_26d15b1e3c5d7467ba",
     "title": "《关于进一步优化完善我区电价机制有关事项的通知》的政策解读",
     "url": "https://drc.xizang.gov.cn/zwgk_1941/zc/202612/t20261217_573881.html",
@@ -1918,24 +2300,24 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-12-09",
-    "discovered_at": "2026-12-18T05:29:51+00:00",
+    "discovered_at": "2026-12-19T05:16:08+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "并网技术规范",
       "海上风电专项政策"
     ],
     "primary_dimension": "并网技术规范",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"5b4e940c8db14a625d4caf3d5f6c0b5f\",\"traceid\":\"2760775d17975717910712304e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"75ba3833c6ad11e8c9eadfccd68ae191\",\"traceid\":\"276077fc17976573684317057ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"5b4e940c8db14a625d4caf3d5f6c0b5f\",\"traceid\":\"2760775d17975717910712304e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-a"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"75ba3833c6ad11e8c9eadfccd68ae191\",\"traceid\":\"276077fc17976573684317057ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-Y"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核故障穿越、无功、频率响应及控制软件是否需适配；核对并网测试责任、接入确认、认证时间及合同里程碑 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"5b4e940c8db14a625d4caf3d5f6c0b5f\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"75ba3833c6ad11e8c9eadfccd68ae191\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -1956,7 +2338,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"5b4e940c8db14a625d4caf3d5f6c0b5f\",\"traceid\":\"2760775d17975717910712304e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-a",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"75ba3833c6ad11e8c9eadfccd68ae191\",\"traceid\":\"276077fc17976573684317057ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-Y",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -1972,9 +2354,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "00a35c38963d9499e9f849126507325d13bc10a86d5db5d0844ab65db47b9402",
+    "content_hash": "1704cc78ca9d62291aa20f5c614781bbb681e2d7477546da44eba5b81d031639",
     "originally_discovered_at": "2026-12-09T11:26:48+00:00",
-    "updated_at": "2026-12-18T05:30:17+00:00"
+    "updated_at": "2026-12-19T05:18:40+00:00"
   },
   {
     "id": "p_087750759213950a52",
@@ -10520,23 +10902,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-11-10",
-    "discovered_at": "2026-12-18T05:29:54+00:00",
+    "discovered_at": "2026-12-19T05:16:20+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"eef7a63c7d5fc2010c3b5d01964e3df5\",\"traceid\":\"2760775d17975717940322370e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cf135aa709c57f4caa565a10481dfd2e\",\"traceid\":\"276077fc17976573789417282ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"eef7a63c7d5fc2010c3b5d01964e3df5\",\"traceid\":\"2760775d17975717940322370e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-F"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cf135aa709c57f4caa565a10481dfd2e\",\"traceid\":\"276077fc17976573789417282ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-y"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"eef7a63c7d5fc2010c3b5d01964e3df5\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cf135aa709c57f4caa565a10481dfd2e\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -10557,7 +10939,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"eef7a63c7d5fc2010c3b5d01964e3df5\",\"traceid\":\"2760775d17975717940322370e5b8a\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-F",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cf135aa709c57f4caa565a10481dfd2e\",\"traceid\":\"276077fc17976573789417282ec653\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-y",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -10573,9 +10955,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "9cdd40536d6b1b46bb6a96a36e2e53195faa0dd7f329f8e921f8c1312108e370",
+    "content_hash": "1e88205217660c00afb66e7fe3a3d01c6da4c488ceee4341b698e22660edbcf1",
     "originally_discovered_at": "2026-11-10T07:28:23+00:00",
-    "updated_at": "2026-12-18T05:30:17+00:00"
+    "updated_at": "2026-12-19T05:18:40+00:00"
   },
   {
     "id": "p_e7a27cf1b5c4377d01",
