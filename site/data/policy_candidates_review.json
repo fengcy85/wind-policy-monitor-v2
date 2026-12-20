@@ -5,7 +5,7 @@
     "title": "Wind Energy In Egypt",
     "url": "https://nrea.gov.eg/test/en/Technology/WindStations",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:56+00:00"
+    "checked_at": "2026-12-20T04:51:03+00:00"
   },
   {
     "source_id": "intl_fb3e8ad4274d",
@@ -13,7 +13,7 @@
     "title": "Tenders",
     "url": "https://nrea.gov.eg/test/en/Investors/Tender/1",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:57+00:00"
+    "checked_at": "2026-12-20T04:51:03+00:00"
   },
   {
     "source_id": "intl_fb3e8ad4274d",
@@ -21,7 +21,7 @@
     "title": "Tenders",
     "url": "https://nrea.gov.eg/test/en/Investors/Tender",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:57+00:00"
+    "checked_at": "2026-12-20T04:51:03+00:00"
   },
   {
     "source_id": "intl_fb3e8ad4274d",
@@ -29,7 +29,7 @@
     "title": "Integrated sustainable energy strategy",
     "url": "https://nrea.gov.eg/test/en/About/Strategy",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:57+00:00"
+    "checked_at": "2026-12-20T04:51:04+00:00"
   },
   {
     "source_id": "intl_fb3e8ad4274d",
@@ -37,7 +37,7 @@
     "title": "Solar Energy In Egypt",
     "url": "https://nrea.gov.eg/test/en/Technology/HeatingSystems",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:57+00:00"
+    "checked_at": "2026-12-20T04:51:04+00:00"
   },
   {
     "source_id": "intl_fb3e8ad4274d",
@@ -45,47 +45,7 @@
     "title": "Renewable Energy Legislation",
     "url": "https://nrea.gov.eg/test/en/Investors/Legislation",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:00:58+00:00"
-  },
-  {
-    "source_id": "intl_b0c274b1a8eb",
-    "source_name": "Adilet 哈萨克法规库",
-    "title": "Constitution and constitutional laws The fundamental law of the state",
-    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=K%2CZ&forms=constitution%2Cconstitutional_law%2Cdecree_force_constitutional_law&status=new%2Cyts",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:00:55+00:00"
-  },
-  {
-    "source_id": "intl_b0c274b1a8eb",
-    "source_name": "Adilet 哈萨克法规库",
-    "title": "Presidential decrees Normative decrees of the President",
-    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=U&forms=decree",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:00:58+00:00"
-  },
-  {
-    "source_id": "intl_b0c274b1a8eb",
-    "source_name": "Adilet 哈萨克法规库",
-    "title": "On approval of the Regulation on the Assembly of the People of Kazakhstan",
-    "url": "https://adilet.zan.kz/eng/docs/U2400000747",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:01+00:00"
-  },
-  {
-    "source_id": "intl_b0c274b1a8eb",
-    "source_name": "Adilet 哈萨克法规库",
-    "title": "On the Concept of Foreign Policy of the Republic of Kazakhstan for 2020-2030",
-    "url": "https://adilet.zan.kz/eng/docs/U2000000280",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:04+00:00"
-  },
-  {
-    "source_id": "intl_b0c274b1a8eb",
-    "source_name": "Adilet 哈萨克法规库",
-    "title": "Government resolutions Resolutions of the Government",
-    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=P&forms=government_resolution",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:07+00:00"
+    "checked_at": "2026-12-20T04:51:04+00:00"
   },
   {
     "source_id": "intl_845de2334f9c",
@@ -93,7 +53,7 @@
     "title": "RPP BESF and Hybrid Power Plant Post Commercial Operation Process",
     "url": "https://www.ntcsa.co.za/wp-content/uploads/2026/09/RPP-BESF-and-Hybrid-Power-Plant-Post-Commercial-Operation-Process_Signed.pdf",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:01:09+00:00"
+    "checked_at": "2026-12-20T04:51:14+00:00"
   },
   {
     "source_id": "intl_845de2334f9c",
@@ -101,167 +61,87 @@
     "title": "Hybrid Power Plants Guidance Note",
     "url": "https://www.ntcsa.co.za/wp-content/uploads/2025/10/240-180000896-Guideline-Note-Grid-Code-Requirements-for-Hybrid-Power-Plants.pdf",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:10+00:00"
+    "checked_at": "2026-12-20T04:51:14+00:00"
   },
   {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Electricity Law",
-    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/law2015.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:00+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Presidential Decree",
-    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/2000dec339.pdf",
+    "source_id": "intl_b0c274b1a8eb",
+    "source_name": "Adilet 哈萨克法规库",
+    "title": "Constitution and constitutional laws The fundamental law of the state",
+    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=K%2CZ&forms=constitution%2Cconstitutional_law%2Cdecree_force_constitutional_law&status=new%2Cyts",
     "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:02+00:00"
+    "checked_at": "2026-12-20T04:51:02+00:00"
   },
   {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Law Secondary Legislative",
-    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/ExecutiveRegulationsforeleclow.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:05+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Standards and Specifications",
-    "url": "https://egyptera.org/en/download%5Cpdf%5CENMSNew2018.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:05+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "DecreeNo 1539 Year 2025",
-    "url": "https://egyptera.org/en/download%5CDecreeNo1539Year2025.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:06+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Regulations",
-    "url": "https://egyptera.org/en/Regulation.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:07+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Renewal license of generation from Renewable Energy Resources",
-    "url": "https://egyptera.org/en/RenewLicRequest.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:08+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Permit Application for Distribution Grid",
-    "url": "https://egyptera.org/en/DisPerRequest.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:08+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Decisions of the Committee for Renewable of license/permit",
-    "url": "https://egyptera.org/en/LicDis.aspx",
+    "source_id": "intl_b0c274b1a8eb",
+    "source_name": "Adilet 哈萨克法规库",
+    "title": "Presidential decrees Normative decrees of the President",
+    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=U&forms=decree",
     "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:09+00:00"
+    "checked_at": "2026-12-20T04:51:06+00:00"
   },
   {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Feed-in tariff for electricity generation projects From waste into energy",
-    "url": "https://egyptera.org/en/download%5Cpdf%5CW2E2025TariffENG.pdf",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:01:09+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Tariff for purchasing energy from sludge and gases",
-    "url": "https://egyptera.org/en/download%5Cpdf%5CSludgeTariff2025ENG.pdf",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:01:10+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Fees for Transmission Grid usage",
-    "url": "https://egyptera.org/en/download%5Cpdf%5Ccalculation_methodology_for_transmission_network_usage.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:10+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "apply for Electric power supply",
-    "url": "https://egyptera.org/en/ConsumerInfo.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:11+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Electric Power Connection Rules 2020",
-    "url": "https://egyptera.org/en/download%5Cpdf%5Cguide2020.pdf",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:12+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Electricity Utility Facilities",
-    "url": "https://egyptera.org/en/EleAgencyFacilities.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:12+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Power plant Owned by Consumer",
-    "url": "https://egyptera.org/en/SolarStation.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:13+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Electricity Consumption Plan",
-    "url": "https://egyptera.org/en/EnergyConsuptionPlan.aspx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:14+00:00"
-  },
-  {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "Electricity Consumption",
-    "url": "https://egyptera.org/en/download\\pdf\\ElectricityConsumption.pdf",
+    "source_id": "intl_b0c274b1a8eb",
+    "source_name": "Adilet 哈萨克法规库",
+    "title": "On approval of the Regulation on the Assembly of the People of Kazakhstan",
+    "url": "https://adilet.zan.kz/eng/docs/U2400000747",
     "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:14+00:00"
+    "checked_at": "2026-12-20T04:51:11+00:00"
   },
   {
-    "source_id": "intl_2d4b292b6df3",
-    "source_name": "egyptera.org",
-    "title": "home appliances Electricity Consumption",
-    "url": "https://egyptera.org/en/EfficientUse.aspx",
+    "source_id": "intl_b0c274b1a8eb",
+    "source_name": "Adilet 哈萨克法规库",
+    "title": "On the Concept of Foreign Policy of the Republic of Kazakhstan for 2020-2030",
+    "url": "https://adilet.zan.kz/eng/docs/U2000000280",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:51:14+00:00"
+  },
+  {
+    "source_id": "intl_b0c274b1a8eb",
+    "source_name": "Adilet 哈萨克法规库",
+    "title": "Government resolutions Resolutions of the Government",
+    "url": "https://adilet.zan.kz/search?sort=adoption_date_desc&ngr=P&forms=government_resolution",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:51:19+00:00"
+  },
+  {
+    "source_id": "intl_64e5307cf1d2",
+    "source_name": "EUR-Lex 欧盟法规库",
+    "title": "LAW IN FOCUS European Union strategy for fusion energy leadership",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC1170",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:15+00:00"
+    "checked_at": "2026-12-20T04:51:16+00:00"
+  },
+  {
+    "source_id": "intl_64e5307cf1d2",
+    "source_name": "EUR-Lex 欧盟法规库",
+    "title": "WORD OF THE WEEK EU energy policy",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3Aenergy",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:18+00:00"
+  },
+  {
+    "source_id": "intl_64e5307cf1d2",
+    "source_name": "EUR-Lex 欧盟法规库",
+    "title": "LAW IN FOCUS Action plan for women in research, innovation and start-ups",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0800",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:19+00:00"
+  },
+  {
+    "source_id": "intl_64e5307cf1d2",
+    "source_name": "EUR-Lex 欧盟法规库",
+    "title": "LAW IN FOCUS Judgment: Meta Platforms Ireland v European Data Protection Board",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024TJ0008",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:22+00:00"
   },
   {
     "source_id": "intl_6f87a1487e95",
     "source_name": "欧盟能源总司风电专题",
     "title": "pledges on wind energy deployment volumes",
-    "url": "https://energy.ec.europa.eu/document/download/ff9911eb-4f53-497b-a6a6-84a64feeea60_en?filename=Wind%20Pledges%20MS%2019%20Dec_FINAL%20FINAL_0.pdf",
-    "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:01:10+00:00"
+    "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/fad3f719-dfed-44c2-909f-568e5a18575a/download",
+    "reason": "跨站点详情跳转，待验证官方关系",
+    "checked_at": "2026-12-20T04:51:15+00:00"
   },
   {
     "source_id": "intl_6f87a1487e95",
@@ -269,7 +149,7 @@
     "title": "offshore renewable energy",
     "url": "https://energy.ec.europa.eu/topics/renewable-energy/offshore-renewable-energy_en",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:11+00:00"
+    "checked_at": "2026-12-20T04:51:16+00:00"
   },
   {
     "source_id": "intl_6f87a1487e95",
@@ -277,7 +157,7 @@
     "title": "Renewables Acceleration Areas",
     "url": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-rules-and-financing/enabling-framework-renewables_en",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:12+00:00"
+    "checked_at": "2026-12-20T04:51:19+00:00"
   },
   {
     "source_id": "intl_6f87a1487e95",
@@ -285,7 +165,7 @@
     "title": "European Grids Package",
     "url": "https://energy.ec.europa.eu/topics/infrastructure/european-grids_en",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:15+00:00"
+    "checked_at": "2026-12-20T04:51:20+00:00"
   },
   {
     "source_id": "intl_6f87a1487e95",
@@ -293,7 +173,7 @@
     "title": "37.5% of renewable electricity generation",
     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260319-2",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:01:15+00:00"
+    "checked_at": "2026-12-20T04:51:22+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -301,7 +181,7 @@
     "title": "新华时评：宏观政策有为，治理效能向优",
     "url": "https://www.gov.cn/zhengce/202612/content_7089097.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:17+00:00"
+    "checked_at": "2026-12-20T04:51:23+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -309,7 +189,7 @@
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:17+00:00"
+    "checked_at": "2026-12-20T04:51:24+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -317,7 +197,7 @@
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:17+00:00"
+    "checked_at": "2026-12-20T04:51:24+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -325,7 +205,7 @@
     "title": "聚焦中央经济工作会议 | 宏观政策取向中首次单独强调“就业优先”",
     "url": "https://www.gov.cn/zhengce/202612/content_7088533.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:17+00:00"
+    "checked_at": "2026-12-20T04:51:24+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -333,7 +213,7 @@
     "title": "聚焦中央经济工作会议 | 新增“有效”，明年财政政策取向释放新信号",
     "url": "https://www.gov.cn/zhengce/202612/content_7088531.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:18+00:00"
+    "checked_at": "2026-12-20T04:51:24+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -341,7 +221,7 @@
     "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
     "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:18+00:00"
+    "checked_at": "2026-12-20T04:51:24+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -349,7 +229,7 @@
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:18+00:00"
+    "checked_at": "2026-12-20T04:51:25+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -357,7 +237,7 @@
     "title": "中共中央印发《中国共产党地方委员会工作条例》",
     "url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:18+00:00"
+    "checked_at": "2026-12-20T04:51:25+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -365,7 +245,7 @@
     "title": "基金会管理条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:01:18+00:00"
+    "checked_at": "2026-12-20T04:51:25+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -373,7 +253,7 @@
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:19+00:00"
+    "checked_at": "2026-12-20T04:51:25+00:00"
   },
   {
     "source_id": "cn_37cf03ee8fd2",
@@ -381,7 +261,159 @@
     "title": "中共中央发出通知 部署党的二十一大代表选举工作",
     "url": "https://www.gov.cn/zhengce/202611/content_7085529.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:19+00:00"
+    "checked_at": "2026-12-20T04:51:26+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Electricity Law",
+    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/law2015.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:16+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Presidential Decree",
+    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/2000dec339.pdf",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:51:17+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Law Secondary Legislative",
+    "url": "https://egyptera.org/en/SidePages/img/works/pdf/SitePDF/ExecutiveRegulationsforeleclow.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:19+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Standards and Specifications",
+    "url": "https://egyptera.org/en/download%5Cpdf%5CENMSNew2018.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:20+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "DecreeNo 1539 Year 2025",
+    "url": "https://egyptera.org/en/download%5CDecreeNo1539Year2025.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:20+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Regulations",
+    "url": "https://egyptera.org/en/Regulation.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:21+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Renewal license of generation from Renewable Energy Resources",
+    "url": "https://egyptera.org/en/RenewLicRequest.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:22+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Permit Application for Distribution Grid",
+    "url": "https://egyptera.org/en/DisPerRequest.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:23+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Decisions of the Committee for Renewable of license/permit",
+    "url": "https://egyptera.org/en/LicDis.aspx",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:51:23+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Feed-in tariff for electricity generation projects From waste into energy",
+    "url": "https://egyptera.org/en/download%5Cpdf%5CW2E2025TariffENG.pdf",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T04:51:24+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Tariff for purchasing energy from sludge and gases",
+    "url": "https://egyptera.org/en/download%5Cpdf%5CSludgeTariff2025ENG.pdf",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T04:51:24+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Fees for Transmission Grid usage",
+    "url": "https://egyptera.org/en/download%5Cpdf%5Ccalculation_methodology_for_transmission_network_usage.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:25+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "apply for Electric power supply",
+    "url": "https://egyptera.org/en/ConsumerInfo.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:26+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Electric Power Connection Rules 2020",
+    "url": "https://egyptera.org/en/download%5Cpdf%5Cguide2020.pdf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:27+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Electricity Utility Facilities",
+    "url": "https://egyptera.org/en/EleAgencyFacilities.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:28+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Power plant Owned by Consumer",
+    "url": "https://egyptera.org/en/SolarStation.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:28+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Electricity Consumption Plan",
+    "url": "https://egyptera.org/en/EnergyConsuptionPlan.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:29+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "Electricity Consumption",
+    "url": "https://egyptera.org/en/download\\pdf\\ElectricityConsumption.pdf",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:51:29+00:00"
+  },
+  {
+    "source_id": "intl_2d4b292b6df3",
+    "source_name": "egyptera.org",
+    "title": "home appliances Electricity Consumption",
+    "url": "https://egyptera.org/en/EfficientUse.aspx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:30+00:00"
   },
   {
     "source_id": "cn_b7b7d481ef53",
@@ -389,7 +421,7 @@
     "title": "GB 强制性国家标准",
     "url": "https://openstd.samr.gov.cn/bzgk/std/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:27+00:00"
+    "checked_at": "2026-12-20T04:51:35+00:00"
   },
   {
     "source_id": "cn_b7b7d481ef53",
@@ -397,7 +429,7 @@
     "title": "GB/T 推荐性国家标准",
     "url": "https://openstd.samr.gov.cn/bzgk/std/std_list_type?p.p1=2&p.p90=circulation_date&p.p91=desc",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:29+00:00"
+    "checked_at": "2026-12-20T04:51:36+00:00"
   },
   {
     "source_id": "cn_b7b7d481ef53",
@@ -405,159 +437,7 @@
     "title": "National standards in foreign language version 国家标准外文版",
     "url": "https://openstd.samr.gov.cn/bzgk/std/std_list_type?p.p1=6&p.p90=circulation_date&p.p91=desc",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:30+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准实施信息反馈",
-    "url": "https://std.samr.gov.cn/gb/gbOpinion",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:25+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准复审结论公示 征",
-    "url": "https://std.samr.gov.cn/gb/withdrawnReview",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:26+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "拟立项标准公示 征",
-    "url": "https://std.samr.gov.cn/gb/gbSuggestionPlan",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:26+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "拟立项标准样品公示 征",
-    "url": "https://std.samr.gov.cn/gsm/gsmPlanPublic",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:27+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "强标草案征求意见 征",
-    "url": "https://std.samr.gov.cn/gb/gbqSuggestion",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:27+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "推标草案征求意见 征",
-    "url": "https://std.samr.gov.cn/gb/gbPlanDraft",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:27+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准立项建议征集 征",
-    "url": "https://std.samr.gov.cn/qbprop/introduce",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:27+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准计划查询",
-    "url": "https://std.samr.gov.cn/gb/gbProcessInfo",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:28+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准目录查询",
-    "url": "https://std.samr.gov.cn/gb/gbQuery",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:28+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准样品查询",
-    "url": "https://std.samr.gov.cn/gsm/query",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:28+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "国家标准外文版查询",
-    "url": "https://std.samr.gov.cn/gfs/query",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:29+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "行业标准 备案月报",
-    "url": "https://std.samr.gov.cn/noc/nocHB",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:29+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "地方标准 备案月报",
-    "url": "https://std.samr.gov.cn/noc/nocDB",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:29+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "ISO标准化组织机构",
-    "url": "https://std.samr.gov.cn/gj/org?op=ISO",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:29+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "ISO标准化组织国内对口单位查询",
-    "url": "https://std.samr.gov.cn/gj/orgCn?type=ISO",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:30+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "ISO标准查询",
-    "url": "https://std.samr.gov.cn/gj/std?op=ISO",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:30+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "IEC标准化组织机构",
-    "url": "https://std.samr.gov.cn/gj/org?op=IEC",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:30+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "IEC标准化组织国内对口单位查询",
-    "url": "https://std.samr.gov.cn/gj/orgCn?type=IEC",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:30+00:00"
-  },
-  {
-    "source_id": "cn_68fd9b24ba66",
-    "source_name": "全国标准信息公共服务平台",
-    "title": "IEC标准查询",
-    "url": "https://std.samr.gov.cn/gj/std?op=IEC",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:31+00:00"
+    "checked_at": "2026-12-20T04:51:37+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -565,7 +445,7 @@
     "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:34+00:00"
+    "checked_at": "2026-12-20T04:51:35+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -573,7 +453,7 @@
     "title": "关于印发基层卫生健康发展“十五五”规划的通知",
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089183.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:35+00:00"
+    "checked_at": "2026-12-20T04:51:36+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -581,7 +461,7 @@
     "title": "《基层卫生健康发展“十五五”规划》解读",
     "url": "https://www.gov.cn/zhengce/202612/content_7089177.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:35+00:00"
+    "checked_at": "2026-12-20T04:51:37+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -589,7 +469,7 @@
     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089019.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:35+00:00"
+    "checked_at": "2026-12-20T04:51:37+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -597,7 +477,7 @@
     "title": "生产安全事故隐患排查治理条例",
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088990.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
+    "checked_at": "2026-12-20T04:51:38+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -605,7 +485,7 @@
     "title": "跨境赌博防治条例",
     "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087644.htm",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:36+00:00"
+    "checked_at": "2026-12-20T04:51:38+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -613,7 +493,7 @@
     "title": "中华人民共和国国务院令（第852号） 跨境赌博防治条例",
     "url": "https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088233.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:37+00:00"
+    "checked_at": "2026-12-20T04:51:38+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -621,7 +501,7 @@
     "title": "国家市场监督管理总局令（第129号） 市场监督管理行政处罚裁量规定",
     "url": "https://www.gov.cn/gongbao/2026/issue_13146/202612/content_7088229.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:37+00:00"
+    "checked_at": "2026-12-20T04:51:38+00:00"
   },
   {
     "source_id": "cn_9abe6d2f93c7",
@@ -629,103 +509,7 @@
     "title": "中医药传统知识保护条例",
     "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085592.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:38+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于组织开展2026年北京市绿色低碳先进技术和应用场景征集工作的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261211_4984709.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:33+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于开展2026年度能源行业重大科技创新成果征集工作的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261208_4976136.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:34+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于北京红桥市场有限责任公司、正大蛋鸡养殖（北京）有限公司通过清洁生产绩效验收的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261204_4967828.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:35+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 北京市发展和改革委员会关于修订印发《北京市发展改革部门不予行政处罚事项清单（2026年版）》的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/202612/t20261201_4961627.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于公开征集供热管网更新及智能化改造项目的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261126_4958755.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于印发市政府固定资产投资支持氢能基础设施建设有关政策措施的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/202611/t20261123_4955166.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于公示拟履行市政府固定资产投资评估流程新能源供热项目清单的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261119_4952958.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:37+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 北京市发展和改革委员会 北京市生态环境局关于发布 2026年第二批13家通过清洁生产审核评估单位的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261113_4944981.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:37+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "[现行有效] 关于调整本市非居民用天然气销售价格的通知",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261112_4943697.htm",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:38+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "法律法规规章 (119)",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/flfggz/",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:38+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "本委规范性文件 (120)",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:39+00:00"
-  },
-  {
-    "source_id": "cn_24e54ba38a1a",
-    "source_name": "北京市发展和改革委员会",
-    "title": "规划计划 (364)",
-    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/ghjhwb/",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:01:39+00:00"
+    "checked_at": "2026-12-20T04:51:39+00:00"
   },
   {
     "source_id": "cn_1003b870a030",
@@ -733,7 +517,255 @@
     "title": "北京市经济和信息化局关于公布北京市绿色工厂名单（2026年版）的通知",
     "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261217_4998141.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:42+00:00"
+    "checked_at": "2026-12-20T04:51:42+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准实施信息反馈",
+    "url": "https://std.samr.gov.cn/gb/gbOpinion",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:36+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准复审结论公示 征",
+    "url": "https://std.samr.gov.cn/gb/withdrawnReview",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:37+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "拟立项标准公示 征",
+    "url": "https://std.samr.gov.cn/gb/gbSuggestionPlan",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:37+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "拟立项标准样品公示 征",
+    "url": "https://std.samr.gov.cn/gsm/gsmPlanPublic",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:37+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "强标草案征求意见 征",
+    "url": "https://std.samr.gov.cn/gb/gbqSuggestion",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:38+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "推标草案征求意见 征",
+    "url": "https://std.samr.gov.cn/gb/gbPlanDraft",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:38+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准立项建议征集 征",
+    "url": "https://std.samr.gov.cn/qbprop/introduce",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:38+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准计划查询",
+    "url": "https://std.samr.gov.cn/gb/gbProcessInfo",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:38+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准目录查询",
+    "url": "https://std.samr.gov.cn/gb/gbQuery",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:39+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准样品查询",
+    "url": "https://std.samr.gov.cn/gsm/query",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:39+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "国家标准外文版查询",
+    "url": "https://std.samr.gov.cn/gfs/query",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:39+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "行业标准 备案月报",
+    "url": "https://std.samr.gov.cn/noc/nocHB",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:39+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "地方标准 备案月报",
+    "url": "https://std.samr.gov.cn/noc/nocDB",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:40+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "ISO标准化组织机构",
+    "url": "https://std.samr.gov.cn/gj/org?op=ISO",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:40+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "ISO标准化组织国内对口单位查询",
+    "url": "https://std.samr.gov.cn/gj/orgCn?type=ISO",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:40+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "ISO标准查询",
+    "url": "https://std.samr.gov.cn/gj/std?op=ISO",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:40+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "IEC标准化组织机构",
+    "url": "https://std.samr.gov.cn/gj/org?op=IEC",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:41+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "IEC标准化组织国内对口单位查询",
+    "url": "https://std.samr.gov.cn/gj/orgCn?type=IEC",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:42+00:00"
+  },
+  {
+    "source_id": "cn_68fd9b24ba66",
+    "source_name": "全国标准信息公共服务平台",
+    "title": "IEC标准查询",
+    "url": "https://std.samr.gov.cn/gj/std?op=IEC",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:42+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于组织开展2026年北京市绿色低碳先进技术和应用场景征集工作的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261211_4984709.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:40+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于开展2026年度能源行业重大科技创新成果征集工作的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261208_4976136.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:41+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于北京红桥市场有限责任公司、正大蛋鸡养殖（北京）有限公司通过清洁生产绩效验收的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261204_4967828.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:42+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 北京市发展和改革委员会关于修订印发《北京市发展改革部门不予行政处罚事项清单（2026年版）》的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/202612/t20261201_4961627.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:42+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于公开征集供热管网更新及智能化改造项目的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261126_4958755.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:43+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于印发市政府固定资产投资支持氢能基础设施建设有关政策措施的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/202611/t20261123_4955166.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:43+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于公示拟履行市政府固定资产投资评估流程新能源供热项目清单的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261119_4952958.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:44+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 北京市发展和改革委员会 北京市生态环境局关于发布 2026年第二批13家通过清洁生产审核评估单位的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261113_4944981.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:45+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "[现行有效] 关于调整本市非居民用天然气销售价格的通知",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202611/t20261112_4943697.htm",
+    "reason": "无任何18维度的条款证据",
+    "checked_at": "2026-12-20T04:51:45+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "法律法规规章 (119)",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/flfggz/",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:46+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "本委规范性文件 (120)",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:46+00:00"
+  },
+  {
+    "source_id": "cn_24e54ba38a1a",
+    "source_name": "北京市发展和改革委员会",
+    "title": "规划计划 (364)",
+    "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/ghjhwb/",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T04:51:47+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -741,7 +773,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000399.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:33+00:00"
+    "checked_at": "2026-12-20T04:51:42+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -749,7 +781,7 @@
     "title": "北京市顺义区人民政府关于印发《顺义区“十五五”时期应急体系规划》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4999077.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:35+00:00"
+    "checked_at": "2026-12-20T04:51:43+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -757,7 +789,7 @@
     "title": "北京市规划和自然资源委员会关于发布《北京市矿业权出让底价评估管理办法（试行）》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4999102.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:35+00:00"
+    "checked_at": "2026-12-20T04:51:43+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -765,7 +797,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000410.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
+    "checked_at": "2026-12-20T04:51:44+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -773,7 +805,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“高端医学影像设备创新”重点专项2026年度公开项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000387.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
+    "checked_at": "2026-12-20T04:51:44+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -781,7 +813,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发国家重点研发计划“科技强体”重点专项2026年度定向委托项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000343.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:36+00:00"
+    "checked_at": "2026-12-20T04:51:45+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -789,7 +821,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000373.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:37+00:00"
+    "checked_at": "2026-12-20T04:51:45+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -797,7 +829,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发国家重点研发计划“科技强体”重点专项2026年度公开竞争项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000356.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:39+00:00"
+    "checked_at": "2026-12-20T04:51:45+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -805,7 +837,7 @@
     "title": "北京市农业农村局 北京市园林绿化局等部门关于印发《北京市农业品牌保护专项行动实施方案（2026-2027年）》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000442.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:39+00:00"
+    "checked_at": "2026-12-20T04:51:45+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -813,7 +845,7 @@
     "title": "北京市顺义区城市管理委员会关于印发《顺义区部分街区户外广告设施设置规划（2026年—2030年）》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4998220.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:43+00:00"
+    "checked_at": "2026-12-20T04:51:49+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -821,7 +853,7 @@
     "title": "北京市经济和信息化局关于公布北京市绿色工厂名单（2026年版）的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4998416.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:45+00:00"
+    "checked_at": "2026-12-20T04:51:50+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -829,7 +861,7 @@
     "title": "北京市药品监督管理局 北京市市场监管执法总队关于印发《北京市化妆品监管领域违法行为包容免罚清单》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4999066.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:45+00:00"
+    "checked_at": "2026-12-20T04:51:50+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -837,7 +869,7 @@
     "title": "北京市经济和信息化局关于征集《北京市高端仪器仪表首试首用目录》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261216_4996644.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:01:45+00:00"
+    "checked_at": "2026-12-20T04:51:50+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -845,7 +877,7 @@
     "title": "北京市顺义区人民政府关于印发《顺义区“十五五”时期现代化综合交通体系发展规划》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261216_4995994.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:46+00:00"
+    "checked_at": "2026-12-20T04:51:51+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -853,7 +885,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于印发《北京市支持重点科技成果转化落地实施办法（试行）》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261216_4995577.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:47+00:00"
+    "checked_at": "2026-12-20T04:51:52+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -861,7 +893,7 @@
     "title": "北京市密云区教育委员会关于废止《2023年义务教育阶段入学工作的意见》等文件的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261216_4996584.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:47+00:00"
+    "checked_at": "2026-12-20T04:51:52+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -869,7 +901,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“科技基础条件自主保障能力提升”重点专项2026年度项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993799.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:47+00:00"
+    "checked_at": "2026-12-20T04:51:52+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -877,7 +909,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“资源循环利用”重点专项2026年度“揭榜挂帅”榜单任务的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993775.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:48+00:00"
+    "checked_at": "2026-12-20T04:51:52+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -885,7 +917,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“资源循环利用”重点专项2026年度公开竞争项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993761.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:48+00:00"
+    "checked_at": "2026-12-20T04:51:53+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -893,7 +925,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“高可信区块链网络”重点专项2026年度项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993826.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:48+00:00"
+    "checked_at": "2026-12-20T04:51:53+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -901,7 +933,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“光伏关键新材料和设备的技术研究”重点专项2026年度第一批公开项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993844.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:48+00:00"
+    "checked_at": "2026-12-20T04:51:53+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -909,7 +941,7 @@
     "title": "北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“国家质量基础设施体系”重点专项2026年度项目申报指南的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993744.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:49+00:00"
+    "checked_at": "2026-12-20T04:51:54+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -917,7 +949,7 @@
     "title": "北京市经济和信息化局关于征集北京市制造业数字化转型服务套餐的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990663.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:49+00:00"
+    "checked_at": "2026-12-20T04:51:54+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -925,7 +957,7 @@
     "title": "北京市人力资源和社会保障局关于做好2027年度技工院校市级“三好学生”评选工作的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990870.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:49+00:00"
+    "checked_at": "2026-12-20T04:51:54+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -933,7 +965,7 @@
     "title": "北京市怀柔区人民政府关于印发《怀柔区“十五五”时期高精尖产业发展规划》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990379.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:50+00:00"
+    "checked_at": "2026-12-20T04:51:54+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -941,7 +973,7 @@
     "title": "北京市文物局关于公布北京市第三批革命文物名录的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990314.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:51+00:00"
+    "checked_at": "2026-12-20T04:51:56+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -949,7 +981,7 @@
     "title": "北京市体育局关于开展2027年度北京市青少年运动员注册工作的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4990884.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:51+00:00"
+    "checked_at": "2026-12-20T04:51:56+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -957,7 +989,7 @@
     "title": "北京市经济和信息化局关于印发《北京市高精尖产业筑基工程实施方案（2027—2030年）》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261214_4989764.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:52+00:00"
+    "checked_at": "2026-12-20T04:51:56+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -965,7 +997,7 @@
     "title": "北京市怀柔区人民政府关于印发《怀柔区“十五五”时期公共服务发展规划》的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984901.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:52+00:00"
+    "checked_at": "2026-12-20T04:51:57+00:00"
   },
   {
     "source_id": "cn_8101686d3883",
@@ -973,7 +1005,7 @@
     "title": "北京市人力资源和社会保障局关于表扬本市第48届世界技能大赛获奖选手和为参赛工作作出突出贡献单位及个人的通知",
     "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4984594.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:01:52+00:00"
+    "checked_at": "2026-12-20T04:51:57+00:00"
   },
   {
     "source_id": "cn_687800e62fca",
@@ -981,7 +1013,7 @@
     "title": "辽宁省人民政府关于印发《辽宁省“十五五”加快推进农业农村现代化规划》的通知",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfwj/2026n/2026120109094678874/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:03:37+00:00"
+    "checked_at": "2026-12-20T04:53:39+00:00"
   },
   {
     "source_id": "cn_687800e62fca",
@@ -989,7 +1021,7 @@
     "title": "辽宁省人民政府关于印发《辽宁省“十五五”应急体系发展规划》的通知",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfwj/2026n/2026112614514128595/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:03:37+00:00"
+    "checked_at": "2026-12-20T04:53:40+00:00"
   },
   {
     "source_id": "cn_687800e62fca",
@@ -997,7 +1029,7 @@
     "title": "辽宁省人民政府关于公布省政府行政规范性文件清理结果的决定",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfwj/2026n/2026101021205617877/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:03:38+00:00"
+    "checked_at": "2026-12-20T04:53:40+00:00"
   },
   {
     "source_id": "cn_687800e62fca",
@@ -1005,7 +1037,7 @@
     "title": "辽宁省人民政府关于印发《辽宁省“十五五”就业促进规划》的通知",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfwj/2026n/2026091610000287351/index.shtml",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:03:38+00:00"
+    "checked_at": "2026-12-20T04:53:41+00:00"
   },
   {
     "source_id": "cn_4b359756b91a",
@@ -1013,7 +1045,7 @@
     "title": "政府信息公开指南",
     "url": "https://gxt.ln.gov.cn/gxt/zfxxgk/zfxxgkzn/index.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:03:44+00:00"
+    "checked_at": "2026-12-20T04:53:44+00:00"
   },
   {
     "source_id": "cn_fcdd8a95a7df",
@@ -1021,7 +1053,7 @@
     "title": "政府信息公开指南",
     "url": "https://xxgk.jl.gov.cn/szf/gkzn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:03:49+00:00"
+    "checked_at": "2026-12-20T04:53:51+00:00"
   },
   {
     "source_id": "cn_3c9957b26c3c",
@@ -1029,7 +1061,7 @@
     "title": "政府信息公开指南",
     "url": "https://xxgk.jl.gov.cn/zcbm/fgw/gkzn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:03:52+00:00"
+    "checked_at": "2026-12-20T04:53:54+00:00"
   },
   {
     "source_id": "cn_573ba3b6d161",
@@ -1037,7 +1069,7 @@
     "title": "政府信息公开指南",
     "url": "https://xxgk.jl.gov.cn/zcbm/fgw_97953/gkzn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:03:55+00:00"
+    "checked_at": "2026-12-20T04:53:56+00:00"
   },
   {
     "source_id": "cn_c9be69562225",
@@ -1045,7 +1077,7 @@
     "title": "省发展改革委关于印发《辽宁省推动多用户绿电直连建设实施方案》的通知",
     "url": "https://fgw.ln.gov.cn/uiFramework/js/pdfjs/web/viewer.html?file=/fgw/articleFileDir/2026-12/02/a623ad5bc0d24c82b46d0916a2aafa23/2026120214105110266.pdf",
     "reason": "详情访问失败",
-    "checked_at": "2026-12-19T05:03:49+00:00"
+    "checked_at": "2026-12-20T04:53:41+00:00"
   },
   {
     "source_id": "cn_c9be69562225",
@@ -1053,7 +1085,7 @@
     "title": "关于印发《辽宁省虚拟电厂建设服务指南（暂行）》的通知",
     "url": "https://fgw.ln.gov.cn/fgw/zc/zxzc/2026101215252041391/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:07+00:00"
+    "checked_at": "2026-12-20T04:54:02+00:00"
   },
   {
     "source_id": "cn_c9be69562225",
@@ -1061,7 +1093,7 @@
     "title": "我为辽宁‘十五五’规划献一策",
     "url": "https://fgw.ln.gov.cn/fgw/wwlnswwgh/index.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:04:08+00:00"
+    "checked_at": "2026-12-20T04:54:02+00:00"
   },
   {
     "source_id": "cn_c9be69562225",
@@ -1069,7 +1101,7 @@
     "title": "固定资产投资处",
     "url": "https://fgw.ln.gov.cn/fgw/jg/jgsz/gdzctzc/index.shtml",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:04:08+00:00"
+    "checked_at": "2026-12-20T04:54:03+00:00"
   },
   {
     "source_id": "cn_c9be69562225",
@@ -1077,7 +1109,7 @@
     "title": "利用外资和境外投资处",
     "url": "https://fgw.ln.gov.cn/fgw/jg/jgsz/lywzhjwtzc/index.shtml",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:04:09+00:00"
+    "checked_at": "2026-12-20T04:54:03+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1085,7 +1117,7 @@
     "title": "上海市经济和信息化委员会关于印发《上海市经济和信息化领域行政处罚裁量权基准（监控化学品执法类）》的通知 2026-12-01",
     "url": "https://www.sheitc.sh.gov.cn/sjxwxgwj/20261201/575bd9bde5944f3d8fe52880dcb6951f.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:15+00:00"
+    "checked_at": "2026-12-20T04:54:19+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1093,7 +1125,7 @@
     "title": "上海市经济信息化委关于公布本市2026年度绿色制造名单的通知 2026-12-01",
     "url": "https://www.sheitc.sh.gov.cn/sjxwxgwj/20261201/b3d716b4658442659c948f2fe5c6c2d1.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:16+00:00"
+    "checked_at": "2026-12-20T04:54:20+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1101,7 +1133,7 @@
     "title": "【一图读懂】《上海市智能网联汽车测试与示范实施办法》 2026-11-03",
     "url": "https://www.sheitc.sh.gov.cn/sjxwxgzcjd/20261103/8f2c8da6a1424a53b8c959ca16c8de03.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:17+00:00"
+    "checked_at": "2026-12-20T04:54:20+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1109,7 +1141,7 @@
     "title": "上海市经济和信息化委员会 上海市交通委员会 上海市公安局关于印发《上海市智能网联汽车测试与示范实施办法》的通知 2026-11-03",
     "url": "https://www.sheitc.sh.gov.cn/sjxwxgwj/20261103/84da82312a14455d8cc15c9b5888a6ac.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:18+00:00"
+    "checked_at": "2026-12-20T04:54:22+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1117,7 +1149,7 @@
     "title": "其他政策文件（电力营商环境政策）",
     "url": "https://www.sheitc.sh.gov.cn/01050220/index.html?from=zl",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:04:18+00:00"
+    "checked_at": "2026-12-20T04:54:22+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1125,7 +1157,7 @@
     "title": "政府信息公开指南",
     "url": "https://www.sheitc.sh.gov.cn/zfxxgkzn/index.html",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:04:19+00:00"
+    "checked_at": "2026-12-20T04:54:23+00:00"
   },
   {
     "source_id": "cn_a70a2ad659af",
@@ -1133,7 +1165,7 @@
     "title": "地方性法规、政府规章",
     "url": "https://www.sheitc.sh.gov.cn/bmgzjxgwj/index.html?from=zl",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:04:19+00:00"
+    "checked_at": "2026-12-20T04:54:23+00:00"
   },
   {
     "source_id": "cn_b85a8fe9fba8",
@@ -1141,7 +1173,7 @@
     "title": "省政府政策文件",
     "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/szcfg/",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:04:37+00:00"
+    "checked_at": "2026-12-20T04:54:41+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1149,7 +1181,7 @@
     "title": "中共福建省委 福建省人民政府转发《省委宣传部、省司法厅关于在全省开展法治宣传教育的第九个五年规划（2026—2030年）》",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261219_7269617.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:38+00:00"
+    "checked_at": "2026-12-20T04:54:38+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1157,7 +1189,7 @@
     "title": "上海市人民政府 福建省人民政府关于印发《上海市与三明市“十五五”对口合作实施方案》的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261216_7267741.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:40+00:00"
+    "checked_at": "2026-12-20T04:54:39+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1165,7 +1197,7 @@
     "title": "福建省人民政府关于G1534厦金高速厦门本岛至大嶝岛段（厦门第三东通道）车辆通行费收费标准的批复",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261209_7260912.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:41+00:00"
+    "checked_at": "2026-12-20T04:54:40+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1173,7 +1205,7 @@
     "title": "福建省人民政府关于三明市泰宁历史文化名城保护规划（2024—2035年）等3个保护规划的批复",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261204_7259049.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:43+00:00"
+    "checked_at": "2026-12-20T04:54:41+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1181,7 +1213,7 @@
     "title": "福建省人民政府关于刘小军免职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257132.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:44+00:00"
+    "checked_at": "2026-12-20T04:54:42+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1189,7 +1221,7 @@
     "title": "福建省人民政府关于祝海辉免职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257131.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:46+00:00"
+    "checked_at": "2026-12-20T04:54:42+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1197,7 +1229,7 @@
     "title": "福建省人民政府关于祝海辉任职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257130.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:48+00:00"
+    "checked_at": "2026-12-20T04:54:43+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1205,7 +1237,7 @@
     "title": "福建省人民政府关于董劲松任职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257129.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:49+00:00"
+    "checked_at": "2026-12-20T04:54:44+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1213,7 +1245,7 @@
     "title": "福建省人民政府关于常海莉免职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257128.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:51+00:00"
+    "checked_at": "2026-12-20T04:54:45+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1221,7 +1253,7 @@
     "title": "福建省人民政府关于杨晓冬任职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257127.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:53+00:00"
+    "checked_at": "2026-12-20T04:54:46+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1229,7 +1261,7 @@
     "title": "福建省人民政府关于叶得盛免职的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257125.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:54+00:00"
+    "checked_at": "2026-12-20T04:54:46+00:00"
   },
   {
     "source_id": "cn_b2148d5e1247",
@@ -1237,7 +1269,7 @@
     "title": "福建省人民政府关于黄建波、叶得盛职务任免的通知",
     "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202612/t20261201_7257124.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:56+00:00"
+    "checked_at": "2026-12-20T04:54:47+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1245,7 +1277,7 @@
     "title": "福建省工业和信息化厅关于公布2026年度福建省零碳工厂名单和近零碳工厂建设名单的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261218_7268917.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:39+00:00"
+    "checked_at": "2026-12-20T04:54:54+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1253,7 +1285,7 @@
     "title": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267673.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:40+00:00"
+    "checked_at": "2026-12-20T04:54:55+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1261,7 +1293,7 @@
     "title": "福建省工业和信息化厅关于举办福建省工业企业供需对接平台汽车产业供需对接活动的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267848.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:41+00:00"
+    "checked_at": "2026-12-20T04:54:56+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1269,7 +1301,7 @@
     "title": "福建省工业和信息化厅关于组织申报2027年闽台工业设计对接交流活动项目的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261201_7256972.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:44+00:00"
+    "checked_at": "2026-12-20T04:55:00+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1277,7 +1309,7 @@
     "title": "福建省工业和信息化厅关于印发《福建省工业遗产管理办法》的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202611/t20261127_7255784.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:49+00:00"
+    "checked_at": "2026-12-20T04:55:04+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1285,7 +1317,7 @@
     "title": "福建省工业和信息化厅关于组织申报2027年省工业重点节能改造及通用设备更新提标项目的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261127_7255543.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:50+00:00"
+    "checked_at": "2026-12-20T04:55:05+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1293,7 +1325,7 @@
     "title": "福建省工业和信息化厅等九部门关于印发福建省全链条支持生物医药产业高质量发展若干措施的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202611/t20261126_7255276.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:53+00:00"
+    "checked_at": "2026-12-20T04:55:08+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1301,7 +1333,7 @@
     "title": "福建省工业和信息化厅关于组织申报2026年工业节能降碳标准奖励的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261120_7253140.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:55+00:00"
+    "checked_at": "2026-12-20T04:55:09+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1309,7 +1341,7 @@
     "title": "福建省工业和信息化厅等四部门关于印发进一步支持福安电机电器产业高质量发展若干措施的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202611/t20261119_7251940.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:58+00:00"
+    "checked_at": "2026-12-20T04:55:12+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1317,7 +1349,7 @@
     "title": "福建省工业和信息化厅关于组织开展2026年工业和信息化领域人工智能典型应用场景征集工作的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261118_7251758.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:58+00:00"
+    "checked_at": "2026-12-20T04:55:13+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1325,7 +1357,7 @@
     "title": "福建省工业和信息化厅关于开展第十一批省级工业设计中心认定和梯度培育工作的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261118_7251563.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:59+00:00"
+    "checked_at": "2026-12-20T04:55:13+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1333,7 +1365,7 @@
     "title": "福建省工业和信息化厅关于公布2026年度省中小企业特色产业集群认定和2023年度集群复核结果的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261116_7250026.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:59+00:00"
+    "checked_at": "2026-12-20T04:55:14+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1341,7 +1373,7 @@
     "title": "福建省工业和信息化厅关于公布创新型中小企业复核结果和取消部分创新型中小企业认定的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261113_7249106.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:59+00:00"
+    "checked_at": "2026-12-20T04:55:14+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1349,7 +1381,7 @@
     "title": "福建省降低实体经济企业成本厅际联席会议关于开展减轻企业负担政策宣传周活动的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261113_7249083.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:03+00:00"
+    "checked_at": "2026-12-20T04:55:15+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1357,7 +1389,7 @@
     "title": "福建省工业和信息化厅关于公布2026年福建省服务型制造融合应用场景名单的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261111_7248074.htm",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:05:03+00:00"
+    "checked_at": "2026-12-20T04:55:16+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1365,7 +1397,7 @@
     "title": "福建省工业和信息化厅关于组织开展2026年智能机器人典型应用场景征集工作的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261106_7245935.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:04+00:00"
+    "checked_at": "2026-12-20T04:55:17+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1373,7 +1405,7 @@
     "title": "福建省工业和信息化厅 福建省发展和改革委员会 福建省通信管理局关于组织开展2026年度国家绿色算力设施推荐工作的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202611/t20261102_7243332.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:05+00:00"
+    "checked_at": "2026-12-20T04:55:19+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1381,7 +1413,7 @@
     "title": "福建省工业和信息化厅关于公布2026年第三批省工业重点节能改造和通用设备更新提标项目的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261029_7241993.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:06+00:00"
+    "checked_at": "2026-12-20T04:55:19+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1389,7 +1421,7 @@
     "title": "福建省工业和信息化厅关于组织征集2026年度中国消费名品的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261029_7241943.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:07+00:00"
+    "checked_at": "2026-12-20T04:55:19+00:00"
   },
   {
     "source_id": "cn_18e109d08abf",
@@ -1397,143 +1429,7 @@
     "title": "福建省工业和信息化厅关于公布2026年省级工业领域重点用能企业能效“领跑者”（第一批）名单的通知",
     "url": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202610/t20261028_7241622.htm",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:07+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十三批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261218/aa8da80cd7684df786f5df473da487ef.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:39+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十二批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261218/5470e2f4bfdf4601bda5c619cbebfafb.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:40+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于印发《上海市零碳园区建设名单（第一批）》的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261218/2489f2f42c7b4692b7db46ce15936201.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:41+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于我市居民瓶装液化石油气基准价的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_jggl/20261209/d85b4283c9f140ee8b1e56d6f7cbb376.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:57+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于公布2026年度上海市新型电力系统调节能力新型储能奖励项目目录的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_ny/20261208/ed82f409237f4778919a9c9fcb757b8b.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:04:58+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十一批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261208/5a3000b14eb949e58e9365ec9c7599ad.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:13+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于做好重点区域第二批改革试点经验全市复制推广工作的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zhgg/20261204/b82c7d1b49ec49aebdaa00b61bc75f9e.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:16+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知",
-    "url": "https://www.shanghai.gov.cn/zhengce/detail?businessId=76c12b579f2d4ebfb9dcdccb2f20673a&siteId=0001",
-    "reason": "无法提取法规正文／PDF内容",
-    "checked_at": "2026-12-19T05:05:18+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于进一步明确市级管理殡仪馆提供的殡仪服务基础项目收费有关事宜的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_jjjctk/20261130/7a8adcb996b04f0c9d5956a170860d76.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:20+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "上海市发展和改革委员会关于车用汽、柴油价格的通知（2026年11月26日）",
-    "url": "https://fgw.sh.gov.cn/fgw_jggl/20261126/3291edd514cd447a84c05750b46d1f58.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:29+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261124/2751bf29c369479081b81a0d646cc03d.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:30+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第十九批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261120/15c2dc1f96a54c7da8a8122d51b9511c.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:39+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第十八批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261118/7baceeb3c5ab4f21b6d87d8ef9ff80d7.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:48+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "上海市发展和改革委员会关于车用汽、柴油价格的通知（2026年11月12日）",
-    "url": "https://fgw.sh.gov.cn/fgw_jggl/20261112/0f5137f27eff456e9e9c2db749801342.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:51+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于优化我市道路停车收费政策的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_jjjctk/20261111/19ad4c51f7cc4f0ca2d17dc564badf35.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:52+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于我市居民瓶装液化石油气基准价的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_jggl/20261109/2fe9a80a842b4268ba371c283c29b82d.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:53+00:00"
-  },
-  {
-    "source_id": "cn_c3d9397ca287",
-    "source_name": "上海市发改委",
-    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第十七批）的通知",
-    "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261104/1e265ee091c4469c818359aa22b098fe.html",
-    "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:05:55+00:00"
+    "checked_at": "2026-12-20T04:55:20+00:00"
   },
   {
     "source_id": "cn_64d94992d798",
@@ -1541,7 +1437,71 @@
     "title": "规范性文件清理",
     "url": "http://gxt.shandong.gov.cn/col/col103864/index.html?number=SD020205",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:06:02+00:00"
+    "checked_at": "2026-12-20T04:55:57+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《长株潭一体化发展“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202611/t20261111_34099495.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:56:44+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《湖南省现代化应急体系建设“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202611/t20261104_34094409.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:56:48+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《湖南省妇女儿童发展“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261029_34090945.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:03+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《健康湖南“十五五”发展规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261029_34090930.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:15+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《湖南省自然资源保护利用“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261023_34087524.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:21+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《湖南省加快农业农村现代化“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261022_34086280.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:30+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于印发《湖南省就业促进和职业技能培训“十五五”规划》的通知",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261015_34081838.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:45+00:00"
+  },
+  {
+    "source_id": "cn_3fb2a96af337",
+    "source_name": "湖南省人民政府",
+    "title": "湖南省人民政府关于公布行政规范性文件等清理结果的决定",
+    "url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261010_34078816.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T04:57:48+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1549,7 +1509,7 @@
     "title": "省经信厅关于印发《湖北省推动“人工智能+制造”若干措施》的通知",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202612/t20261201_6138246.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:06:19+00:00"
+    "checked_at": "2026-12-20T04:56:17+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1557,7 +1517,7 @@
     "title": "省经信厅办公室关于开展2026年省级制造业单项冠军企业培育遴选和复核评价...",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202611/t20261127_6136252.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:06:19+00:00"
+    "checked_at": "2026-12-20T04:56:17+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1565,7 +1525,7 @@
     "title": "省经信厅办公室关于开展湖北省第九批专精特新中小企业认定的通知",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202611/t20261116_6086000.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:06:20+00:00"
+    "checked_at": "2026-12-20T04:56:18+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1573,7 +1533,7 @@
     "title": "省经信厅办公室关于开展2026年工业软件券兑付申请工作的通知",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202611/t20261113_6085318.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:06:21+00:00"
+    "checked_at": "2026-12-20T04:56:19+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1581,7 +1541,7 @@
     "title": "省经信厅办公室关于开展2026年湖北省首版次软件产品申报工作的通知",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202610/t20261012_6031558.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:06:21+00:00"
+    "checked_at": "2026-12-20T04:56:19+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1589,7 +1549,7 @@
     "title": "关于开展2026年度湖北省电子信息工程专业职称评审申报工作的通知",
     "url": "http://jxt.hubei.gov.cn/fbjd/zc/qtzdgkwj/gwfb/202609/t20260922_6020215.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:10:07+00:00"
+    "checked_at": "2026-12-20T04:59:24+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1597,7 +1557,7 @@
     "title": "集中采购目录、标准、采购实施情况",
     "url": "http://jxt.hubei.gov.cn/fbjd/xxgkml/zfcg/jzcgml/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:10:32+00:00"
+    "checked_at": "2026-12-20T04:59:41+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1605,7 +1565,7 @@
     "title": "政府信息公开指南",
     "url": "http://jxt.hubei.gov.cn/fbjd/xxgkzn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:10:32+00:00"
+    "checked_at": "2026-12-20T04:59:42+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1613,7 +1573,7 @@
     "title": "规划和技术改造处",
     "url": "http://jxt.hubei.gov.cn/fbjd/xxgkml/jgzn/nsjg/ghhjsgzc/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:10:32+00:00"
+    "checked_at": "2026-12-20T04:59:42+00:00"
   },
   {
     "source_id": "cn_7953653226d0",
@@ -1621,7 +1581,7 @@
     "title": "政策执行及落实情况",
     "url": "http://jxt.hubei.gov.cn/fbjd/xxgkml/qtzdgknr/zczxjlsqk/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:10:32+00:00"
+    "checked_at": "2026-12-20T04:59:43+00:00"
   },
   {
     "source_id": "cn_61f329f622c8",
@@ -1629,7 +1589,7 @@
     "title": "省能源局关于下达黔西市甘棠风电场等4个风电光伏发电项目建设计划的通知",
     "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202611/t20261105_91076847.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:12:00+00:00"
+    "checked_at": "2026-12-20T05:02:54+00:00"
   },
   {
     "source_id": "cn_61f329f622c8",
@@ -1637,7 +1597,7 @@
     "title": "省能源局关于下达纳雍县羊场永合风电场等20个风电光伏发电项目建设计划的通知",
     "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202609/t20260929_90951254.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:12:00+00:00"
+    "checked_at": "2026-12-20T05:02:54+00:00"
   },
   {
     "source_id": "cn_61f329f622c8",
@@ -1645,7 +1605,7 @@
     "title": "省能源局关于发布《贵州省煤矿重要数据及视频交换技术要求（2026版）》的通知",
     "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202609/t20260916_90878911.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:12:02+00:00"
+    "checked_at": "2026-12-20T05:02:56+00:00"
   },
   {
     "source_id": "cn_61f329f622c8",
@@ -1653,7 +1613,7 @@
     "title": "已失效废止规范性文件",
     "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/gfxwj/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:12:02+00:00"
+    "checked_at": "2026-12-20T05:02:57+00:00"
   },
   {
     "source_id": "cn_ec89e3d97259",
@@ -1661,7 +1621,7 @@
     "title": "云南省人民政府关于印发《云南省新型能源体系建设“十五五”规划》的通知",
     "url": "https://www.yn.gov.cn/zwgk/zcwj/zxwj/202611/t20261130_4395395.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:12:09+00:00"
+    "checked_at": "2026-12-20T05:03:04+00:00"
   },
   {
     "source_id": "cn_ec89e3d97259",
@@ -1669,7 +1629,7 @@
     "title": "云南省政策文件库",
     "url": "https://www.yn.gov.cn/zcwjkjs/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:12:15+00:00"
+    "checked_at": "2026-12-20T05:03:13+00:00"
   },
   {
     "source_id": "cn_ec89e3d97259",
@@ -1677,7 +1637,7 @@
     "title": "云南省投资促进局",
     "url": "https://invest.yn.gov.cn/",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:12:17+00:00"
+    "checked_at": "2026-12-20T05:03:14+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1685,7 +1645,7 @@
     "title": "青海省人民政府 关于苗希春等职务任免的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202612/t20261208_452224.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:48+00:00"
+    "checked_at": "2026-12-20T05:04:44+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1693,7 +1653,7 @@
     "title": "青海省人民政府 关于刘凯、冉清任职的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261126_451424.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:49+00:00"
+    "checked_at": "2026-12-20T05:04:44+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1701,7 +1661,7 @@
     "title": "青海省人民政府 关于公布第十一批省级文物 保护单位的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202612/t20261201_451701.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:49+00:00"
+    "checked_at": "2026-12-20T05:04:44+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1709,7 +1669,7 @@
     "title": "青海省人民政府 关于修改和废止部分省政府规章的决定",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261119_450914.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:51+00:00"
+    "checked_at": "2026-12-20T05:04:45+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1717,7 +1677,7 @@
     "title": "青海省人民政府 关于高阳等职务任免的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261119_450908.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:51+00:00"
+    "checked_at": "2026-12-20T05:04:45+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1725,7 +1685,7 @@
     "title": "青海省人民政府办公厅 关于公布省政府办公厅行政规范性文件 清理结果的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261119_450903.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:51+00:00"
+    "checked_at": "2026-12-20T05:04:45+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1733,7 +1693,7 @@
     "title": "青海省人民政府 关于公布省政府行政规范性文件 清理结果的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261119_450884.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:52+00:00"
+    "checked_at": "2026-12-20T05:04:46+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1741,7 +1701,7 @@
     "title": "青海省人民政府办公厅 关于成立青海省人民政府行政复议 委员会的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261126_451452.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:52+00:00"
+    "checked_at": "2026-12-20T05:04:46+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1749,7 +1709,7 @@
     "title": "青海省人民政府 关于印发《青海省知识产权保护和运用 “十五五”规划》的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202611/t20261105_449838.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:52+00:00"
+    "checked_at": "2026-12-20T05:04:46+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1757,7 +1717,7 @@
     "title": "青海省人民政府办公厅 关于印发《青海省高原康养产业发展 “十五五”规划》的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202610/t20261026_448879.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:53+00:00"
+    "checked_at": "2026-12-20T05:04:47+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1765,7 +1725,7 @@
     "title": "青海省人民政府办公厅 关于印发《青藏高原地球系统数据平台 建设试点方案》的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202610/t20261027_449038.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:54+00:00"
+    "checked_at": "2026-12-20T05:04:48+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1773,7 +1733,7 @@
     "title": "青海省人民政府办公厅 关于印发《青海省防震减灾“十五五” 规划》的通知",
     "url": "http://www.qinghai.gov.cn/xxgk/xxgk/fd/zfwj/202610/t20261012_446821.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:13:55+00:00"
+    "checked_at": "2026-12-20T05:04:49+00:00"
   },
   {
     "source_id": "cn_5cc7c12757b9",
@@ -1781,7 +1741,7 @@
     "title": "国土资源、能源",
     "url": "http://www.qinghai.gov.cn/xxgk/8/13/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:13:56+00:00"
+    "checked_at": "2026-12-20T05:04:49+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1789,7 +1749,7 @@
     "title": "宁夏回族自治区人民政府办公厅关于2027年部分节假日安排的通知",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202612/t20261217_5438597.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:03+00:00"
+    "checked_at": "2026-12-20T05:05:11+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1797,7 +1757,7 @@
     "title": "宁夏回族自治区人民政府办公厅关于印发《“高效办成一件事”2026年度第二批重点事项清单》的通知",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202612/t20261210_5433013.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:13+00:00"
+    "checked_at": "2026-12-20T05:05:22+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1805,7 +1765,7 @@
     "title": "宁夏回族自治区人民政府办公厅关于印发《宁夏回族自治区人民政府行政复议案件处理程序若干规定》的通知",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202611/t20261130_5421120.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:14+00:00"
+    "checked_at": "2026-12-20T05:05:22+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1813,7 +1773,7 @@
     "title": "宁夏回族自治区人民政府办公厅关于印发《宁夏回族自治区防范和处置非法集资工作实施细则》的通知",
     "url": "https://www.nx.gov.cn/zwgk/gfxwj/202611/t20261110_5394991.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:15+00:00"
+    "checked_at": "2026-12-20T05:05:24+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1821,7 +1781,7 @@
     "title": "宁夏回族自治区人民政府关于印发《宁夏知识产权保护和运用“十五五”规划》的通知",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202611/t20261109_5394702.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:15+00:00"
+    "checked_at": "2026-12-20T05:05:24+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1829,7 +1789,7 @@
     "title": "宁夏回族自治区人民政府关于废止和修改部分行政规范性文件的决定",
     "url": "https://www.nx.gov.cn/zwgk/gfxwj/202611/t20261109_5394425.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:16+00:00"
+    "checked_at": "2026-12-20T05:05:24+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1837,7 +1797,7 @@
     "title": "宁夏回族自治区人民政府关于调整全区最低工资标准的通知",
     "url": "https://www.nx.gov.cn/zwgk/gfxwj/202611/t20261109_5394351.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:16+00:00"
+    "checked_at": "2026-12-20T05:05:25+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1845,7 +1805,7 @@
     "title": "宁夏回族自治区殡葬管理办法",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202611/t20261109_5394102.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:14:16+00:00"
+    "checked_at": "2026-12-20T05:05:25+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1853,7 +1813,7 @@
     "title": "宁夏回族自治区行政程序规定",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202611/t20261109_5394035.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:18+00:00"
+    "checked_at": "2026-12-20T05:05:27+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1861,7 +1821,7 @@
     "title": "宁夏回族自治区人民政府关于废止部分政府规章的决定",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/202611/t20261109_5394033.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:14:18+00:00"
+    "checked_at": "2026-12-20T05:05:28+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1869,7 +1829,7 @@
     "title": "宁夏回族自治区人民政府办公厅关于加强基层消防工作的实施意见",
     "url": "https://www.nx.gov.cn/zwgk/gfxwj/202610/t20261023_5380407.html",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:14:19+00:00"
+    "checked_at": "2026-12-20T05:05:28+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1877,7 +1837,7 @@
     "title": "部门规范性文件( )",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/5620/5650/index.html",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:19+00:00"
+    "checked_at": "2026-12-20T05:05:29+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1885,7 +1845,7 @@
     "title": "国土资源、能源( )",
     "url": "https://www.nx.gov.cn/zwgk/qzfwj/5619/5624/index.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:14:20+00:00"
+    "checked_at": "2026-12-20T05:05:29+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1893,7 +1853,7 @@
     "title": "宁夏宁东能源化工基地",
     "url": "http://ningdong.nx.gov.cn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:21+00:00"
+    "checked_at": "2026-12-20T05:05:31+00:00"
   },
   {
     "source_id": "cn_7c77b32d80d0",
@@ -1901,7 +1861,7 @@
     "title": "宁夏贸易促进委员会",
     "url": "https://nxccpit.nx.gov.cn/",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:23+00:00"
+    "checked_at": "2026-12-20T05:05:34+00:00"
   },
   {
     "source_id": "cn_cbab808cd2a0",
@@ -1909,15 +1869,7 @@
     "title": "政府信息公开指南",
     "url": "https://www.xinjiang.gov.cn/xinjiang/xxgkzl/zfxxgk_xxgkzn.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:29+00:00"
-  },
-  {
-    "source_id": "cn_f772ee3b1cc5",
-    "source_name": "新疆工信厅",
-    "title": "政府信息公开指南",
-    "url": "https://gxt.xinjiang.gov.cn/gxt/xxgkzn/zfxxgk_xxgkzd.shtml",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:31+00:00"
+    "checked_at": "2026-12-20T05:05:51+00:00"
   },
   {
     "source_id": "cn_e4c52c960d02",
@@ -1925,7 +1877,15 @@
     "title": "政府信息公开指南",
     "url": "https://xjdrc.xinjiang.gov.cn/xjfgw/c108347/zfxxgk_xxgkzn.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:32+00:00"
+    "checked_at": "2026-12-20T05:05:53+00:00"
+  },
+  {
+    "source_id": "cn_f772ee3b1cc5",
+    "source_name": "新疆工信厅",
+    "title": "政府信息公开指南",
+    "url": "https://gxt.xinjiang.gov.cn/gxt/xxgkzn/zfxxgk_xxgkzd.shtml",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:05:53+00:00"
   },
   {
     "source_id": "intl_851d40951467",
@@ -1933,7 +1893,7 @@
     "title": "Certificate of Accreditation [ PDF, 199.17 KB]",
     "url": "https://niwe.res.in/static/pdf/NABL_certificate_of_accreditation_2024-26.pdf",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:14:36+00:00"
+    "checked_at": "2026-12-20T05:05:58+00:00"
   },
   {
     "source_id": "cn_09b62684b798",
@@ -1941,7 +1901,7 @@
     "title": "国务院政策文件库 >",
     "url": "https://www.gov.cn/zhengce/zhengcewenjianku/index.htm",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:00+00:00"
+    "checked_at": "2026-12-20T05:06:02+00:00"
   },
   {
     "source_id": "cn_1900232416b3",
@@ -1949,7 +1909,7 @@
     "title": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知",
     "url": "https://www.nea.gov.cn/20261201/46b6b5e071354df5b8fce160fadb2bcf/c.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:02+00:00"
+    "checked_at": "2026-12-20T05:06:03+00:00"
   },
   {
     "source_id": "cn_1900232416b3",
@@ -1957,7 +1917,7 @@
     "title": "国家能源局公告 2026年第6号",
     "url": "https://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:02+00:00"
+    "checked_at": "2026-12-20T05:06:04+00:00"
   },
   {
     "source_id": "cn_1900232416b3",
@@ -1965,7 +1925,7 @@
     "title": "关于印发《“十五五”新型储能实施方案》的通知",
     "url": "https://www.nea.gov.cn/20261113/bb7e8be257fb43048ca17184be6cb27f/c.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:03+00:00"
+    "checked_at": "2026-12-20T05:06:05+00:00"
   },
   {
     "source_id": "cn_1900232416b3",
@@ -1973,7 +1933,7 @@
     "title": "国家能源局综合司关于公开征求《电力并网运行管理规定》（征求意见稿）意见的通知",
     "url": "https://www.nea.gov.cn/20260930/43fede537ca048b1a6a51fe0970fb205/c.html",
     "reason": "无法提取法规正文／PDF内容",
-    "checked_at": "2026-12-19T05:15:05+00:00"
+    "checked_at": "2026-12-20T05:06:06+00:00"
   },
   {
     "source_id": "cn_a85889da2306",
@@ -1981,23 +1941,7 @@
     "title": "关于印发《“十五五”新型储能实施方案》的通知 2026-11-13",
     "url": "https://www.nea.gov.cn/20261113/bb7e8be257fb43048ca17184be6cb27f/c.html",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:44+00:00"
-  },
-  {
-    "source_id": "cn_385aa60c445a",
-    "source_name": "新疆自治区政府｜新政发",
-    "title": "政府信息公开指南",
-    "url": "https://www.xinjiang.gov.cn/xinjiang/xxgkzl/zfxxgk_xxgkzn.shtml",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:49+00:00"
-  },
-  {
-    "source_id": "cn_2b0fcb94d833",
-    "source_name": "新疆自治区政府｜新政办发",
-    "title": "政府信息公开指南",
-    "url": "https://www.xinjiang.gov.cn/xinjiang/xxgkzl/zfxxgk_xxgkzn.shtml",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:49+00:00"
+    "checked_at": "2026-12-20T05:06:33+00:00"
   },
   {
     "source_id": "cn_e8b37b376677",
@@ -2005,7 +1949,7 @@
     "title": "辽宁省人民政府办公厅关于印发《辽宁省推进林草产业高质量发展的若干措施》的通知",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfbgtwj/2026n/2026121517112757292/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:48+00:00"
+    "checked_at": "2026-12-20T05:06:38+00:00"
   },
   {
     "source_id": "cn_e8b37b376677",
@@ -2013,255 +1957,23 @@
     "title": "辽宁省人民政府办公厅关于印发《辽宁省自然灾害调查评估暂行办法》的通知",
     "url": "https://www.ln.gov.cn/web/zwgkx/zfwj/szfbgtwj/2026n/2026112610205559389/index.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:15:49+00:00"
+    "checked_at": "2026-12-20T05:06:39+00:00"
   },
   {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "头部大模型公司加大具身智能投入，风电招标阶段性放量 | 投研报告",
-    "url": "https://www.cnenergynews.cn/article/4UQAPmy7W6R",
+    "source_id": "cn_385aa60c445a",
+    "source_name": "新疆自治区政府｜新政发",
+    "title": "政府信息公开指南",
+    "url": "https://www.xinjiang.gov.cn/xinjiang/xxgkzl/zfxxgk_xxgkzn.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
+    "checked_at": "2026-12-20T05:06:47+00:00"
   },
   {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "从AI风机到智能体值守，远景探路新能源全生命周期价值提升",
-    "url": "https://www.cnenergynews.cn/article/4USj0Yff5Xf",
+    "source_id": "cn_2b0fcb94d833",
+    "source_name": "新疆自治区政府｜新政办发",
+    "title": "政府信息公开指南",
+    "url": "https://www.xinjiang.gov.cn/xinjiang/xxgkzl/zfxxgk_xxgkzn.shtml",
     "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "国家发展改革委 国家能源局关于核发核电零碳电力证书的通知",
-    "url": "https://www.cnenergynews.cn/article/4UTUBtN4PTU",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "两部门：加强税贸协同 规范大宗商品贸易秩序",
-    "url": "https://www.cnenergynews.cn/article/4UTUKn3kteg",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "国家发展改革委 国家能源局 市场监管总局关于修订印发《售电公司管理办法》的通知",
-    "url": "https://www.cnenergynews.cn/article/4UMLNfllBJC",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "《“一带一路”人工智能与能源协同发展政策建议》成果解读丨深化人工智能与能源双向赋能 共享科技变革新机遇",
-    "url": "https://www.cnenergynews.cn/article/4UMLKET4d6J",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "35天！科华数能构网型PCS助力内蒙古额济纳旗 200MW/800MWh储能电站极速并网",
-    "url": "https://www.cnenergynews.cn/article/4USiUTbfUZ5",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "【《国家人形机器人产业标准体系建设指南（2026版）》印发】",
-    "url": "https://www.cnenergynews.cn/article/4UTUWFIYcoJ",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "多份规范性文件出炉 矿业权管理制度体系进一步完善",
-    "url": "https://www.cnenergynews.cn/article/4URrTpI5wPx",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "超级央行周“加息迭起” 货币政策“同向不同源”",
-    "url": "https://www.cnenergynews.cn/article/4UUKAstz2yr",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "持之以恒推进全面从严管党治检 履行好国家法律监督机关职责（权威访谈·学习贯彻党的二十届五中全会精神）",
-    "url": "https://www.cnenergynews.cn/article/4URsVPZKr15",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
-    "url": "https://www.cnenergynews.cn/article/4UULOg2tKqM",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "【2026年我国新能源装机规模将超21亿千瓦】",
-    "url": "https://www.cnenergynews.cn/article/4UULTCwY2mb",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "唯特偶因投资者关系信披不完整收深圳证监局警示函",
-    "url": "https://www.cnenergynews.cn/article/4UTkn1uHAGX",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:58+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "2027年全国能源工作会议在京召开",
-    "url": "https://www.cnenergynews.cn/article/4UULmYNzRrZ",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击 政府启动危机应对机制",
-    "url": "https://www.cnenergynews.cn/article/4UUKdRpmlmh",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "以能源之稳托举经济上扬曲线（社评）",
-    "url": "https://www.cnenergynews.cn/article/4USqWeU2BlR",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "草原也能就近充电！内蒙古呼伦贝尔充电网络延伸到牧区",
-    "url": "https://www.cnenergynews.cn/article/4URI0vWYU9b",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "德国六分之一家庭配备智能能源管理系统",
-    "url": "https://www.cnenergynews.cn/article/4UNkhEYvQY0",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "新规重塑电力零售市场格局",
-    "url": "https://www.cnenergynews.cn/article/4USqbt2mrPt",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "透过电力账本，读懂产业升级的时代脉动",
-    "url": "https://www.cnenergynews.cn/article/4UC7hpaN6mq",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "国网四川电力全力迎战低温雨雪天气",
-    "url": "https://www.cnenergynews.cn/article/4UTlBs6JuMI",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "链上发力向绿而行！内蒙古阿拉善高新区新能源集群发展提速增效",
-    "url": "https://www.cnenergynews.cn/article/4UTlmiCCjdT",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "以新焕新——内蒙古通辽市加快构建现代能源产业体系",
-    "url": "https://www.cnenergynews.cn/article/4UTlWg7Fdab",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "山东能源恒坤化工：废气资源化变废为宝 煤焦产业延链增值",
-    "url": "https://www.cnenergynews.cn/article/4UIAbV4G3C6",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "贝肯能源拟4000万元转让新星惠尔7.4117%股权",
-    "url": "https://www.cnenergynews.cn/article/4UNBctbmL33",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "连亏股大全能源出局沪深300 2021上市两募资共174.5亿",
-    "url": "https://www.cnenergynews.cn/article/4UMI1PufJl8",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "德晋新能源启动创业板IPO辅导，平安证券任辅导券商",
-    "url": "https://www.cnenergynews.cn/article/4UTVGAN5fAd",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "我国新能源汽车月度新车销量占比持续提升",
-    "url": "https://www.cnenergynews.cn/article/4UN7JFSCcCj",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_b637baec056a",
-    "source_name": "中国能源报·中国能源网",
-    "title": "报告称中国清洁能源技术和设备出口创新高",
-    "url": "https://www.cnenergynews.cn/article/4TugHTvt2wR",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:15:59+00:00"
-  },
-  {
-    "source_id": "cn_f1e4c09a897d",
-    "source_name": "内蒙古能源局｜政策文件",
-    "title": "内蒙古自治区能源局",
-    "url": "https://nyj.nmg.gov.cn/",
-    "reason": "未能证实发布日期（避免把旧法规当近30天）",
-    "checked_at": "2026-12-19T05:16:01+00:00"
+    "checked_at": "2026-12-20T05:06:47+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2269,7 +1981,7 @@
     "title": "河北张家口公布1.08GW年度风电开发建设方案",
     "url": "https://news.bjx.com.cn/html/20261217/1524454.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:01+00:00"
+    "checked_at": "2026-12-20T05:07:00+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2277,7 +1989,7 @@
     "title": "强化风电设备中发电机、齿轮箱等高价值部件再制造！天津市循环经济发展“十五五”规划发布",
     "url": "https://news.bjx.com.cn/html/20261216/1524296.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:03+00:00"
+    "checked_at": "2026-12-20T05:07:00+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2285,7 +1997,7 @@
     "title": "超200万千瓦！桂林发布2026年新能源回收指标再分配结果",
     "url": "https://news.bjx.com.cn/html/20261216/1524247.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:04+00:00"
+    "checked_at": "2026-12-20T05:07:01+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2293,7 +2005,7 @@
     "title": "广西能源发展“十五五”规划：新增风光3800万千瓦",
     "url": "https://news.bjx.com.cn/html/20261214/1523876.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:04+00:00"
+    "checked_at": "2026-12-20T05:07:01+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2301,7 +2013,7 @@
     "title": "广东2026年可再生能源电力消纳实施方案（征求意见稿）发布",
     "url": "https://news.bjx.com.cn/html/20261211/1523721.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:05+00:00"
+    "checked_at": "2026-12-20T05:07:01+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2309,7 +2021,7 @@
     "title": "自然资源部：海上风电等用海活动原则上应进行分层立体设权",
     "url": "https://news.bjx.com.cn/html/20261210/1523532.shtml",
     "reason": "无法核实政策规范信号",
-    "checked_at": "2026-12-19T05:16:06+00:00"
+    "checked_at": "2026-12-20T05:07:01+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2317,7 +2029,7 @@
     "title": "4.6GW风光指标！湖北公示2026年度第三批新能源发电项目",
     "url": "https://news.bjx.com.cn/html/20261210/1523563.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:07+00:00"
+    "checked_at": "2026-12-20T05:07:01+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2325,7 +2037,7 @@
     "title": "加快风能等开发利用！山东印发支持先进制造业高质量发展措施",
     "url": "https://news.bjx.com.cn/html/20261210/1523546.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:08+00:00"
+    "checked_at": "2026-12-20T05:07:02+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2333,7 +2045,7 @@
     "title": "山西：“十五五”按照基地化、一体化等多元模式推进集中式风电光伏布局",
     "url": "https://news.bjx.com.cn/html/20261208/1523194.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:09+00:00"
+    "checked_at": "2026-12-20T05:07:02+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2341,7 +2053,7 @@
     "title": "安徽启动2027年机制电价竞价：0.2~0.365元/度",
     "url": "https://news.bjx.com.cn/html/20261207/1523026.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:10+00:00"
+    "checked_at": "2026-12-20T05:07:02+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2349,7 +2061,7 @@
     "title": "风光储项目入选！2026年度国家标准化试点项目明细表发布",
     "url": "https://news.bjx.com.cn/html/20261127/1521943.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:11+00:00"
+    "checked_at": "2026-12-20T05:07:03+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2357,7 +2069,7 @@
     "title": "宁夏：推动风电更大规模跃升，持续开展老旧风场改造",
     "url": "https://news.bjx.com.cn/html/20261126/1521722.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:13+00:00"
+    "checked_at": "2026-12-20T05:07:03+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2365,7 +2077,7 @@
     "title": "广东：聚焦风电机组大容量、智能化、抗台风、深远海发展方向！",
     "url": "https://news.bjx.com.cn/html/20261124/1521366.shtml",
     "reason": "无法核实政策规范信号",
-    "checked_at": "2026-12-19T05:16:14+00:00"
+    "checked_at": "2026-12-20T05:07:03+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2373,7 +2085,7 @@
     "title": "北京：鼓励风电头部企业海外本土化布局，推进全链条协同出海",
     "url": "https://news.bjx.com.cn/html/20261119/1520849.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:15+00:00"
+    "checked_at": "2026-12-20T05:07:03+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2381,7 +2093,7 @@
     "title": "新疆乌鲁木齐：开展光伏、风电等新能源试点应用！",
     "url": "https://news.bjx.com.cn/html/20261119/1520848.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:16+00:00"
+    "checked_at": "2026-12-20T05:07:03+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2389,7 +2101,7 @@
     "title": "单基地规模≥5GW！国家能源局发布水风光一体化指导意见",
     "url": "https://news.bjx.com.cn/html/20261119/1520793.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:16+00:00"
+    "checked_at": "2026-12-20T05:07:04+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2397,7 +2109,7 @@
     "title": "贵州开展2027年度省科技支撑计划重点项目（风电装备制造领域）申报",
     "url": "https://news.bjx.com.cn/html/20261118/1520551.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:17+00:00"
+    "checked_at": "2026-12-20T05:07:04+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2405,7 +2117,7 @@
     "title": "商务部、国家发展改革委等9部门发文！发展退役光伏、废旧风机设备回收拆解",
     "url": "https://news.bjx.com.cn/html/20261118/1520709.shtml",
     "reason": "无法核实政策规范信号",
-    "checked_at": "2026-12-19T05:16:18+00:00"
+    "checked_at": "2026-12-20T05:07:04+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2413,7 +2125,7 @@
     "title": "湖南省“十五五”可再生能源发展规划发布！",
     "url": "https://news.bjx.com.cn/html/20261106/1519186.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:21+00:00"
+    "checked_at": "2026-12-20T05:07:04+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2421,7 +2133,7 @@
     "title": "6个新能源！国家能源局公布“人工智能+”能源试点项目清单",
     "url": "https://news.bjx.com.cn/html/20261106/1519188.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:22+00:00"
+    "checked_at": "2026-12-20T05:07:05+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2429,7 +2141,7 @@
     "title": "全名单 | 2026年9月全国新增建档立卡风电项目15个",
     "url": "https://news.bjx.com.cn/html/20261104/1518847.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:24+00:00"
+    "checked_at": "2026-12-20T05:07:05+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2437,7 +2149,7 @@
     "title": "新疆：依托“沙戈荒”新能源基地，推动风电与农牧业融合场景建设",
     "url": "https://news.bjx.com.cn/html/20261103/1518668.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:25+00:00"
+    "checked_at": "2026-12-20T05:07:05+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2445,7 +2157,7 @@
     "title": "山东发文！打造山东半岛千万千瓦级海上风电基地",
     "url": "https://news.bjx.com.cn/html/20261102/1518494.shtml",
     "reason": "无法核实政策规范信号",
-    "checked_at": "2026-12-19T05:16:26+00:00"
+    "checked_at": "2026-12-20T05:07:05+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2453,7 +2165,7 @@
     "title": "附政策解读！安徽印发（2027年版）机制电价竞价细则",
     "url": "https://news.bjx.com.cn/html/20261102/1518568.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:28+00:00"
+    "checked_at": "2026-12-20T05:07:06+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2461,7 +2173,7 @@
     "title": "青海2027年新能源增量项目开展机制电价竞价工作有关事项：机制电量总规模28.59亿千瓦时",
     "url": "https://news.bjx.com.cn/html/20261030/1518290.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:30+00:00"
+    "checked_at": "2026-12-20T05:07:06+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2469,7 +2181,7 @@
     "title": "湖南2026年度新能源机制电价竞价工作有关事项：电量规模22.86亿千瓦时",
     "url": "https://news.bjx.com.cn/html/20261030/1518288.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:32+00:00"
+    "checked_at": "2026-12-20T05:07:06+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2477,7 +2189,7 @@
     "title": "广西启动2027年机制竞价：电价0.15-0.36元/度",
     "url": "https://news.bjx.com.cn/html/20261029/1518133.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:33+00:00"
+    "checked_at": "2026-12-20T05:07:06+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2485,7 +2197,7 @@
     "title": "浙江2026年第2次机制电价竞价：0.242-0.393元/kWh",
     "url": "https://news.bjx.com.cn/html/20261028/1518026.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:34+00:00"
+    "checked_at": "2026-12-20T05:07:06+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2493,7 +2205,7 @@
     "title": "国家发改委：支持新能源与场站内配套储能作为联合报价主体参与电力现货市场申报、出清、调用、结算、考核等（征求意见）",
     "url": "https://news.bjx.com.cn/html/20261020/1516992.shtml",
     "reason": "无任何18维度的条款证据",
-    "checked_at": "2026-12-19T05:16:35+00:00"
+    "checked_at": "2026-12-20T05:07:07+00:00"
   },
   {
     "source_id": "cn_5555c1d4376e",
@@ -2501,7 +2213,255 @@
     "title": "涉及新能源开发！天津开展2027年市级重点项目申报",
     "url": "https://news.bjx.com.cn/html/20261013/1515993.shtml",
     "reason": "尚不能建立风电业务相关影响链条",
-    "checked_at": "2026-12-19T05:16:36+00:00"
+    "checked_at": "2026-12-20T05:07:07+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "头部大模型公司加大具身智能投入，风电招标阶段性放量 | 投研报告",
+    "url": "https://www.cnenergynews.cn/article/4UQAPmy7W6R",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "从AI风机到智能体值守，远景探路新能源全生命周期价值提升",
+    "url": "https://www.cnenergynews.cn/article/4USj0Yff5Xf",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "国家发展改革委 国家能源局 市场监管总局关于修订印发《售电公司管理办法》的通知",
+    "url": "https://www.cnenergynews.cn/article/4UMLNfllBJC",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "35天！科华数能构网型PCS助力内蒙古额济纳旗 200MW/800MWh储能电站极速并网",
+    "url": "https://www.cnenergynews.cn/article/4USiUTbfUZ5",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "【《国家人形机器人产业标准体系建设指南（2026版）》印发】",
+    "url": "https://www.cnenergynews.cn/article/4UTUWFIYcoJ",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "多份规范性文件出炉 矿业权管理制度体系进一步完善",
+    "url": "https://www.cnenergynews.cn/article/4URrTpI5wPx",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "金箭辟谣 “收购终止”：收购事项有序推进，双方意见一致",
+    "url": "https://www.cnenergynews.cn/article/4UUr056rZDu",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "超级央行周“加息迭起” 货币政策“同向不同源”",
+    "url": "https://www.cnenergynews.cn/article/4UUKAstz2yr",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "持之以恒推进全面从严管党治检 履行好国家法律监督机关职责（权威访谈·学习贯彻党的二十届五中全会精神）",
+    "url": "https://www.cnenergynews.cn/article/4URsVPZKr15",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:09+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
+    "url": "https://www.cnenergynews.cn/article/4UULOg2tKqM",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "【2026年我国新能源装机规模将超21亿千瓦】",
+    "url": "https://www.cnenergynews.cn/article/4UULTCwY2mb",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "2027年全国能源工作会议在京召开",
+    "url": "https://www.cnenergynews.cn/article/4UULmYNzRrZ",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "深入实施贸易投资一体化战略 2027年外贸如何打开新空间",
+    "url": "https://www.cnenergynews.cn/article/4UUgT9Pj1jw",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "适度超前扩大能源投资 新型电网提速利好设备板块",
+    "url": "https://www.cnenergynews.cn/article/4UUp9nW8NWR",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击 政府启动危机应对机制",
+    "url": "https://www.cnenergynews.cn/article/4UUKdRpmlmh",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "草原也能就近充电！内蒙古呼伦贝尔充电网络延伸到牧区",
+    "url": "https://www.cnenergynews.cn/article/4URI0vWYU9b",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "德国六分之一家庭配备智能能源管理系统",
+    "url": "https://www.cnenergynews.cn/article/4UNkhEYvQY0",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "新规重塑电力零售市场格局",
+    "url": "https://www.cnenergynews.cn/article/4USqbt2mrPt",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "透过电力账本，读懂产业升级的时代脉动",
+    "url": "https://www.cnenergynews.cn/article/4UC7hpaN6mq",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "国网四川电力全力迎战低温雨雪天气",
+    "url": "https://www.cnenergynews.cn/article/4UTlBs6JuMI",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "链上发力向绿而行！内蒙古阿拉善高新区新能源集群发展提速增效",
+    "url": "https://www.cnenergynews.cn/article/4UTlmiCCjdT",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "以新焕新——内蒙古通辽市加快构建现代能源产业体系",
+    "url": "https://www.cnenergynews.cn/article/4UTlWg7Fdab",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "山东能源恒坤化工：废气资源化变废为宝 煤焦产业延链增值",
+    "url": "https://www.cnenergynews.cn/article/4UIAbV4G3C6",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "贝肯能源拟4000万元转让新星惠尔7.4117%股权",
+    "url": "https://www.cnenergynews.cn/article/4UNBctbmL33",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "连亏股大全能源出局沪深300 2021上市两募资共174.5亿",
+    "url": "https://www.cnenergynews.cn/article/4UMI1PufJl8",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:10+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "德晋新能源启动创业板IPO辅导，平安证券任辅导券商",
+    "url": "https://www.cnenergynews.cn/article/4UTVGAN5fAd",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:11+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "我国新能源汽车月度新车销量占比持续提升",
+    "url": "https://www.cnenergynews.cn/article/4UN7JFSCcCj",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:11+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "报告称中国清洁能源技术和设备出口创新高",
+    "url": "https://www.cnenergynews.cn/article/4TugHTvt2wR",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:11+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "践行能源安全新战略系列纪录片 第十集《燃料如何变材料》",
+    "url": "https://www.cnenergynews.cn/article/4UAbDnRdQID",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:11+00:00"
+  },
+  {
+    "source_id": "cn_b637baec056a",
+    "source_name": "中国能源报·中国能源网",
+    "title": "安池科技氢能移动电源潍坊港投运，夯实氢电力商业化实践",
+    "url": "https://www.cnenergynews.cn/article/4USioF18Pae",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:11+00:00"
+  },
+  {
+    "source_id": "cn_f1e4c09a897d",
+    "source_name": "内蒙古能源局｜政策文件",
+    "title": "内蒙古自治区能源局",
+    "url": "https://nyj.nmg.gov.cn/",
+    "reason": "未能证实发布日期（避免把旧法规当近30天）",
+    "checked_at": "2026-12-20T05:07:51+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2509,55 +2469,55 @@
     "title": "《风电场改造升级和退役管理办法》",
     "url": "https://www.cweea.com.cn/zcfg/html/36226.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:30+00:00"
+    "checked_at": "2026-12-20T05:08:51+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "《国家能源局关于进一步加强海上风电项目安全风险防控相关工作的通知》",
     "url": "https://www.cweea.com.cn/zcfg/html/34922.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:35+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:09:29+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "《国家能源局关于2021年风电、光伏发电开发建设有关事项的通知》",
     "url": "https://www.cweea.com.cn/zcfg/html/32027.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:39+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:09:50+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局发布2021年风电开发建设事项征求意见稿",
     "url": "https://www.cweea.com.cn/zcfg/html/31800.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:44+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:10:19+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "延长半年并网期限，湖北省风电项目上网电价政策延期",
     "url": "https://www.cweea.com.cn/zcfg/html/31740.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:46+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:10:49+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家发展改革委办公厅 国家能源局综合司关于公布2020年风电、光伏发电平价上网项目的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/30892.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:47+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:11:19+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局关于发布《2020年度风电投资监测预警结果》和《2019年度光伏发电市场环境监测评价结果》的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/30073.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:50+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:11:57+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2565,15 +2525,15 @@
     "title": "国家能源局关于2020年风电、光伏发电项目建设有关事项的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/29899.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:52+00:00"
+    "checked_at": "2026-12-20T05:12:05+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "《国家能源局关于2019年风电、光伏发电项目建设有关事项的通知》解读",
     "url": "https://www.cweea.com.cn/zcfg/html/25586.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:55+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:12:33+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2581,23 +2541,23 @@
     "title": "发改委能源局关于积极推进风电、光伏发电无补贴平价上网有关工作的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/350.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:56+00:00"
+    "checked_at": "2026-12-20T05:12:46+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局关于2018年度风电建设管理有关要求的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/345.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:58+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:13:14+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局关于印发《分散式风电项目开发建设暂行管理办法》的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/343.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:16:59+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:13:44+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2605,95 +2565,15 @@
     "title": "国家能源局关于发布2018年度风电投资监测预警结果的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/339.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:01+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局关于公布风电平价上网示范项目的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/331.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:03+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局关于加快推进分散式接入风电项目建设有关要求的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/328.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:07+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局综合司发布关于开展风电平价上网示范工作的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/327.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:08+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局关于发布2017年度风电投资监测预警结果的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/320.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:10+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局 国家海洋局关于印发《海上风电开发建设管理办法》的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/319.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:11+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "关于调整光伏发电陆上风电标杆上网电价的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/315.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:13+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局关于印发《风电发展“十三五”规划》的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/313.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:16+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家海洋局关于进一步规范海上风电用海管理的意见",
-    "url": "https://www.cweea.com.cn/zcfg/html/311.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:17+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "关于建立监测预警机制促进风电产业持续健康发展的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/310.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:23+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "国家能源局关于下达2016年全国风电开发建设方案的通知",
-    "url": "https://www.cweea.com.cn/zcfg/html/303.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:32+00:00"
+    "checked_at": "2026-12-20T05:14:02+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "八部委联合发文推动废旧风电叶片回收应用",
     "url": "https://www.cweea.com.cn/zcfg/html/33319.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:17:48+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:14:39+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2701,7 +2581,7 @@
     "title": "五部委联合发文：加大金融支持力度 促进风电和光伏发电等行业健康有序发展",
     "url": "https://www.cweea.com.cn/zcfg/html/31835.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:01+00:00"
+    "checked_at": "2026-12-20T05:15:17+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2709,31 +2589,23 @@
     "title": "国家能源局发布《风电开发建设情况专项监管工作方案》",
     "url": "https://www.cweea.com.cn/zcfg/html/30891.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:07+00:00"
-  },
-  {
-    "source_id": "cn_2e22c487ffee",
-    "source_name": "风能产业网｜政策法规",
-    "title": "发改委能源局关于做好风电、光伏发电全额保障性收购管理工作的通",
-    "url": "https://www.cweea.com.cn/zcfg/html/308.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:11+00:00"
+    "checked_at": "2026-12-20T05:15:47+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局关于印发《可再生能源绿色电力证书管理实施细则（试行）》的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/41080.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:16+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:16:14+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
     "source_name": "风能产业网｜政策法规",
     "title": "国家能源局综合司关于组织开展“人工智能+”能源试点工作的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/41079.html",
-    "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:21+00:00"
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:16:55+00:00"
   },
   {
     "source_id": "cn_2e22c487ffee",
@@ -2741,6 +2613,94 @@
     "title": "国家发展改革委 国家能源局关于深化新能源上网电价市场化改革促进新能源高质量发展的通知",
     "url": "https://www.cweea.com.cn/zcfg/html/41078.html",
     "reason": "发布日期早于回溯起点",
-    "checked_at": "2026-12-19T05:18:24+00:00"
+    "checked_at": "2026-12-20T05:17:27+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "《国家发展改革委 国家能源局关于完善能源绿色低碳转型体制机制和政策措施的意见》",
+    "url": "https://www.cweea.com.cn/zcfg/html/33302.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:18:01+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家能源局发布《能源领域深化“放管服”改革优化营商环境实施意见》",
+    "url": "https://www.cweea.com.cn/zcfg/html/33181.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:18:42+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家发改委发布《关于2021年新能源上网电价政策有关事项的通知》",
+    "url": "https://www.cweea.com.cn/zcfg/html/32079.html",
+    "reason": "详情访问失败",
+    "checked_at": "2026-12-20T05:19:26+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "《关于2021年可再生能源电力消纳责任权重及有关事项的通知》出台",
+    "url": "https://www.cweea.com.cn/zcfg/html/32034.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:19:53+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家能源局印发《2021年能源工作指导意见》",
+    "url": "https://www.cweea.com.cn/zcfg/html/31962.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:20:17+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家能源局再次发布2021年风光开发建设通知（征求意见稿）",
+    "url": "https://www.cweea.com.cn/zcfg/html/31947.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:20:26+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "两部委发布《关于推进电力源网荷储一体化和多能互补发展的指导意见》",
+    "url": "https://www.cweea.com.cn/zcfg/html/31803.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:20:33+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家能源局征求未来十年各省可再生能源消纳意见，风、光年新增预期130GW以上",
+    "url": "https://www.cweea.com.cn/zcfg/html/31774.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:20:38+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "风光发电享税收等政策优惠，国家发改委：支持西部地区新能源等战略性新兴产业",
+    "url": "https://www.cweea.com.cn/zcfg/html/31706.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:20:49+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家能源局发布《关于做好2020年度新能源发电项目并网接入有关工作的通知》",
+    "url": "https://www.cweea.com.cn/zcfg/html/31358.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:21:00+00:00"
+  },
+  {
+    "source_id": "cn_2e22c487ffee",
+    "source_name": "风能产业网｜政策法规",
+    "title": "国家发改委 能源局关于印发各省级行政区域2020年可再生能源电力消纳责任权重的通知",
+    "url": "https://www.cweea.com.cn/zcfg/html/30423.html",
+    "reason": "发布日期早于回溯起点",
+    "checked_at": "2026-12-20T05:21:06+00:00"
   }
 ]
