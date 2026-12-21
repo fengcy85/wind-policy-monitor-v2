@@ -1,5 +1,246 @@
 [
   {
+    "id": "p_4904e7392c9785625d",
+    "title": "内蒙古自治区能源局关于内蒙古大雁矿业集团有限责任公司伊敏河东矿区第一煤矿等8处煤矿智能化验收结果的公示",
+    "url": "https://nyj.nmg.gov.cn/tzgg/202612/t20261221_2993052.html",
+    "source_id": "cn_eb58eb83050f",
+    "source_name": "内蒙古能源局",
+    "region": "中国",
+    "country": "中国",
+    "province": "内蒙古",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-21T05:27:52+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "航空、雷达及国防限制",
+      "产品认证与技术标准",
+      "可再生能源开发与电价",
+      "运维、质保及退役"
+    ],
+    "primary_dimension": "航空、雷达及国防限制",
+    "source_excerpt": "内蒙古自治区人民政府网站 内蒙古自治区能源局 登录/注册 无障碍浏览 政务微信 部门网站导航 自治区政府组成部门 发展和改革委员会 教育厅 科学技术厅 工业和信息化厅 民族事务委员会 公安厅 民政厅 司法厅 财政厅 人力资源和社会保障厅 自然资源厅 住房和城乡建设厅 生态环境厅 交通运输厅 水利厅 农牧厅 商务厅 文化和旅游厅 卫生健康委员会 退役军人事务厅 应急管理厅 审计厅 外事办公室 自治区直属特设机构 国有资产监督管理委员会 自治区直属机构 市场监督管理局 林业和草原局 广播电视局 体育局 统计局 能源局 地方金融管理局 国防动员办公室 医保局 信访局 搜本站 搜本站 搜平台 栏目 网站首页 能源要闻 政务公开 公众参与 服务大厅 党建工作 内蒙古自治区人民政府网",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "内蒙古自治区人民政府网站 内蒙古自治区能源局 登录/注册 无障碍浏览 政务微信 部门网站导航 自治区政府组成部门 发展和改革委员会 教育厅 科学技术厅 工业和信息化厅 民族事务委员会 公安厅 民政厅 司法厅 财政厅 人力资源和社会保障厅 自然资源厅 住房和城乡建设厅 生态环境厅 交通运输厅 水利厅 农牧厅 商务厅 文化和旅游厅 卫生健康委员会 退役军人事务厅 应急管理厅 审计厅 外事办公室 自治区直属特设机构 国有资产监督管理委员会 自治区直属机构 市场监督管理局 林业和草原局 广播电视局 体育局 统计局 能源局 地方金融管理局 国防动员办公室 医保局 信访局 搜本站 搜本站 搜平台 栏目 网站首页 能源要闻 政务公开 公众参与 服务大厅 党建工作 内蒙古自治区人民政府网站 暖心专区 登录/注册 政务微信 部门网站导航 自治区政府组成部门 发展和改革"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "通讯地址：呼和浩特市敕勒川大街5号发展大厦C座 联系人及电话：鲁建国，0471—5221815 附件：煤矿智能化验收情况表 内蒙古自治区能源局 2026年12月18日 （此件主动公开） 国家能源局 内蒙古自治区人民政府 国务院各部门网站 外交部 国防部 国家发展和改革委员会 教育部 科学技术部 工业和信息化部 国家民族事务委员会 公安部 民政部 司法部 财政部 人力资源和社会保障部 自然资源部 生态环境部 住房和城乡建设部 交通运输部 水利部 农业农村部 商务部 文化和旅游部 国家卫生健康委员会 退役军人事务部 应急管理部 人民银行 审计署 国家语言文字工作委员会 国家外国专家局 国家航天局 国家原子能机构 国家核安全局 国务院国有资产监督管理委员会 海关总署 国家税务总局 国家市场监督管理总局 国家广播电视总局 国家体育总局 国家统计局 国家国际发"
+      }
+    ],
+    "impact_design": "根据“内蒙古自治区人民政府网站 内蒙古自治区能源局 登录/注册 无障碍浏览 政务微信 部门网站导航 自治区政府组成部门 发展和改革委员会 教育厅 科学技术厅 工业和信息化厅 民…”的文本线索，产品设计核查路径：核查塔高、航标灯、雷达兼容及工程布置需求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核实航空净空、雷达审批是否限制可销售机型或项目选址。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核查塔高、航标灯、雷达兼容及工程布置需求；核实航空净空、雷达审批是否限制可销售机型或项目选址 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：内蒙古自治区人民政府网站 内蒙古自治区能源局 登录/注册 无障碍浏览 政务微信 部门网站导航 自治区政府组成部门 发展和改革委员会 教育厅 科学技术厅 工业和信息化厅 民族事务委员会 公安厅 民政厅 司法厅 财政厅 人力资源和社会保障厅 自然资源厅 住房和城乡建设厅 生态环境厅 交通运输厅 水利厅 农牧厅 商务厅 文化和旅游厅 卫生健康委员会 退役军人事务厅 应急管理厅 审计厅 外事办公室 自治区",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、电气与控制、项目开发",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "内蒙古自治区人民政府网站 内蒙古自治区能源局 登录/注册 无障碍浏览 政务微信 部门网站导航 自治区政府组成部门 发展和改革委员会 教育厅 科学技术厅 工业和信息化厅 民族事务委员会 公安厅 民政厅 司法厅 财政厅 人力资源和社会保障厅 自然资源厅 住房和城乡建设厅 生态环境厅 交通运输厅 水利厅 农牧厅 商务厅 文化和旅游厅 卫生健康委员会 退役军人事务厅 应急管理厅 审计厅 外事办公室 自治区直属特设机构 国有资产监督管理委员会 自治区直属机构 市场监督管理局 林业和草原局 广播电视局 体育局 统计局 能源局 地方金融管理局 国防动员办公室 医保局 信访局 搜本站 搜本站 搜平台 栏目 网站首页 能源要闻 政务公开 公众参与 服务大厅 党建工作 内蒙古自治区人民政府网站 暖心专区 登录/注册 政务微信 部门网站导航 自治区政府组成部门 发展和改革",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "通讯地址：呼和浩特市敕勒川大街5号发展大厦C座 联系人及电话：鲁建国，0471—5221815 附件：煤矿智能化验收情况表 内蒙古自治区能源局 2026年12月18日 （此件主动公开） 国家能源局 内蒙古自治区人民政府 国务院各部门网站 外交部 国防部 国家发展和改革委员会 教育部 科学技术部 工业和信息化部 国家民族事务委员会 公安部 民政部 司法部 财政部 人力资源和社会保障部 自然资源部 生态环境部 住房和城乡建设部 交通运输部 水利部 农业农村部 商务部 文化和旅游部 国家卫生健康委员会 退役军人事务部 应急管理部 人民银行 审计署 国家语言文字工作委员会 国家外国专家局 国家航天局 国家原子能机构 国家核安全局 国务院国有资产监督管理委员会 海关总署 国家税务总局 国家市场监督管理总局 国家广播电视总局 国家体育总局 国家统计局 国家国际发",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "8f82337d5d4b73e0c162d76deee0b83c5b4c5f08440eb8ac7e2cd179169d2b95",
+    "originally_discovered_at": "2026-12-21T05:27:52+00:00"
+  },
+  {
+    "id": "p_2c55e5114b92eca5cf",
+    "title": "北京经济技术开发区管理委员会关于印发《北京经济技术开发区关于促进医药健康产业高质量发展的若干意见》的通知",
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5006848.html",
+    "source_id": "cn_8101686d3883",
+    "source_name": "北京市人民政府",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-21T05:25:56+00:00",
+    "doc_type": "历史版本／失效",
+    "dimensions": [
+      "供应链、ESG及碳足迹"
+    ],
+    "primary_dimension": "供应链、ESG及碳足迹",
+    "source_excerpt": "依托经开区处于京津冀三地交界的地理优势，强化与天津、河北在医药产业规划、政策、要素的协同，建设产业廊道，增强上下游协同合作，加强生命健康集群建设，保障医药产业链、供应链安全和韧性。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "依托经开区处于京津冀三地交界的地理优势，强化与天津、河北在医药产业规划、政策、要素的协同，建设产业廊道，增强上下游协同合作，加强生命健康集群建设，保障医药产业链、供应链安全和韧性。"
+      }
+    ],
+    "impact_design": "根据“依托经开区处于京津冀三地交界的地理优势，强化与天津、河北在医药产业规划、政策、要素的协同，建设产业廊道，增强上下游协同合作，加强生命健康集群建设，保障医药产业链、供应链安…”的文本线索，产品设计核查路径：复核碳足迹、物料追溯、供应链披露和LCA文档。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查绿色采购、供应商披露及产品碳足迹对招投标的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核碳足迹、物料追溯、供应链披露和LCA文档；核查绿色采购、供应商披露及产品碳足迹对招投标的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：依托经开区处于京津冀三地交界的地理优势，强化与天津、河北在医药产业规划、政策、要素的协同，建设产业廊道，增强上下游协同合作，加强生命健康集群建设，保障医药产业链、供应链安全和韧性。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "供应链与采购、法务与合规、国际销售",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "依托经开区处于京津冀三地交界的地理优势，强化与天津、河北在医药产业规划、政策、要素的协同，建设产业廊道，增强上下游协同合作，加强生命健康集群建设，保障医药产业链、供应链安全和韧性。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "5acfebcbfcde57953714ab1505b6254b12a38aefed05d96730e6f75576c0da11",
+    "originally_discovered_at": "2026-12-21T05:25:56+00:00"
+  },
+  {
+    "id": "p_8aff6e83b6d0e5e18f",
+    "title": "北京经济技术开发区管理委员会印发《北京经济技术开发区关于推动人工智能终端产业高质量发展的若干措施》的通知",
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5006807.html",
+    "source_id": "cn_8101686d3883",
+    "source_name": "北京市人民政府",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-18",
+    "discovered_at": "2026-12-21T05:25:56+00:00",
+    "doc_type": "历史版本／失效",
+    "dimensions": [
+      "产品认证与技术标准",
+      "关税、税收与贸易救济",
+      "供应链、ESG及碳足迹"
+    ],
+    "primary_dimension": "产品认证与技术标准",
+    "source_excerpt": "鼓励企事业单位开放共享标准化产线，整合供应链资源网络，支持建设人工智能终端“共享工厂”。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "鼓励企事业单位开放共享标准化产线，整合供应链资源网络，支持建设人工智能终端“共享工厂”。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "打响亦企出海品牌，支持企业参与国际性展会，开拓国际市场，在关税计算、商事认证、国际仲裁、涉外人才等方面提供“一站式”“管家式”全周期服务，推动“亦庄技术”“亦庄产品”“亦庄服务”走向世界。"
+      }
+    ],
+    "impact_design": "根据“鼓励企事业单位开放共享标准化产线，整合供应链资源网络，支持建设人工智能终端“共享工厂”。…”的文本线索，产品设计核查路径：比对机组设计载荷、部件标准、型式试验报告和认证文件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：复核认证周期、第三方检测费用及客户准入要求。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 比对机组设计载荷、部件标准、型式试验报告和认证文件；复核认证周期、第三方检测费用及客户准入要求 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：鼓励企事业单位开放共享标准化产线，整合供应链资源网络，支持建设人工智能终端“共享工厂”。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、认证与测试、国际销售",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "鼓励企事业单位开放共享标准化产线，整合供应链资源网络，支持建设人工智能终端“共享工厂”。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "打响亦企出海品牌，支持企业参与国际性展会，开拓国际市场，在关税计算、商事认证、国际仲裁、涉外人才等方面提供“一站式”“管家式”全周期服务，推动“亦庄技术”“亦庄产品”“亦庄服务”走向世界。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "db14bf94b00fc9fc0202ae759d062a85c29cb85866e0c384294bffb8f22fcd32",
+    "originally_discovered_at": "2026-12-21T05:25:56+00:00"
+  },
+  {
     "id": "p_8d0ce74ecf1fb457bd",
     "title": "国家发展改革委 国家能源局 关于核发核电零碳电力证书的通知 发改能源〔2026〕1770号",
     "url": "https://drc.xizang.gov.cn/zwgk_1941/zc/202612/t20261218_574153.html",
@@ -2300,24 +2541,24 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-12-09",
-    "discovered_at": "2026-12-20T05:07:02+00:00",
+    "discovered_at": "2026-12-21T05:42:35+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "并网技术规范",
       "海上风电专项政策"
     ],
     "primary_dimension": "并网技术规范",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6ee7cbcfc832010dde5cde2fd1d2a0b2\",\"traceid\":\"2760774217977432222566247e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760778b17978317558822655ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6ee7cbcfc832010dde5cde2fd1d2a0b2\",\"traceid\":\"2760774217977432222566247e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-T"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760778b17978317558822655ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-F"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核故障穿越、无功、频率响应及控制软件是否需适配；核对并网测试责任、接入确认、认证时间及合同里程碑 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6ee7cbcfc832010dde5cde2fd1d2a0b2\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -2338,7 +2579,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6ee7cbcfc832010dde5cde2fd1d2a0b2\",\"traceid\":\"2760774217977432222566247e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-T",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760778b17978317558822655ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-F",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -2354,9 +2595,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "446c33a8157a77ea2d89498957d3b22f8bdc6c01175043707d813796167dd532",
+    "content_hash": "20c1244c2ceab7db3b0320c834667e275ed3815b1f6409217dc8bf812a015b1f",
     "originally_discovered_at": "2026-12-09T11:26:48+00:00",
-    "updated_at": "2026-12-20T05:21:48+00:00"
+    "updated_at": "2026-12-21T05:43:32+00:00"
   },
   {
     "id": "p_087750759213950a52",
@@ -10902,23 +11143,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-11-10",
-    "discovered_at": "2026-12-20T05:07:04+00:00",
+    "discovered_at": "2026-12-21T05:42:38+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"260d70e56bafeee904a50ff789d6f19e\",\"traceid\":\"2760774217977432246016314e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f6c8f3f9f229527b5b9d44f2c7f4a308\",\"traceid\":\"2760778b17978317579302705ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"260d70e56bafeee904a50ff789d6f19e\",\"traceid\":\"2760774217977432246016314e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-L"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f6c8f3f9f229527b5b9d44f2c7f4a308\",\"traceid\":\"2760778b17978317579302705ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-t"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"260d70e56bafeee904a50ff789d6f19e\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f6c8f3f9f229527b5b9d44f2c7f4a308\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -10939,7 +11180,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"260d70e56bafeee904a50ff789d6f19e\",\"traceid\":\"2760774217977432246016314e4dd0\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-L",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"f6c8f3f9f229527b5b9d44f2c7f4a308\",\"traceid\":\"2760778b17978317579302705ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-t",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -10955,9 +11196,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "9513f4ed5010a2059ccc6e89a34b27b177b25fb061a0e9a3d3cc3214c57216d4",
+    "content_hash": "4aaab5db8f8aae0766c6836bd9fc83b4569b1b8e8eb1650716bc3ef8785f6ee4",
     "originally_discovered_at": "2026-11-10T07:28:23+00:00",
-    "updated_at": "2026-12-20T05:21:48+00:00"
+    "updated_at": "2026-12-21T05:43:32+00:00"
   },
   {
     "id": "p_e7a27cf1b5c4377d01",
@@ -15249,6 +15490,73 @@
     "article_evidence_available": true,
     "content_hash": "2b290fe52fec0307debfe182e0fab524311f72af56be73e0396f32e9aea9b48e",
     "originally_discovered_at": "2026-11-02T05:56:06+00:00"
+  },
+  {
+    "id": "p_ffb8df36362f214009",
+    "title": "中华人民共和国交通运输部令（2026年第19号） 交通运输部关于修改《运输机场专业工程建设质量和安全生产监督管理规定》的决定 运输机场专业工程建设质量和安全生产监督管理规定",
+    "url": "https://www.gov.cn/gongbao/2026/issue_13166/202612/content_7089274.html",
+    "source_id": "cn_9abe6d2f93c7",
+    "source_name": "国务院部门文件",
+    "region": "中国",
+    "country": "中国",
+    "province": "",
+    "published_at": "2026-10-30",
+    "discovered_at": "2026-12-21T05:25:59+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "安全生产与劳动法规"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "第十六条 建设单位采购供应的工程材料、构配件和设备等，其质量应当符合国家规定、设计文件要求和合同约定。",
+    "clauses": [
+      {
+        "clause": "第十六条",
+        "excerpt": "第十六条 建设单位采购供应的工程材料、构配件和设备等，其质量应当符合国家规定、设计文件要求和合同约定。"
+      }
+    ],
+    "impact_design": "根据“第十六条 建设单位采购供应的工程材料、构配件和设备等，其质量应当符合国家规定、设计文件要求和合同约定。…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：第十六条 建设单位采购供应的工程材料、构配件和设备等，其质量应当符合国家规定、设计文件要求和合同约定。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "第十六条",
+        "excerpt": "第十六条 建设单位采购供应的工程材料、构配件和设备等，其质量应当符合国家规定、设计文件要求和合同约定。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "c91cc6de1936aa6a06f989321e07b88a1474219d3b30cfc753b145fca24510b2",
+    "originally_discovered_at": "2026-12-21T05:25:59+00:00"
   },
   {
     "id": "p_1a1a0c30b6027690d3",
@@ -20626,6 +20934,129 @@
     "article_evidence_available": true,
     "content_hash": "6d7b3571e641e002513173557e17bacc2ae09417c6b85e3e98751805499a5e49",
     "originally_discovered_at": "2026-10-26T04:42:54+00:00"
+  },
+  {
+    "id": "p_5898776ada475424cd",
+    "title": "中华人民共和国国家发展和改革委员会令（第49号） 对外投资管理办法",
+    "url": "https://www.gov.cn/gongbao/2026/issue_13166/202612/content_7089276.html",
+    "source_id": "cn_9abe6d2f93c7",
+    "source_name": "国务院部门文件",
+    "region": "中国",
+    "country": "中国",
+    "province": "",
+    "published_at": "2026-10-15",
+    "discovered_at": "2026-12-21T05:25:59+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "融资与项目担保"
+    ],
+    "primary_dimension": "融资与项目担保",
+    "source_excerpt": "首页 > 国务院公报 > 2026年第35号 字号： 默认 大 超大 | 打印 | 对外投资管理办法 （2026年10月15日经国家发展改革委委务会议审议通过 2026年10月16日国家发展改革委令第49号公布 自2026年12月1日起施行） 第一章 总 则 第一条 为了推进高水平对外开放，促进对外投资高质量发展，有效实施对外投资管理，保护投资者及其对外投资合法权益，维护国家主权、安全、发展利益，根据《中华人民共和国行政许可法》、《国务院关于对外投资的规定》、《国务院对确需保留的行政审批项目设定行政许可的决定》、《国务院关于投资体制改革的决定》等法律、行政法规和国务院决定，制定本办法。",
+    "clauses": [
+      {
+        "clause": "第一条",
+        "excerpt": "首页 > 国务院公报 > 2026年第35号 字号： 默认 大 超大 | 打印 | 对外投资管理办法 （2026年10月15日经国家发展改革委委务会议审议通过 2026年10月16日国家发展改革委令第49号公布 自2026年12月1日起施行） 第一章 总 则 第一条 为了推进高水平对外开放，促进对外投资高质量发展，有效实施对外投资管理，保护投资者及其对外投资合法权益，维护国家主权、安全、发展利益，根据《中华人民共和国行政许可法》、《国务院关于对外投资的规定》、《国务院对确需保留的行政审批项目设定行政许可的决定》、《国务院关于投资体制改革的决定》等法律、行政法规和国务院决定，制定本办法。"
+      },
+      {
+        "clause": "第二条",
+        "excerpt": "第二条 中华人民共和国境内（以下称“境内”）投资者对外投资，适用本办法。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "本办法所称对外投资即境外投资，是指投资者以投入资产、权益或者提供融资、担保等方式，直接或者间接获得境外企业、资产等所有权、控制权、经营管理权以及其他相关权益的活动。"
+      },
+      {
+        "clause": "第四条",
+        "excerpt": "第四条 投资者开展对外投资及其相关活动，应当遵守法律法规和国际惯例，尊重当地习俗和文化传统，遵守商业道德，诚实守信、公平竞争，履行社会责任，维护国家形象，不得妨害市场竞争秩序、破坏生态环境、损害劳动者合法权益，不得危害中国国家安全、损害国家利益和社会公共利益。"
+      }
+    ],
+    "impact_design": "根据“首页 > 国务院公报 > 2026年第35号 字号： 默认 大 超大 | 打印 | 对外投资管理办法 （2026年10月15日经国家发展改革委委务会议审议通过 2026年…”的文本线索，产品设计核查路径：确认绿色融资是否要求技术认证或产品信息披露。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查银行担保、融资条件和项目现金流对客户采购的影响。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认绿色融资是否要求技术认证或产品信息披露；核查银行担保、融资条件和项目现金流对客户采购的影响 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：首页 > 国务院公报 > 2026年第35号 字号： 默认 大 超大 | 打印 | 对外投资管理办法 （2026年10月15日经国家发展改革委委务会议审议通过 2026年10月16日国家发展改革委令第49号公布 自2026年12月1日起施行） 第一章 总 则 第一条 为了推进高水平对外开放，促进对外投资高质量发展，有效实施对外投资管理，保护投资者及其对外投资合法权益，维护国家主权、安全、发展利益，",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "财务与融资、国际销售、市场战略",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "第一条",
+        "excerpt": "首页 > 国务院公报 > 2026年第35号 字号： 默认 大 超大 | 打印 | 对外投资管理办法 （2026年10月15日经国家发展改革委委务会议审议通过 2026年10月16日国家发展改革委令第49号公布 自2026年12月1日起施行） 第一章 总 则 第一条 为了推进高水平对外开放，促进对外投资高质量发展，有效实施对外投资管理，保护投资者及其对外投资合法权益，维护国家主权、安全、发展利益，根据《中华人民共和国行政许可法》、《国务院关于对外投资的规定》、《国务院对确需保留的行政审批项目设定行政许可的决定》、《国务院关于投资体制改革的决定》等法律、行政法规和国务院决定，制定本办法。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "第二条",
+        "excerpt": "第二条 中华人民共和国境内（以下称“境内”）投资者对外投资，适用本办法。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "本办法所称对外投资即境外投资，是指投资者以投入资产、权益或者提供融资、担保等方式，直接或者间接获得境外企业、资产等所有权、控制权、经营管理权以及其他相关权益的活动。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "第四条",
+        "excerpt": "第四条 投资者开展对外投资及其相关活动，应当遵守法律法规和国际惯例，尊重当地习俗和文化传统，遵守商业道德，诚实守信、公平竞争，履行社会责任，维护国家形象，不得妨害市场竞争秩序、破坏生态环境、损害劳动者合法权益，不得危害中国国家安全、损害国家利益和社会公共利益。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "e06a60ffdf2893cdd457067c12e1a5d576d7b90dbcdbde8fbb6f086060865762",
+    "originally_discovered_at": "2026-12-21T05:25:59+00:00"
   },
   {
     "id": "p_1399adef3b3c1d0077",
