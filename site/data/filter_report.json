@@ -1,32 +1,52 @@
 {
-  "generated_at": "2026-12-21T05:50:19+00:00",
-  "before": 595,
-  "kept": 536,
-  "filtered_out": 59,
+  "generated_at": "2026-12-22T07:02:47+00:00",
+  "before": 598,
+  "kept": 537,
+  "filtered_out": 61,
   "tag_counts": {
-    "招标采购": 129,
-    "电网建设": 40,
     "竞对资讯": 450,
+    "招标采购": 131,
+    "宏观政策": 6,
+    "电网建设": 39,
     "市场机制": 21,
-    "审批政策": 57,
-    "宏观政策": 5
+    "审批政策": 57
   },
   "rejected_examples": [
     {
-      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt (Quảng Trị)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-12-21",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-sci-huong-viet-quang-tri-37070.html",
+      "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
+      "source_name": "Recharge",
+      "published_at": "2026-12-22",
+      "url": "https://www.rechargenews.com/onshore-wind/edpr-eyes-new-lease-of-life-for-texas-wind-farms-as-data-centre-plan-advances/2-1-2092305",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Kazakhstan commissions 200 MW wind farm in Aktobe region",
+      "title": "17.12.2026 Kazakhstan commissions 200 MW wind farm in Aktobe region",
       "source_name": "QazaqGreen",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "url": "https://qazaqgreen.com/en/news/kazakhstan/4077/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
+      "source_name": "MME",
+      "published_at": "2026-12-21",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-encaminha-decreto-que-regulamenta-o-marco-legal-das-eolicas-offshore-e-destrava-primeiras-rodadas-de-cessao-no-brasil",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt (Quảng Trị)",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-12-21",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-sci-huong-viet-quang-tri-37070.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -147,16 +167,6 @@
       ]
     },
     {
-      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
@@ -167,10 +177,20 @@
       ]
     },
     {
+      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-11-18",
+      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -179,7 +199,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -333,7 +353,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -342,7 +362,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
+      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -399,15 +419,6 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/finance",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-11-04",
       "url": "https://www.aa.com.tr/en/energy/renewable",
       "reasons": [
         "风电相关性不足"
@@ -416,8 +427,8 @@
     {
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "published_at": "2026-11-04",
+      "url": "https://www.aa.com.tr/en/energy/finance",
       "reasons": [
         "风电相关性不足"
       ]
@@ -427,6 +438,15 @@
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
       "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -518,6 +538,15 @@
       ]
     },
     {
+      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
       "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
       "source_name": "ANEV",
       "published_at": "2026-09-29",
@@ -525,15 +554,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
-      "source_name": "ANEV",
-      "published_at": "2026-09-29",
-      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {

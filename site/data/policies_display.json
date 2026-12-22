@@ -1,5 +1,55 @@
 [
   {
+    "id": "p_652a58840ded672209",
+    "title": "省能源局关于清理贵州省2026年第二批风电光伏发电项目建设计划的通知",
+    "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202612/t20261221_91224910.html",
+    "published_at": "2026-12-21",
+    "date_evidence": "来源公开列表日期",
+    "region": "国内",
+    "country": "贵州",
+    "source_name": "贵州省能源局",
+    "doc_type": "官方政策发布线索（待核验正文）",
+    "validity_status": "效力待核验",
+    "verification_status": "目录级线索：发布日期早于回溯起点；不是完整法规正文",
+    "source_excerpt": "政策发布线索：省能源局关于清理贵州省2026年第二批风电光伏发电项目建设计划的通知。公开目录标注发布日期：2026-12-21；详细条文未取得，禁止据此认定法律效力、适用义务或产品技术要求。",
+    "dimensions": [],
+    "impact_design": "只确认公开目录标题及发布日期；没有完整法规条文，不能判断产品设计义务。",
+    "impact_business": "只确认公开目录标题及发布日期；应核对政策原文与适用范围。",
+    "next_step": "访问主管机关政策详情，核对法规全文、法律效力及企业适用范围。",
+    "analysis_method": "规则辅助初筛·待人工核验",
+    "ai_application_note": "",
+    "content_hash": "d15351381d57f18036fd12755f59e007dc163c037ba6bea07d794697cda3cde2",
+    "importance_score": null,
+    "importance_level": "",
+    "design_relevance": 0,
+    "clauses": []
+  },
+  {
+    "id": "p_8c3c66dbdbd0dfa3a1",
+    "title": "省能源局关于下达大方县大山新坝风电场等21个风电光伏发电项目年度建设计划的通知",
+    "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202612/t20261221_91225464.html",
+    "published_at": "2026-12-21",
+    "date_evidence": "来源公开列表日期",
+    "region": "国内",
+    "country": "贵州",
+    "source_name": "贵州省能源局",
+    "doc_type": "官方政策发布线索（待核验正文）",
+    "validity_status": "效力待核验",
+    "verification_status": "目录级线索：无任何18维度的条款证据；不是完整法规正文",
+    "source_excerpt": "政策发布线索：省能源局关于下达大方县大山新坝风电场等21个风电光伏发电项目年度建设计划的通知。公开目录标注发布日期：2026-12-21；详细条文未取得，禁止据此认定法律效力、适用义务或产品技术要求。",
+    "dimensions": [],
+    "impact_design": "只确认公开目录标题及发布日期；没有完整法规条文，不能判断产品设计义务。",
+    "impact_business": "只确认公开目录标题及发布日期；应核对政策原文与适用范围。",
+    "next_step": "访问主管机关政策详情，核对法规全文、法律效力及企业适用范围。",
+    "analysis_method": "规则辅助初筛·待人工核验",
+    "ai_application_note": "",
+    "content_hash": "5fe6c688363de6e5a060d555b6f3a9e45adb8f658017a488f059cb9883e43726",
+    "importance_score": null,
+    "importance_level": "",
+    "design_relevance": 0,
+    "clauses": []
+  },
+  {
     "id": "p_fcda3bfef3ffc608c4",
     "title": "强化风电设备中发电机、齿轮箱等高价值部件再制造！天津市循环经济发展“十五五”规划发布",
     "url": "https://news.bjx.com.cn/html/20261216/1524296.shtml",
@@ -36,7 +86,7 @@
     "doc_type": "行业政策线索（待官方原文核验）",
     "validity_status": "效力待核验",
     "verification_status": "行业转载线索，需核对官方政策原文",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760778b17978317558822655ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760774417979225710883270e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "dimensions": [
       "并网技术规范",
       "海上风电专项政策"
@@ -46,14 +96,14 @@
     "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
     "analysis_method": "规则辅助初筛·待人工核验",
     "ai_application_note": "",
-    "content_hash": "20c1244c2ceab7db3b0320c834667e275ed3815b1f6409217dc8bf812a015b1f",
+    "content_hash": "ab7743f7a4f4146576da13d0b0dca59749d981032ec59910d0e5b699ad5bab4b",
     "importance_score": null,
     "importance_level": "",
     "design_relevance": 2,
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"1d4c7ada262ded8fe10c28439ac0df9b\",\"traceid\":\"2760778b17978317558822655ec6c5\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-F"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760774417979225710883270e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-8"
       }
     ]
   },
