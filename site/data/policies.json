@@ -1,5 +1,614 @@
 [
   {
+    "id": "p_07c6e68b775856d3ae",
+    "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
+    "url": "https://drc.xizang.gov.cn/zwgk_1941/zc/202612/t20261223_574805.html",
+    "source_id": "cn_6d0248c0ef07",
+    "source_name": "西藏发改委｜政策解读",
+    "region": "中国",
+    "country": "中国",
+    "province": "西藏自治区",
+    "published_at": "2026-12-23",
+    "discovered_at": "2026-12-23T06:10:21+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "市场准入与外资限制",
+      "可再生能源开发与电价",
+      "网络安全与数据合规"
+    ],
+    "primary_dimension": "市场准入与外资限制",
+    "source_excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 发布时间： 2026-12-23 来源： 央视网 发改数据〔2026〕1801号 各省、自治区、直辖市及计划单列市、新疆生产建",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 发布时间： 2026-12-23 来源： 央视网 发改数据〔2026〕1801号 各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、数据管理部门： 为贯彻落实《国务院关于推进服务业扩能提质的意见"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "统筹算力设施绿电需求和新能源消纳需要，攻关柔性负荷调度、绿电直连等技术和标准，完善绿证绿电交易机制。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "以服务业为重点扩大市场准入和开放领域，推动有条件的自由贸易试验区及海南自由贸易港围绕数字经济等领域开展更多首创首试。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "支持世界数据组织、世界人工智能合作组织等国际平台发挥作用，积极参与制定数据治理、人工智能治理、数字贸易等领域国际标准与规则。"
+      }
+    ],
+    "impact_design": "根据“中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政…”的文本线索，产品设计核查路径：核对整机及关键零部件的市场认证、许可和技术文件。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核实销售主体、当地代理及准入许可对订单交付的限制。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对整机及关键零部件的市场认证、许可和技术文件；核实销售主体、当地代理及准入许可对订单交付的限制 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 ",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、法务与合规、认证与测试",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "中央人民政府 西藏自治区人民政府 无障碍阅读 搜索 首页 新闻中心 图片新闻 新闻导读 国家发改委 视频新闻 国务院新闻 西藏新闻 公益 政务公开 通知公告 组织机构 政策解读 法治学习 发展规划 部门预决算 行政执法公示 规范性文件 提案答复 发改动态 项目投资 产业发展 经济贸易 价格监测 价格管理 驻委纪检 发改动态 企业备案 节能环保 咨询评估管理 党务建设 机关党建 民营经济 通知公告 政策法规 民间投资 发展动态 政务服务 当前位置： 首页 > 政务公开 > 政策解读 国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 发布时间： 2026-12-23 来源： 央视网 发改数据〔2026〕1801号 各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、数据管理部门： 为贯彻落实《国务院关于推进服务业扩能提质的意见",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "统筹算力设施绿电需求和新能源消纳需要，攻关柔性负荷调度、绿电直连等技术和标准，完善绿证绿电交易机制。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "以服务业为重点扩大市场准入和开放领域，推动有条件的自由贸易试验区及海南自由贸易港围绕数字经济等领域开展更多首创首试。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "支持世界数据组织、世界人工智能合作组织等国际平台发挥作用，积极参与制定数据治理、人工智能治理、数字贸易等领域国际标准与规则。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "021619bc9aa3fb176999ae699e22992d9554876122178e56b6d4eb4dbf2b6f48",
+    "originally_discovered_at": "2026-12-23T06:10:21+00:00"
+  },
+  {
+    "id": "p_65ed9ddc6aaff48de2",
+    "title": "贵州省能源局公务用车保障服务供应商优选结果公告",
+    "url": "https://nyj.guizhou.gov.cn/xwzx/gsgg/202612/t20261222_91229522.html",
+    "source_id": "cn_61f329f622c8",
+    "source_name": "贵州省能源局",
+    "region": "中国",
+    "country": "中国",
+    "province": "贵州",
+    "published_at": "2026-12-22",
+    "discovered_at": "2026-12-23T06:05:40+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "运维、质保及退役"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "联系电话： 0851-86891321 二、项目基本情况 项目名称：贵州省能源局公务用车保障服务供应商优选项目 组织方式：参照竞争性磋商方式 服务内容：公务出行车辆租赁保障服务（含驾驶员配套服务、车辆安全保障、车辆运维等，具体服务要求前期已公示）。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "联系电话： 0851-86891321 二、项目基本情况 项目名称：贵州省能源局公务用车保障服务供应商优选项目 组织方式：参照竞争性磋商方式 服务内容：公务出行车辆租赁保障服务（含驾驶员配套服务、车辆安全保障、车辆运维等，具体服务要求前期已公示）。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "本项目不属于法定政府采购项目，参照竞争性磋商流程组织实施，相关规则以2026年12月8日在我局官网发布的《关于〈贵州省能源局关于公务用车保障服务供应商优选工作的公告〉的更正公告》及其附件约定为准，相关文件前期已公示，本次结果公告不再重复上传。"
+      }
+    ],
+    "impact_design": "根据“联系电话： 0851-86891321 二、项目基本情况 项目名称：贵州省能源局公务用车保障服务供应商优选项目 组织方式：参照竞争性磋商方式 服务内容：公务出行车辆租赁保…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：联系电话： 0851-86891321 二、项目基本情况 项目名称：贵州省能源局公务用车保障服务供应商优选项目 组织方式：参照竞争性磋商方式 服务内容：公务出行车辆租赁保障服务（含驾驶员配套服务、车辆安全保障、车辆运维等，具体服务要求前期已公示）。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "联系电话： 0851-86891321 二、项目基本情况 项目名称：贵州省能源局公务用车保障服务供应商优选项目 组织方式：参照竞争性磋商方式 服务内容：公务出行车辆租赁保障服务（含驾驶员配套服务、车辆安全保障、车辆运维等，具体服务要求前期已公示）。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "本项目不属于法定政府采购项目，参照竞争性磋商流程组织实施，相关规则以2026年12月8日在我局官网发布的《关于〈贵州省能源局关于公务用车保障服务供应商优选工作的公告〉的更正公告》及其附件约定为准，相关文件前期已公示，本次结果公告不再重复上传。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "56dc58b15d018f50996fce346a44e946029a0cc42c9b66658fdd6cd3ffb0e44e",
+    "originally_discovered_at": "2026-12-23T06:05:40+00:00"
+  },
+  {
+    "id": "p_c73071b05d77c8e1e8",
+    "title": "北京市门头沟区水务局关于印发《门头沟区“十五五”时期水务发展规划》的通知",
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261222537587301348.pdf",
+    "source_id": "cn_8101686d3883",
+    "source_name": "北京市人民政府",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-22",
+    "discovered_at": "2026-12-23T05:53:36+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购",
+      "并网技术规范"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "（二）优化水资源配置与保护，增强供水保障能力 加快城乡供水一体化建设，推动农村供水高质量发展， 坚持能联网尽联网、能扩网尽扩网、能并网尽并网，最大限 度实现城乡供水同源、同网、同质、同监管、同服务，全面 提升城乡供水服务均等化水平。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "（二）优化水资源配置与保护，增强供水保障能力 加快城乡供水一体化建设，推动农村供水高质量发展， 坚持能联网尽联网、能扩网尽扩网、能并网尽并网，最大限 度实现城乡供水同源、同网、同质、同监管、同服务，全面 提升城乡供水服务均等化水平。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "坚持严的基调，压紧压实全面从严治党政治责 任，聚焦工程建设、招标投标、资金管理、物资采购等重点 领域和关键环节，健全廉政风险防控机制，强化对权力运行 的监督制约，常态化开展警示教育，筑牢廉洁从政防线。"
+      }
+    ],
+    "impact_design": "根据“（二）优化水资源配置与保护，增强供水保障能力 加快城乡供水一体化建设，推动农村供水高质量发展， 坚持能联网尽联网、能扩网尽扩网、能并网尽并网，最大限 度实现城乡供水同源、…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：（二）优化水资源配置与保护，增强供水保障能力 加快城乡供水一体化建设，推动农村供水高质量发展， 坚持能联网尽联网、能扩网尽扩网、能并网尽并网，最大限 度实现城乡供水同源、同网、同质、同监管、同服务，全面 提升城乡供水服务均等化水平。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "（二）优化水资源配置与保护，增强供水保障能力 加快城乡供水一体化建设，推动农村供水高质量发展， 坚持能联网尽联网、能扩网尽扩网、能并网尽并网，最大限 度实现城乡供水同源、同网、同质、同监管、同服务，全面 提升城乡供水服务均等化水平。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "坚持严的基调，压紧压实全面从严治党政治责 任，聚焦工程建设、招标投标、资金管理、物资采购等重点 领域和关键环节，健全廉政风险防控机制，强化对权力运行 的监督制约，常态化开展警示教育，筑牢廉洁从政防线。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "7d3675893bbef54949746c89e44689782453c8dbdfe1f39b1cc19db37cdc5c0f",
+    "originally_discovered_at": "2026-12-23T05:53:36+00:00"
+  },
+  {
+    "id": "p_ce62aa7bc78160694d",
+    "title": "大兴区“十五五”时期高精尖产业发展规划",
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/W020261223343281367086.pdf",
+    "source_id": "cn_8101686d3883",
+    "source_name": "北京市人民政府",
+    "region": "中国",
+    "country": "中国",
+    "province": "北京市",
+    "published_at": "2026-12-22",
+    "discovered_at": "2026-12-23T05:53:34+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "航空、雷达及国防限制"
+    ],
+    "primary_dimension": "航空、雷达及国防限制",
+    "source_excerpt": "大兴区“十五五”时期高精尖产业发展规划 目 录 一、主要思路和发展目标........................................................1 （一）主要思路........................................................................1 （二）发展目标........................................................................1 二、加快构筑体现大兴特色的高精尖产业体系....................3 （一）做优临空经济，建设国际航空城市新标杆................3 （二）做",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "大兴区“十五五”时期高精尖产业发展规划 目 录 一、主要思路和发展目标........................................................1 （一）主要思路........................................................................1 （二）发展目标........................................................................1 二、加快构筑体现大兴特色的高精尖产业体系....................3 （一）做优临空经济，建设国际航空城市新标杆................3 （二）做强生命健康，建设具有国际影响力的“中国药谷”...5 （三）做大未来能源，建设国"
+      }
+    ],
+    "impact_design": "根据“大兴区“十五五”时期高精尖产业发展规划 目 录 一、主要思路和发展目标..................................................…”的文本线索，产品设计核查路径：核查塔高、航标灯、雷达兼容及工程布置需求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核实航空净空、雷达审批是否限制可销售机型或项目选址。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核查塔高、航标灯、雷达兼容及工程布置需求；核实航空净空、雷达审批是否限制可销售机型或项目选址 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：大兴区“十五五”时期高精尖产业发展规划 目 录 一、主要思路和发展目标........................................................1 （一）主要思路........................................................................1 （二）发展目标...................",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、电气与控制、项目开发",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "大兴区“十五五”时期高精尖产业发展规划 目 录 一、主要思路和发展目标........................................................1 （一）主要思路........................................................................1 （二）发展目标........................................................................1 二、加快构筑体现大兴特色的高精尖产业体系....................3 （一）做优临空经济，建设国际航空城市新标杆................3 （二）做强生命健康，建设具有国际影响力的“中国药谷”...5 （三）做大未来能源，建设国",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "7a1d8fdc0e43cc5627035d357f22ef8014a1710bb28aa1406ed9b64a5100ed19",
+    "originally_discovered_at": "2026-12-23T05:53:34+00:00"
+  },
+  {
+    "id": "p_c6043c2d1894541dac",
+    "title": "国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/P020261222727180702779.pdf",
+    "source_id": "cn_9abe6d2f93c7",
+    "source_name": "国务院部门文件",
+    "region": "中国",
+    "country": "中国",
+    "province": "",
+    "published_at": "2026-12-22",
+    "discovered_at": "2026-12-23T05:53:32+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "关于完善民营企业参与国家重大项目建设 长效机制的实施方案 为鼓励和支持民营企业公平有序参与国家重大项目建设，拓展 民间投资空间，促进民营经济发展壮大，制定本实施方案。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "关于完善民营企业参与国家重大项目建设 长效机制的实施方案 为鼓励和支持民营企业公平有序参与国家重大项目建设，拓展 民间投资空间，促进民营经济发展壮大，制定本实施方案。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "不得对民营企业公平参与 国家重大项目建设违法违规设置障碍，在项目申报、招标投标、资 质许可、要素保障、政府资金安排等方面不得违法违规设置歧视条 款。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "支持民营企业参 与“十五五”规划明确的、适宜民营企业参与的重大工程项目，特 别是水网、新型电网、算力网、新一代通信网、城市地下管网、物 流网以及重要矿产资源开发、资源循环利用、重点行业领域节能降 碳、非常规水开发利用等领域项目。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "有关部门和单位应按照市场化、 法治化原则，通过招标、谈判、磋商等方式公平规范选择符合条件 的参与主体。"
+      }
+    ],
+    "impact_design": "根据“关于完善民营企业参与国家重大项目建设 长效机制的实施方案 为鼓励和支持民营企业公平有序参与国家重大项目建设，拓展 民间投资空间，促进民营经济发展壮大，制定本实施方案。…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：关于完善民营企业参与国家重大项目建设 长效机制的实施方案 为鼓励和支持民营企业公平有序参与国家重大项目建设，拓展 民间投资空间，促进民营经济发展壮大，制定本实施方案。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "关于完善民营企业参与国家重大项目建设 长效机制的实施方案 为鼓励和支持民营企业公平有序参与国家重大项目建设，拓展 民间投资空间，促进民营经济发展壮大，制定本实施方案。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "不得对民营企业公平参与 国家重大项目建设违法违规设置障碍，在项目申报、招标投标、资 质许可、要素保障、政府资金安排等方面不得违法违规设置歧视条 款。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "支持民营企业参 与“十五五”规划明确的、适宜民营企业参与的重大工程项目，特 别是水网、新型电网、算力网、新一代通信网、城市地下管网、物 流网以及重要矿产资源开发、资源循环利用、重点行业领域节能降 碳、非常规水开发利用等领域项目。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "有关部门和单位应按照市场化、 法治化原则，通过招标、谈判、磋商等方式公平规范选择符合条件 的参与主体。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "c39c6256a9daf699144cc1b05d13db1714b13a97bc8fd9fbc9650039715eec5f",
+    "originally_discovered_at": "2026-12-23T05:53:32+00:00"
+  },
+  {
+    "id": "p_ce2fc77dfa0c16b31b",
+    "title": "福建省发展和改革委员会等9单位关于印发《福建省工程建设项目远程异地评标管理办法》的通知",
+    "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/bwgfxwj/202612/t20261223_7271513.htm",
+    "source_id": "cn_b85a8fe9fba8",
+    "source_name": "福建省发改委",
+    "region": "中国",
+    "country": "中国",
+    "province": "福建",
+    "published_at": "2026-12-21",
+    "discovered_at": "2026-12-23T05:57:11+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "福建省发展和改革委员会 福建省工业和信息化厅 福建省住房和城乡建设厅 福建省交通运输厅 福建省水利厅 福建省农业农村厅 福建省林业局 福建省海洋与渔业局 福建省广播电视局 2026年12月8日 （此件主动公开） 福建省工程建设项目远程异地评标管理办法 第一章 总则 第一条 为规范我省工程建设项目远程异地评标活动，提升全省公共资源交易场地、评标专家及评标系统等资源的利用效率，促进公共资源公平交易，根据《中华人民共和国招标投标法》《国家发展改革委办公厅关于加快推广远程异地评标的通知》（发改办法规〔2025〕807号）等法律法规规章规定，结合我省实际，制定本办法。",
+    "clauses": [
+      {
+        "clause": "第一条",
+        "excerpt": "福建省发展和改革委员会 福建省工业和信息化厅 福建省住房和城乡建设厅 福建省交通运输厅 福建省水利厅 福建省农业农村厅 福建省林业局 福建省海洋与渔业局 福建省广播电视局 2026年12月8日 （此件主动公开） 福建省工程建设项目远程异地评标管理办法 第一章 总则 第一条 为规范我省工程建设项目远程异地评标活动，提升全省公共资源交易场地、评标专家及评标系统等资源的利用效率，促进公共资源公平交易，根据《中华人民共和国招标投标法》《国家发展改革委办公厅关于加快推广远程异地评标的通知》（发改办法规〔2025〕807号）等法律法规规章规定，结合我省实际，制定本办法。"
+      },
+      {
+        "clause": "第二条",
+        "excerpt": "第二条 我省依法必须招标的工程建设项目开展远程异地评标活动（含跨设区市以及我省作为主场的跨省远程异地评标项目），适用本办法。"
+      },
+      {
+        "clause": "第五条",
+        "excerpt": "第五条 本省行政区域内依法必须进行招标的工程建设项目，原则上要实行远程异地评标；"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "未达到上述跨省标准的依法必须招标的工程建设项目，可实行省域内远程异地评标，也可自愿实行跨省远程异地评标。"
+      }
+    ],
+    "impact_design": "根据“福建省发展和改革委员会 福建省工业和信息化厅 福建省住房和城乡建设厅 福建省交通运输厅 福建省水利厅 福建省农业农村厅 福建省林业局 福建省海洋与渔业局 福建省广播电视局…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：福建省发展和改革委员会 福建省工业和信息化厅 福建省住房和城乡建设厅 福建省交通运输厅 福建省水利厅 福建省农业农村厅 福建省林业局 福建省海洋与渔业局 福建省广播电视局 2026年12月8日 （此件主动公开） 福建省工程建设项目远程异地评标管理办法 第一章 总则 第一条 为规范我省工程建设项目远程异地评标活动，提升全省公共资源交易场地、评标专家及评标系统等资源的利用效率，促进公共资源公平交易，根",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "第一条",
+        "excerpt": "福建省发展和改革委员会 福建省工业和信息化厅 福建省住房和城乡建设厅 福建省交通运输厅 福建省水利厅 福建省农业农村厅 福建省林业局 福建省海洋与渔业局 福建省广播电视局 2026年12月8日 （此件主动公开） 福建省工程建设项目远程异地评标管理办法 第一章 总则 第一条 为规范我省工程建设项目远程异地评标活动，提升全省公共资源交易场地、评标专家及评标系统等资源的利用效率，促进公共资源公平交易，根据《中华人民共和国招标投标法》《国家发展改革委办公厅关于加快推广远程异地评标的通知》（发改办法规〔2025〕807号）等法律法规规章规定，结合我省实际，制定本办法。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "第二条",
+        "excerpt": "第二条 我省依法必须招标的工程建设项目开展远程异地评标活动（含跨设区市以及我省作为主场的跨省远程异地评标项目），适用本办法。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "第五条",
+        "excerpt": "第五条 本省行政区域内依法必须进行招标的工程建设项目，原则上要实行远程异地评标；",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "未达到上述跨省标准的依法必须招标的工程建设项目，可实行省域内远程异地评标，也可自愿实行跨省远程异地评标。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "1b7cf8c27244d5b08015a51696d19f3b66d22b6a054eaaf44f690bd5ec3cc7c7",
+    "originally_discovered_at": "2026-12-23T05:57:11+00:00"
+  },
+  {
     "id": "p_652a58840ded672209",
     "title": "省能源局关于清理贵州省2026年第二批风电光伏发电项目建设计划的通知",
     "url": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/jnwj/ptwj_2/202612/t20261221_91224910.html",
@@ -1471,6 +2080,129 @@
     "originally_discovered_at": "2026-12-16T11:44:06+00:00"
   },
   {
+    "id": "p_d15248d2cf3e6f7f5c",
+    "title": "上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知",
+    "url": "https://www.shanghai.gov.cn/nw12344/20261215/a218e8cbcad34006ae184e38d1e731dd.html?sessionid=",
+    "source_id": "cn_c3d9397ca287",
+    "source_name": "上海市发改委",
+    "region": "中国",
+    "country": "中国",
+    "province": "上海",
+    "published_at": "2026-12-15",
+    "discovered_at": "2026-12-23T05:56:36+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "海上风电专项政策"
+    ],
+    "primary_dimension": "海上风电专项政策",
+    "source_excerpt": "首页 信息公开 近期信息公开 上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知 印发日期：2026-11-30 发布日期：2026-12-15 沪府办发〔2026〕30号 字号： 大 中 小 各区人民政府，市政府各委、办、局： 《上海市新型能源体系建设“十五五”规划》已经市政府同意，现印发给你们，请认真按照执行。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "首页 信息公开 近期信息公开 上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知 印发日期：2026-11-30 发布日期：2026-12-15 沪府办发〔2026〕30号 字号： 大 中 小 各区人民政府，市政府各委、办、局： 《上海市新型能源体系建设“十五五”规划》已经市政府同意，现印发给你们，请认真按照执行。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "上海市人民政府办公厅 2026年11月28日 上海市新型能源体系建设“十五五”规划 为推动城市能源安全低碳高效转型，支撑碳达峰目标如期实现，促进经济社会高质量发展，根据《上海市国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "专栏1 上海市新型能源体系建设“十五五”规划主要指标 序号 指标 2025年 2030年 属性 1 电力供应充裕度 >1 完成国家下达目标 约束性 2 中心城区及重点区域供电可靠性（%） 99."
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "打造千万千瓦市内风电基地，积极稳妥实施“驭风行动”，形成以深远海海上风电为重点的风电开发格局。"
+      }
+    ],
+    "impact_design": "根据“首页 信息公开 近期信息公开 上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知 印发日期：2026-11-30 发布日期：2026-12-15 …”的文本线索，产品设计核查路径：复核海上机组防腐、海缆接口和船机施工适配。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查海域使用、施工船期和海上运维服务的交付模式。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核海上机组防腐、海缆接口和船机施工适配；核查海域使用、施工船期和海上运维服务的交付模式 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：首页 信息公开 近期信息公开 上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知 印发日期：2026-11-30 发布日期：2026-12-15 沪府办发〔2026〕30号 字号： 大 中 小 各区人民政府，市政府各委、办、局： 《上海市新型能源体系建设“十五五”规划》已经市政府同意，现印发给你们，请认真按照执行。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "产品研发、项目开发、物流与交付",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "首页 信息公开 近期信息公开 上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知 印发日期：2026-11-30 发布日期：2026-12-15 沪府办发〔2026〕30号 字号： 大 中 小 各区人民政府，市政府各委、办、局： 《上海市新型能源体系建设“十五五”规划》已经市政府同意，现印发给你们，请认真按照执行。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "上海市人民政府办公厅 2026年11月28日 上海市新型能源体系建设“十五五”规划 为推动城市能源安全低碳高效转型，支撑碳达峰目标如期实现，促进经济社会高质量发展，根据《上海市国民经济和社会发展第十五个五年规划纲要》，制定本规划。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "专栏1 上海市新型能源体系建设“十五五”规划主要指标 序号 指标 2025年 2030年 属性 1 电力供应充裕度 >1 完成国家下达目标 约束性 2 中心城区及重点区域供电可靠性（%） 99.",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      },
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "打造千万千瓦市内风电基地，积极稳妥实施“驭风行动”，形成以深远海海上风电为重点的风电开发格局。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "4773d9a8c71f2de9ab75429c666fb43a0e6243cf22bde804eb2600ea80143070",
+    "originally_discovered_at": "2026-12-23T05:56:36+00:00"
+  },
+  {
     "id": "p_74b7d47f0ac804774b",
     "title": "福建省发展和改革委员会 国家能源局福建监管办公室关于印发2027年福建省电力中长期市场交易方案的通知",
     "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/bwgfxwj/202612/t20261217_7268036.htm",
@@ -2819,24 +3551,24 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-12-09",
-    "discovered_at": "2026-12-22T06:56:11+00:00",
+    "discovered_at": "2026-12-23T06:09:54+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "并网技术规范",
       "海上风电专项政策"
     ],
     "primary_dimension": "并网技术规范",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760774417979225710883270e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb36134879c89456c60ce91313b81528\",\"traceid\":\"276077c117980061945117416ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760774417979225710883270e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-8"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb36134879c89456c60ce91313b81528\",\"traceid\":\"276077c117980061945117416ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-c"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核故障穿越、无功、频率响应及控制软件是否需适配。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核对并网测试责任、接入确认、认证时间及合同里程碑。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 复核故障穿越、无功、频率响应及控制软件是否需适配；核对并网测试责任、接入确认、认证时间及合同里程碑 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb36134879c89456c60ce91313b81528\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -2857,7 +3589,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6b641936e951c956a4504db3271f596f\",\"traceid\":\"2760774417979225710883270e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-8",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"cb36134879c89456c60ce91313b81528\",\"traceid\":\"276077c117980061945117416ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-c",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -2873,9 +3605,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "ab7743f7a4f4146576da13d0b0dca59749d981032ec59910d0e5b699ad5bab4b",
+    "content_hash": "5853ae8120b3cc0c7c4ff224248fd866cbc19b94319a6ab5f88e28635691386f",
     "originally_discovered_at": "2026-12-09T11:26:48+00:00",
-    "updated_at": "2026-12-22T06:57:05+00:00"
+    "updated_at": "2026-12-23T06:10:46+00:00"
   },
   {
     "id": "p_087750759213950a52",
@@ -11508,23 +12240,23 @@
     "country": "中国",
     "province": "",
     "published_at": "2026-11-10",
-    "discovered_at": "2026-12-22T06:56:13+00:00",
+    "discovered_at": "2026-12-23T06:09:57+00:00",
     "doc_type": "行业政策线索（待官方原文核验）",
     "dimensions": [
       "可再生能源开发与电价"
     ],
     "primary_dimension": "可再生能源开发与电价",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"e676812cdd7e036b983ef680149acaed\",\"traceid\":\"2760774417979225730973319e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"a12163f5d8cd1ec5927db918d65bf180\",\"traceid\":\"276077c117980061974197497ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"e676812cdd7e036b983ef680149acaed\",\"traceid\":\"2760774417979225730973319e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-9"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"a12163f5d8cd1ec5927db918d65bf180\",\"traceid\":\"276077c117980061974197497ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-m"
       }
     ],
     "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：确认是否存在机组效率、计量或调度相关技术条件。是否直接约束整机制造商，待确认。",
     "impact_business": "根据同一原文线索，商业模式核查路径：核查绿证、电价、PPA、招标收益测算对客户采购的间接影响。市场准入或成本后果不能仅凭关键词认定。",
     "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 确认是否存在机组效率、计量或调度相关技术条件；核查绿证、电价、PPA、招标收益测算对客户采购的间接影响 → 内部部门开展符合性差距核验。",
-    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"e676812cdd7e036b983ef680149acaed\",\"traceid\":\"2760",
+    "impact_evidence": "官方正文节选：appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"a12163f5d8cd1ec5927db918d65bf180\",\"traceid\":\"2760",
     "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
     "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
     "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
@@ -11545,7 +12277,7 @@
     "clause_scoring": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"e676812cdd7e036b983ef680149acaed\",\"traceid\":\"2760774417979225730973319e5dc9\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-9",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"a12163f5d8cd1ec5927db918d65bf180\",\"traceid\":\"276077c117980061974197497ed01c\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-m",
         "importance": {
           "status": "证据不足，待条款级评分",
           "D": null,
@@ -11561,9 +12293,9 @@
     ],
     "verification_status": "行业转载线索，需核对官方政策原文",
     "article_evidence_available": false,
-    "content_hash": "adf4f3d892abcbe625a6e8cb384898905601c6b4bf6bc7214130fa7f6ff9faee",
+    "content_hash": "c76e649d0e53b89538af550c7c1a4151b92364ab1f62502fa5e3f6db187a49c4",
     "originally_discovered_at": "2026-11-10T07:28:23+00:00",
-    "updated_at": "2026-12-22T06:57:05+00:00"
+    "updated_at": "2026-12-23T06:10:46+00:00"
   },
   {
     "id": "p_e7a27cf1b5c4377d01",
@@ -25830,6 +26562,72 @@
     "next_step": "访问主管机关政策详情，核对法规全文、法律效力及企业适用范围。",
     "content_hash": "1f2fb9c7b5373675406e9bd74a5004fa7ff37bca9807d406e6de58c34b7702e1",
     "originally_discovered_at": "2026-10-15T07:52:51+00:00"
+  },
+  {
+    "id": "p_ada67bedb272a830f2",
+    "title": "广电总局印发《关于促进广播电视和网络视听公益广告高质量发展的意见》的通知 关于促进广播电视和网络视听公益广告高质量发展的意见",
+    "url": "https://www.gov.cn/gongbao/2026/issue_13166/202612/content_7089272.html",
+    "source_id": "cn_9abe6d2f93c7",
+    "source_name": "国务院部门文件",
+    "region": "中国",
+    "country": "中国",
+    "province": "",
+    "published_at": "2026-09-28",
+    "discovered_at": "2026-12-23T05:53:33+00:00",
+    "doc_type": "待核验法规候选",
+    "dimensions": [
+      "招投标与政府采购"
+    ],
+    "primary_dimension": "招投标与政府采购",
+    "source_excerpt": "采用政府采购、主题定制、“揭榜挂帅”等方式，精准扶持重点题材、特色项目。",
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "采用政府采购、主题定制、“揭榜挂帅”等方式，精准扶持重点题材、特色项目。"
+      }
+    ],
+    "impact_design": "根据“采用政府采购、主题定制、“揭榜挂帅”等方式，精准扶持重点题材、特色项目。…”的文本线索，产品设计核查路径：核对投标技术规范、质保测试证明及适用认证要求。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查供应商资格、评标条件、价格及交付承诺。市场准入或成本后果不能仅凭关键词认定。",
+    "impact_chain": "已获取的条款线索 → 适用主体／实际义务待官方全文核定 → 核对投标技术规范、质保测试证明及适用认证要求；核查供应商资格、评标条件、价格及交付承诺 → 内部部门开展符合性差距核验。",
+    "impact_evidence": "官方正文节选：采用政府采购、主题定制、“揭榜挂帅”等方式，精准扶持重点题材、特色项目。",
+    "affected_entities": "制造商／项目业主／开发商／供应商的直接法律身份待核验",
+    "affected_scope": "具体风机类型、陆上/海上、现有/新项目和国家适用范围待核实",
+    "consequence": "未从可核实的条款中确认证书、禁售、罚款或并网阻断等具体法律后果",
+    "responsible_teams": "国际销售、市场战略、法务与合规",
+    "uncertainty": "以上为基于关键词定位到原文后的核查路线，不是完成的法律适用性判断。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "importance": {
+      "status": "证据不足，待条款级评分",
+      "D": null,
+      "B": null,
+      "C": null,
+      "A": null,
+      "U": null,
+      "score": null,
+      "priority": null,
+      "reason": "缺少经核实的五维分数或出处"
+    },
+    "clause_scoring": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "采用政府采购、主题定制、“揭榜挂帅”等方式，精准扶持重点题材、特色项目。",
+        "importance": {
+          "status": "证据不足，待条款级评分",
+          "D": null,
+          "B": null,
+          "C": null,
+          "A": null,
+          "U": null,
+          "score": null,
+          "priority": null,
+          "reason": "缺少经核实的企业适用范围、法律后果及最迟行动日期"
+        }
+      }
+    ],
+    "verification_status": "待人工复核原文和适用范围",
+    "article_evidence_available": true,
+    "content_hash": "e84255217060ce5da7205644b28bcbf5440f526de2eab8c336dfa723d9fa87e6",
+    "originally_discovered_at": "2026-12-23T05:53:33+00:00"
   },
   {
     "id": "p_2f14bb5dbf903382f8",
