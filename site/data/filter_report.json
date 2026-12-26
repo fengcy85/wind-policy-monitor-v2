@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-25T06:14:55+00:00",
-  "before": 606,
-  "kept": 545,
+  "generated_at": "2026-12-26T06:09:05+00:00",
+  "before": 607,
+  "kept": 546,
   "filtered_out": 61,
   "tag_counts": {
     "竞对资讯": 457,
+    "审批政策": 58,
     "招标采购": 132,
     "宏观政策": 6,
     "电网建设": 39,
-    "市场机制": 21,
-    "审批政策": 57
+    "市场机制": 21
   },
   "rejected_examples": [
+    {
+      "title": "25.12.2026 Uzbekistan’s daily wind power output rises 120.9% year on year",
+      "source_name": "QazaqGreen",
+      "published_at": "2026-12-25",
+      "url": "https://qazaqgreen.com/en/news/central-asia/4105/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
     {
       "title": "Brazil boosts offshore wind hopes and seeks export route for surplus green power",
       "source_name": "Recharge",
@@ -200,7 +210,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -209,7 +219,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -233,20 +243,20 @@
       ]
     },
     {
-      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
+      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -263,20 +273,20 @@
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -341,20 +351,10 @@
       ]
     },
     {
-      "title": "TTVN Group và Tokyo Gas (Nhật Bản) hợp tác phát triển hơn 500MW điện gió gần bờ tại Vĩnh Long",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-11-10",
-      "url": "https://nangluongvietnam.vn/ttvn-group-va-tokyo-gas-nhat-ban-hop-tac-phat-trien-hon-500mw-dien-gio-gan-bo-tai-vinh-long-36898.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -363,7 +363,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -519,15 +519,6 @@
       ]
     },
     {
-      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
-      "reasons": [
-        "正文明确涉及风电"
-      ]
-    },
-    {
       "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -535,6 +526,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "reasons": [
+        "正文明确涉及风电"
       ]
     },
     {
