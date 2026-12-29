@@ -1,5 +1,37 @@
 [
   {
+    "id": "p_c6cd39487da6a26d68",
+    "title": "广东省能源局就海上风电水下金属构件原位激光修复标准征求意见‌",
+    "url": "https://news.bjx.com.cn/html/20261229/1525953.shtml",
+    "published_at": "2026-12-29",
+    "date_evidence": "发布日期依据待核对",
+    "region": "国内",
+    "country": "中国",
+    "source_name": "北极星风力发电网｜风电政策",
+    "doc_type": "行业政策线索（待官方原文核验）",
+    "validity_status": "效力待核验",
+    "verification_status": "行业转载线索，需核对官方政策原文",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"9f5140096b1efe8c2dfbc9be200497bc\",\"traceid\":\"2760822117985285862874813e302d\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "dimensions": [
+      "海上风电专项政策"
+    ],
+    "impact_design": "根据“appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var req…”的文本线索，产品设计核查路径：复核海上机组防腐、海缆接口和船机施工适配。是否直接约束整机制造商，待确认。",
+    "impact_business": "根据同一原文线索，商业模式核查路径：核查海域使用、施工船期和海上运维服务的交付模式。市场准入或成本后果不能仅凭关键词认定。",
+    "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
+    "analysis_method": "规则辅助初筛·待人工核验",
+    "ai_application_note": "",
+    "content_hash": "96b232a84a673f10f658d5dcb78c626a652021caeac1aea2e3b4369246d629f1",
+    "importance_score": null,
+    "importance_level": "",
+    "design_relevance": 1,
+    "clauses": [
+      {
+        "clause": "条款编号待核对",
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"9f5140096b1efe8c2dfbc9be200497bc\",\"traceid\":\"2760822117985285862874813e302d\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-W"
+      }
+    ]
+  },
+  {
     "id": "p_3ea4b80427b6861511",
     "title": "自然资源部关于进一步推进海域分层立体利用的通知",
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089812.htm",
@@ -119,7 +151,7 @@
     "doc_type": "行业政策线索（待官方原文核验）",
     "validity_status": "效力待核验",
     "verification_status": "行业转载线索，需核对官方政策原文",
-    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"077b874760a05ae9df4eaca1bdf24e14\",\"traceid\":\"276077a917984390947883165e0bf7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
+    "source_excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ab673fd8a2209b5366cc055cc1d28327\",\"traceid\":\"2760822117985285894074885e302d\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C",
     "dimensions": [
       "并网技术规范",
       "海上风电专项政策"
@@ -129,14 +161,14 @@
     "next_step": "核实法律效力、适用主体、条款编号、生效时间、企业目标市场和认证周期后制定应对措施。",
     "analysis_method": "规则辅助初筛·待人工核验",
     "ai_application_note": "",
-    "content_hash": "a266cc109e35c8496026fb0c596379fe2eed52a4407bafeda0d3f3177f3431ba",
+    "content_hash": "579cdedbc6a36e84614af95f6bc57a415d84b98735a03fdddd363f8ef63bbece",
     "importance_score": null,
     "importance_level": "",
     "design_relevance": 2,
     "clauses": [
       {
         "clause": "条款编号待核对",
-        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"077b874760a05ae9df4eaca1bdf24e14\",\"traceid\":\"276077a917984390947883165e0bf7\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-s"
+        "excerpt": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"ab673fd8a2209b5366cc055cc1d28327\",\"traceid\":\"2760822117985285894074885e302d\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"eZfhZLVeFbhiB15Q66VSz4JPR528C4zjlZHqngB2BeU=\"}; {\"_waf_3d7faf79\":\"1-N"
       }
     ]
   },
